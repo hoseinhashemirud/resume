@@ -136,7 +136,7 @@ Online Resume
 
 - IAR Systems, KEIL, Altium Designer, KiCAD, AVR CodeVision, Matlab & Simulink.
 
-- Verilog HDL، Yosys، nextpnr، Project X-Ray، GTKWave، KiCad, Ubuntu Linux .
+- Verilog HDL, Yosys, nextpnr, Project X-Ray, GTKWave, KiCad, Ubuntu Linux .
 </div>
 
 
