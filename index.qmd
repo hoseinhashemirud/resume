@@ -135,8 +135,10 @@ Online Resume
 - SQL(postgre), Modern C++, html and CSS, Linux OS, Microsoft Office, VSCode, AI chatbots, AI Agent API Developers.
 
 - IAR Systems, KEIL, Altium Designer, KiCAD, AVR CodeVision, Matlab & Simulink.
-</div>
+
 - Verilog HDL، Yosys، nextpnr، Project X-Ray، GTKWave، KiCad و Ubuntu Linux .
+</div>
+
 
 
 # تحصیلات
