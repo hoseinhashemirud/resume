@@ -1,0 +1,358 @@
+/* ============================================================
+   WORLDWIDE PROFESSIONAL RESUME
+   English | LTR | Responsive | Wide-screen layout
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ------------------------------------------------------------
+   1. Design System
+   ------------------------------------------------------------ */
+
+:root {
+  --resume-navy: #17324D;
+  --resume-blue: #1F5A85;
+  --resume-teal: #168C8C;
+  --resume-light: #EAF2F7;
+  --resume-gray: #526579;
+  --resume-rule: #D5E0E8;
+  --resume-text: #263746;
+  --resume-white: #FFFFFF;
+  --resume-background: #F7F9FB;
+}
+
+/* ------------------------------------------------------------
+   2. Global Layout
+   ------------------------------------------------------------ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  direction: ltr;
+  text-align: left;
+  font-family: "Inter", Arial, sans-serif;
+  color: var(--resume-text);
+  background: var(--resume-background);
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ------------------------------------------------------------
+   3. Main Resume Container
+   ------------------------------------------------------------ */
+
+#quarto-content {
+  width: 96%;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 35px 45px;
+  box-sizing: border-box;
+  background: var(--resume-white);
+  min-height: 100vh;
+}
+
+#quarto-document-content {
+  width: 100%;
+  max-width: 100%;
+}
+
+main {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto;
+}
+
+/* ------------------------------------------------------------
+   4. Main Heading
+   ------------------------------------------------------------ */
+
+h1 {
+  color: var(--resume-navy);
+  font-size: 2.15rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+/* ------------------------------------------------------------
+   5. Section Headings
+   ------------------------------------------------------------ */
+
+h2 {
+  color: var(--resume-navy);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-top: 1.8rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--resume-teal);
+}
+
+/* ------------------------------------------------------------
+   6. Subsection Headings
+   ------------------------------------------------------------ */
+
+h3 {
+  color: var(--resume-blue);
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin-top: 1.2rem;
+  margin-bottom: 0.35rem;
+}
+
+h4,
+h5,
+h6 {
+  color: var(--resume-blue);
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------
+   7. Text
+   ------------------------------------------------------------ */
+
+p {
+  margin-top: 0.35rem;
+  margin-bottom: 0.75rem;
+  text-align: justify;
+}
+
+strong {
+  color: var(--resume-navy);
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------
+   8. Links
+   ------------------------------------------------------------ */
+
+a {
+  color: var(--resume-blue);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a:hover {
+  color: var(--resume-teal);
+  text-decoration: underline;
+}
+
+/* ------------------------------------------------------------
+   9. Lists
+   ------------------------------------------------------------ */
+
+ul,
+ol {
+  padding-left: 1.5rem;
+  margin-top: 0.35rem;
+  margin-bottom: 0.9rem;
+}
+
+li {
+  padding-left: 0.1rem;
+  margin-bottom: 0.25rem;
+}
+
+/* ------------------------------------------------------------
+   10. Tables
+   ------------------------------------------------------------ */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.4rem;
+  font-size: 0.93rem;
+}
+
+thead {
+  background: var(--resume-navy);
+}
+
+thead th {
+  color: var(--resume-white);
+  font-weight: 700;
+  padding: 11px 14px;
+  text-align: left;
+  border: 1px solid var(--resume-navy);
+}
+
+tbody td {
+  padding: 10px 14px;
+  border: 1px solid var(--resume-rule);
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #F3F7FA;
+}
+
+/* ------------------------------------------------------------
+   11. Horizontal Separators
+   ------------------------------------------------------------ */
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--resume-rule);
+  margin: 1.5rem 0;
+}
+
+/* ------------------------------------------------------------
+   12. Resume Header
+   ------------------------------------------------------------ */
+
+.text-center,
+[style*="text-align: center"] {
+  text-align: center;
+}
+
+.text-center h1,
+[style*="text-align: center"] h1 {
+  color: var(--resume-navy);
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: 0.025em;
+}
+
+.text-center strong,
+[style*="text-align: center"] strong {
+  color: var(--resume-blue);
+}
+
+/* ------------------------------------------------------------
+   13. Code Elements
+   ------------------------------------------------------------ */
+
+code {
+  color: var(--resume-blue);
+  background: var(--resume-light);
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+/* ------------------------------------------------------------
+   14. Large Screens
+   ------------------------------------------------------------ */
+
+@media screen and (min-width: 1600px) {
+
+  #quarto-content {
+    width: 94%;
+    max-width: 1900px;
+    padding: 45px 65px;
+  }
+
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.45rem;
+  }
+}
+
+/* ------------------------------------------------------------
+   15. Tablets
+   ------------------------------------------------------------ */
+
+@media screen and (max-width: 992px) {
+
+  #quarto-content {
+    width: 98%;
+    padding: 25px 28px;
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
+
+/* ------------------------------------------------------------
+   16. Mobile Devices
+   ------------------------------------------------------------ */
+
+@media screen and (max-width: 768px) {
+
+  #quarto-content {
+    width: 100%;
+    padding: 20px 16px;
+    margin: 0;
+  }
+
+  body {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  .text-center h1,
+  [style*="text-align: center"] h1 {
+    font-size: 1.75rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  p {
+    text-align: left;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: normal;
+  }
+
+  ul,
+  ol {
+    padding-left: 1.25rem;
+  }
+}
+
+/* ------------------------------------------------------------
+   17. Print Styling
+   ------------------------------------------------------------ */
+
+@media print {
+
+  body {
+    background: white;
+  }
+
+  #quarto-content {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  a {
+    color: var(--resume-blue);
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  table {
+    break-inside: avoid;
+  }
+}
