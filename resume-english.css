@@ -356,3 +356,97 @@ code {
     break-inside: avoid;
   }
 }
+
+/* Integrated professional resume header */
+
+.resume-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+  margin: 0 0 30px 0;
+  padding: 10px 0 25px 0;
+  border-bottom: 2px solid var(--resume-navy);
+}
+
+.resume-header-info {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.resume-header-info h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--resume-navy);
+  margin: 0 0 12px 0;
+  border: none;
+}
+
+.resume-header-info h3 {
+  font-size: 1.05rem;
+  color: var(--resume-blue);
+  margin: 0 0 12px 0;
+}
+
+.resume-header-info p {
+  margin: 7px 0;
+  line-height: 1.5;
+}
+
+.resume-header-photo {
+  flex: 0 0 155px;
+}
+
+.resume-header-photo img {
+  width: 155px;
+  height: 185px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 5px;
+  border: 2px solid var(--resume-rule);
+}
+
+@media (max-width: 650px) {
+  .resume-header {
+    flex-direction: column-reverse;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .resume-header-info {
+    text-align: center;
+  }
+}
+
+#resume-header-info {
+  text-align: left;
+}
+
+#resume-header-info h1 {
+  color: var(--resume-navy);
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+#resume-header-info h3 {
+  color: var(--resume-blue);
+  font-size: 1.05rem;
+}
+
+#resume-header-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#resume-header-photo img {
+  width: 155px;
+  height: 185px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid var(--resume-rule);
+}
