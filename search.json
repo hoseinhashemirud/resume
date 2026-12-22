@@ -1,247 +1,247 @@
 [
   {
-    "objectID": "WWResume_Hosein.html",
-    "href": "WWResume_Hosein.html",
+    "objectID": "index_backup.html",
+    "href": "index_backup.html",
+    "title": "\nسید حسین هاشمی رودمعجنی\n",
+    "section": "",
+    "text": "سید حسین هاشمی رودمعجنی\n\n\n ☎ ۰۹۱۲ ۷۲۱ ۹۲۱۰ \n ✉ h.hashemirud@gmail.com \n GitHub \n Online Resume \n\n\n\nدر زمینه مهندسی برق، با گرایش الکترونیک و کنترل، در زمینه ی طراحی سخت افزار و نرم افزار فعالیت می‌کنم و در پروژه‌های مرتبط با سیستم‌های کنترلی، الکترونیک، میکروکنترلرها و رباتیک تجربه دارم. همچنین در سال‌های اخیر از هوش مصنوعی در توسعه و طراحی سیستم‌های رباتیکی استفاده کرده‌ام. فردی منظم، صبور و مسئولیت‌پذیر هستم و در انجام کارها پشتکار و دقت زیادی دارم. روحیه کار تیمی بالایی دارم و در محیط‌های کاری و پروژه‌ای، همکاری و تعامل با دیگران را ارزشمند می‌دانم. علاقه‌مند به یادگیری، حل مسئله و مشارکت در پروژه‌های مهندسی و فناورانه هستم.\n\nپروژه ها\n\nطراحی بی سیم دستگاه پزشکی پالس اکسی متر، سال ۸۸\nطراحی کنترل کننده ی فازی برای ربات ژیمناست با سه بازو و دو عملگر، سال ۹۰\nترسیم خروجی توابع با منطق فازی، سال ۹۰\nبررسی رویت پذیری سیستم دینامیک الاستیک غیرخطی، سالهای ۹۰ و ۹۱\nطراحی کنترلر برای سخت افزار در حلقه ی جسم پرنده، سال ۹۲\nبرنامه نویسی میکروکنترلرهای Atmel و ARM برای تسترها و تجهیزات ذخیره ی داده، سالهای ۹۴ و ۹۵\nطراحی گرافیکی مدار چهارلایه ی PCB ذخیره ساز داده، سال ۹۵\nطراحی گرافیکی مدار چهارلایه ی PCB ذخیره ساز تصویر، سال ۹۶\nمونتاژ قطعات الکترونیک روی برد PCB ، و هماهنگی با واحد مکانیک برای طراحی جعبه ی آن، سال ۹۵\nترجمه ی دوره ی امنیت صنعتی SANS، ، برای امنیت شبکه های صنعتی و ارائه ی آن، سال ۹۷\nنصب ماشین Speed Goat متلب بعنوان هسته ی پردازشی بروی ماشین غارکن، سال ۱۴۰۰\nانکریپت داده به روش CKKS برای شبکه های Federated Learningِ، سال ۱۴۰۱\nطراحی نرم افزار الگوریتم Minimum Cost Spanning Tree، سال ۱۴۰۱\nموقعیت یاب سه بعدی معدنچی با bluetooth beacons و طراحی برنامه ی iOS آن، سال ۱۴۰۲\nطراحی دیتابیس برای پروژه ی موقعیت یاب سه بعدی، سال ۱۴۰۲\nحل مسئله ی بهینه سازی فرار معدنچیان از معدن به هنگام رخداد سانحه، سال ۱۴۰۳\nارائه ی راه حل برای مسائل leetcode، سال های ۱۴۰۱ و ۱۴۰۲\nبرنامه نویسی شئ گرای اداره ی یک فروشگاه کتاب، سال ۱۴۰۱\nبرنامه نویسی شئ گرای اداره ی یک بیمارستان، سال ۱۴۰۱\nاندازه گیری تاخیر زمان حقیقی در ارتباط سریال بین Host و میکروکنترلر ARM، سال ۱۴۰۴\nطراحی عامل هوش مصنوعی (AI Agent) ، مدرن برای سیستمهای رباتیک، سال های ۱۴۰۴ تا ۱۴۰۵\nطراحی برد تولید ولتاژ ترنزینت القایی با فرکانس ۱۰ هرتز برای انجام تست استاندارد DO160 سکشن ۱۹، سال ۱۴۰۵.\nطراحی گرافیکی برد PCB دو لایه ی کنترل ربات obstacle avoidance بوسیله ی میکروکنترلر ARM، سال ۱۴۰۵.\nطراحی برد USB برای اف پی جی ای XC7A35T-CSG324 جهت تبادل داده ی سریال و USB، سال ۱۴۰۵.\nطراحی و پیاده‌سازی سیستم کنترل موقعیت و حرکت موتور DC با استفاده از FPGA مدل Xilinx Spartan-3E (XC3S250E-4VQG100I): توسعه یک سیستم کنترل دیجیتال برای تنظیم زاویه پشتی صندلی هواپیما با قابلیت تنظیم زاویه تا ۴۵ درجه؛ شامل طراحی و پیاده‌سازی ماژول‌های ارتباط سریال UART، کنترل سرعت موتور با PWM، دریافت بازخورد موقعیت از انکودر افزایشی (Incremental Encoder)، طراحی و پیاده‌سازی کنترل‌کننده PID و راه‌اندازی درایور موتور H-Bridge. توسعه سخت‌افزار و منطق کنترلی با زبان Verilog و ابزارهای متن‌باز سنتز و پیاده‌سازی FPGA، سال ۱۴۰۵.\n\n\n\nسوابق شغلی\n\nمهندس برق کنترل، پژوهشکده ی صنعت برق، سالهای ۹۲ تا ۹۳، تهران\nمهندس برق الکترونیک، پژوهشکده ی صنعت برق، سالهای ۹۳ تا ۹۶، تهران\nنویسنده ی گروه امنیت شبکه های صنعتی، فرازپژوهان دانش، سال ۹۷ تا ۹۸، تهران\nمهندس برق، کنترل و الکترونیک، فرازپژوهان دانش، سال های ۱۴۰۰ تا ۱۴۰۳\nمهندس برق کنترل، سامانه صنعت طاها، تابستان ۱۴۰۴، تهران\nتوسعه ی دهنده ی عامل هوش مصنوعی، دورکاری، سالهای ۱۴۰۴ و ۱۴۰۵\nمهندس برق، شرکت آمین، سال ۱۴۰۵\n\n\n\nدوره ها\n\nدوره ی برق صنعتی، تئوری و آزمایشگاه، سال ۱۴۰۵، مجتمع فنی\nدوره ی زبان برنامه نویسی پایتون، سال ۱۴۰۲، Udemy\nدوره ی الگوریتم و ساختار داده ی پایتون، سال ۱۴۰۲، Udemy\n\n\n\nنرم افزارها\n\n\nPython & its packages: NumPy, Pandas, SciPy, Scikit-Learn, Keras, PyTorch, TensorFlow, Matplotlib, Scrapy, BeautifulSoup.\nSQL(postgre), Modern C++, html and CSS, Linux OS, Microsoft Office, VSCode, AI chatbots, AI Agent API Developers.\nIAR Systems, KEIL, Altium Designer, KiCAD, AVR CodeVision, Matlab & Simulink.\nVerilog HDL, Yosys, nextpnr, Project X-Ray, GTKWave, KiCad, Ubuntu Linux .\n\n\n\n\nتحصیلات\n۱- کارشناسی ارشد مهندسی برق کنترل، دانشگاه صنعتی امیرکبیر، تهران\n۲- کارشناسی مهندسی پزشکی، دانشگاه شاهد، تهران\nاطلاعات شخصی من به شرح زیر است:\n\nمجرد\nمتولد دی سال ۶۴\nدارای معافیت کفالت\nساکن بلوار کاشانی، تهران\nبه زبان انگلیسی در حد (Proficient) C2 مسلط هستم.\n\n۱۳ مهر ۱۴۰۵"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
     "title": "Professional Master Resume",
     "section": "",
     "text": "INTERDISCIPLINARY ELECTRICAL & COMPUTER ENGINEER\nControl Systems | Embedded Hardware & Software | FPGA | Python | AI & Robotics\nTehran, Iran\nEmail: h.hashemirud@gmail.com\nPhone: +98 912 721 9210\nPortfolio: hoseinhashemirud.github.io/resume\nGitHub: github.com/hoseinhashemirud"
   },
   {
-    "objectID": "WWResume_Hosein.html#servo-mechanism-control-engineer",
-    "href": "WWResume_Hosein.html#servo-mechanism-control-engineer",
+    "objectID": "index.html#servo-mechanism-control-engineer",
+    "href": "index.html#servo-mechanism-control-engineer",
     "title": "Professional Master Resume",
     "section": "Servo-Mechanism Control Engineer",
     "text": "Servo-Mechanism Control Engineer\nSamane ST | March 2025 – May 2025\n\nWorked on servo-mechanism and control engineering activities.\nApplied electrical engineering and control-system knowledge to engineering tasks."
   },
   {
-    "objectID": "WWResume_Hosein.html#ai-agent-developer",
-    "href": "WWResume_Hosein.html#ai-agent-developer",
+    "objectID": "index.html#ai-agent-developer",
+    "href": "index.html#ai-agent-developer",
     "title": "Professional Master Resume",
     "section": "AI Agent Developer",
     "text": "AI Agent Developer\nIndependent / Project-Based Work | 2025 – 2026\n\nDeveloped an AI-agent concept intended for robotic systems.\nExplored the integration of intelligent software components with robotic applications."
   },
   {
-    "objectID": "WWResume_Hosein.html#technical-writer-control-engineer",
-    "href": "WWResume_Hosein.html#technical-writer-control-engineer",
+    "objectID": "index.html#technical-writer-control-engineer",
+    "href": "index.html#technical-writer-control-engineer",
     "title": "Professional Master Resume",
     "section": "Technical Writer & Control Engineer",
     "text": "Technical Writer & Control Engineer\nFarazpajouhan Danesh | March 2018 – February 2019\n\nWorked on technical documentation related to industrial network security and control engineering.\nPrepared technical material involving industrial engineering concepts and systems."
   },
   {
-    "objectID": "WWResume_Hosein.html#electrical-engineer-control-electronics",
-    "href": "WWResume_Hosein.html#electrical-engineer-control-electronics",
+    "objectID": "index.html#electrical-engineer-control-electronics",
+    "href": "index.html#electrical-engineer-control-electronics",
     "title": "Professional Master Resume",
     "section": "Electrical Engineer – Control & Electronics",
     "text": "Electrical Engineer – Control & Electronics\nControl Research Center for the Industry | Tehran, Iran | March 2013 – November 2017\n\nWorked in electrical engineering, control systems, and electronics.\nContributed to engineering activities involving control and electronic systems."
   },
   {
-    "objectID": "WWResume_Hosein.html#electrical-control-electronics-engineer",
-    "href": "WWResume_Hosein.html#electrical-control-electronics-engineer",
+    "objectID": "index.html#electrical-control-electronics-engineer",
+    "href": "index.html#electrical-control-electronics-engineer",
     "title": "Professional Master Resume",
     "section": "Electrical / Control / Electronics Engineer",
     "text": "Electrical / Control / Electronics Engineer\nAmeen Co. | 2026\n\nUndertook engineering activities involving electrical systems, control, and electronics."
   },
   {
-    "objectID": "WWResume_Hosein.html#research-assistant",
-    "href": "WWResume_Hosein.html#research-assistant",
+    "objectID": "index.html#research-assistant",
+    "href": "index.html#research-assistant",
     "title": "Professional Master Resume",
     "section": "Research Assistant",
     "text": "Research Assistant\nPaul Laxalt Mining Research Center, University of Nevada, Reno\nAugust 2023 – July 2024\n\nDesigned an iOS application and used Bluetooth beacons to implement an indoor positioning system for miners.\nConducted mathematical optimization research on open-pit mine dynamics to improve miner passage and evacuation planning.\nWorked on the integration of positioning technologies, software applications, and mathematical methods for mining safety."
   },
   {
-    "objectID": "WWResume_Hosein.html#research-assistant-1",
-    "href": "WWResume_Hosein.html#research-assistant-1",
+    "objectID": "index.html#research-assistant-1",
+    "href": "index.html#research-assistant-1",
     "title": "Professional Master Resume",
     "section": "Research Assistant",
     "text": "Research Assistant\nPaul Laxalt Mining Research Center, University of Nevada, Reno\nJune 2022 – July 2022\n\nConfigured and integrated a Speedgoat real-time computing system on an excavator.\nUsed MATLAB/Simulink Real-Time for real-time system integration."
   },
   {
-    "objectID": "WWResume_Hosein.html#research-assistant-2",
-    "href": "WWResume_Hosein.html#research-assistant-2",
+    "objectID": "index.html#research-assistant-2",
+    "href": "index.html#research-assistant-2",
     "title": "Professional Master Resume",
     "section": "Research Assistant",
     "text": "Research Assistant\nS.K.Y. Nikravesh Laboratory, Amirkabir University of Technology\nJuly 2010 – January 2013\n\nEvaluated and analyzed the observability of nonlinear elastic vehicle dynamics.\nInvestigated nonlinear system behaviour and observability in generalized coordinates."
   },
   {
-    "objectID": "WWResume_Hosein.html#fpga-based-closed-loop-motor-control-system",
-    "href": "WWResume_Hosein.html#fpga-based-closed-loop-motor-control-system",
+    "objectID": "index.html#fpga-based-closed-loop-motor-control-system",
+    "href": "index.html#fpga-based-closed-loop-motor-control-system",
     "title": "Professional Master Resume",
     "section": "1. FPGA-Based Closed-Loop Motor Control System",
     "text": "1. FPGA-Based Closed-Loop Motor Control System\nTechnology: Verilog HDL, FPGA, UART, PWM, Quadrature Encoder\nDesigned and implemented an FPGA-based motor-control system for an electromechanical seat-backrest adjustment application.\n\nDeveloped UART reception and command-decoding modules.\nImplemented PWM generation for motor-speed control.\nDeveloped quadrature encoder interfacing for position and direction feedback.\nImplemented motor-driver control logic.\nDeveloped motor-speed calculation and position-related processing.\nIntegrated digital control components into a closed-loop motor-control architecture.\nDesigned the system for accurate bidirectional motor operation and controlled angular adjustment."
   },
   {
-    "objectID": "WWResume_Hosein.html#stm32h753-embedded-systems-development-platform",
-    "href": "WWResume_Hosein.html#stm32h753-embedded-systems-development-platform",
+    "objectID": "index.html#stm32h753-embedded-systems-development-platform",
+    "href": "index.html#stm32h753-embedded-systems-development-platform",
     "title": "Professional Master Resume",
     "section": "2. STM32H753 Embedded Systems Development Platform",
     "text": "2. STM32H753 Embedded Systems Development Platform\nHardware: STM32H753I-EVAL, STM32H753XIH6, ARM Cortex-M7\nDeveloped an integrated embedded-systems platform using the STM32H753 evaluation board.\n\nWorked with the ARM Cortex-M7 microcontroller architecture.\nOrganized embedded firmware into modular and reusable components.\nStudied and implemented microcontroller peripherals and hardware interfaces.\nDeveloped a structured firmware environment for embedded-systems experimentation.\nPrepared the project architecture for hardware demonstrations, documentation, and testing."
   },
   {
-    "objectID": "WWResume_Hosein.html#miner-indoor-positioning-and-3d-localization",
-    "href": "WWResume_Hosein.html#miner-indoor-positioning-and-3d-localization",
+    "objectID": "index.html#miner-indoor-positioning-and-3d-localization",
+    "href": "index.html#miner-indoor-positioning-and-3d-localization",
     "title": "Professional Master Resume",
     "section": "3. Miner Indoor Positioning and 3D Localization",
     "text": "3. Miner Indoor Positioning and 3D Localization\nTechnology: Bluetooth Beacons, iOS Development, Database Systems\n\nDesigned an iOS application for an indoor miner-positioning system.\nUsed Bluetooth beacons to support indoor localization.\nWorked on a 3D miner-localization concept.\nDesigned a database for the positioning application."
   },
   {
-    "objectID": "WWResume_Hosein.html#mathematical-optimization-for-mining-evacuation",
-    "href": "WWResume_Hosein.html#mathematical-optimization-for-mining-evacuation",
+    "objectID": "index.html#mathematical-optimization-for-mining-evacuation",
+    "href": "index.html#mathematical-optimization-for-mining-evacuation",
     "title": "Professional Master Resume",
     "section": "4. Mathematical Optimization for Mining Evacuation",
     "text": "4. Mathematical Optimization for Mining Evacuation\nTechnology: Mathematical Modelling, Optimization\n\nInvestigated open-pit mine dynamics.\nFormulated optimization problems related to miner passage and evacuation planning.\nApplied mathematical methods to improve evacuation-route planning."
   },
   {
-    "objectID": "WWResume_Hosein.html#nonlinear-elastic-system-observability",
-    "href": "WWResume_Hosein.html#nonlinear-elastic-system-observability",
+    "objectID": "index.html#nonlinear-elastic-system-observability",
+    "href": "index.html#nonlinear-elastic-system-observability",
     "title": "Professional Master Resume",
     "section": "5. Nonlinear Elastic System Observability",
     "text": "5. Nonlinear Elastic System Observability\nTechnology: Control Theory, Nonlinear Dynamics, Mathematical Modelling\n\nInvestigated observability in generalized coordinates for nonlinear elastic systems.\nStudied nonlinear elastic flight-vehicle dynamics.\nConducted research on observability analysis."
   },
   {
-    "objectID": "WWResume_Hosein.html#fuzzy-control-of-a-three-arm-gymnast-robot",
-    "href": "WWResume_Hosein.html#fuzzy-control-of-a-three-arm-gymnast-robot",
+    "objectID": "index.html#fuzzy-control-of-a-three-arm-gymnast-robot",
+    "href": "index.html#fuzzy-control-of-a-three-arm-gymnast-robot",
     "title": "Professional Master Resume",
     "section": "6. Fuzzy Control of a Three-Arm Gymnast Robot",
     "text": "6. Fuzzy Control of a Three-Arm Gymnast Robot\nTechnology: Fuzzy Logic, Robotic Control\n\nDesigned a fuzzy controller for a three-arm gymnast robot with two actuators.\nApplied intelligent control concepts to robotic motion."
   },
   {
-    "objectID": "WWResume_Hosein.html#hardware-in-the-loop-control-system",
-    "href": "WWResume_Hosein.html#hardware-in-the-loop-control-system",
+    "objectID": "index.html#hardware-in-the-loop-control-system",
+    "href": "index.html#hardware-in-the-loop-control-system",
     "title": "Professional Master Resume",
     "section": "7. Hardware-in-the-Loop Control System",
     "text": "7. Hardware-in-the-Loop Control System\nTechnology: Control Systems, Hardware-in-the-Loop\n\nDeveloped a controller for a flying-body hardware-in-the-loop system.\nWorked with control-system concepts for real-time hardware integration."
   },
   {
-    "objectID": "WWResume_Hosein.html#embedded-instrumentation-and-data-acquisition",
-    "href": "WWResume_Hosein.html#embedded-instrumentation-and-data-acquisition",
+    "objectID": "index.html#embedded-instrumentation-and-data-acquisition",
+    "href": "index.html#embedded-instrumentation-and-data-acquisition",
     "title": "Professional Master Resume",
     "section": "8. Embedded Instrumentation and Data Acquisition",
     "text": "8. Embedded Instrumentation and Data Acquisition\nTechnology: Atmel, ARM Microcontrollers, Embedded C\n\nProgrammed Atmel and ARM microcontrollers for test equipment.\nWorked on embedded data-acquisition systems.\nImplemented microcontroller-based hardware interfaces."
   },
   {
-    "objectID": "WWResume_Hosein.html#privacy-preserving-machine-learning",
-    "href": "WWResume_Hosein.html#privacy-preserving-machine-learning",
+    "objectID": "index.html#privacy-preserving-machine-learning",
+    "href": "index.html#privacy-preserving-machine-learning",
     "title": "Professional Master Resume",
     "section": "9. Privacy-Preserving Machine Learning",
     "text": "9. Privacy-Preserving Machine Learning\nTechnology: Python, CKKS, Federated Learning\n\nImplemented CKKS-based data encryption for federated-learning networks.\nExplored privacy-preserving techniques for distributed machine-learning applications."
   },
   {
-    "objectID": "WWResume_Hosein.html#pcb-and-electronic-hardware-design",
-    "href": "WWResume_Hosein.html#pcb-and-electronic-hardware-design",
+    "objectID": "index.html#pcb-and-electronic-hardware-design",
+    "href": "index.html#pcb-and-electronic-hardware-design",
     "title": "Professional Master Resume",
     "section": "10. PCB and Electronic Hardware Design",
     "text": "10. PCB and Electronic Hardware Design\nTechnology: Altium Designer, KiCad, ARM, FPGA\n\nDesigned multilayer PCBs for data and image storage applications.\nDesigned a two-layer PCB for an ARM-microcontroller-based obstacle-avoidance robot.\nDesigned a USB interface board for an FPGA development platform."
   },
   {
-    "objectID": "WWResume_Hosein.html#algorithm-and-software-development",
-    "href": "WWResume_Hosein.html#algorithm-and-software-development",
+    "objectID": "index.html#algorithm-and-software-development",
+    "href": "index.html#algorithm-and-software-development",
     "title": "Professional Master Resume",
     "section": "11. Algorithm and Software Development",
     "text": "11. Algorithm and Software Development\nTechnology: Python, C++, Algorithms, Data Structures\n\nImplemented a Minimum Cost Spanning Tree algorithm.\nWorked on algorithmic programming problems.\nCompleted object-oriented programming exercises, including a bookshop management problem.\nStudied algorithm design and computational problem-solving."
   },
   {
-    "objectID": "WWResume_Hosein.html#embedded-serial-communication-analysis",
-    "href": "WWResume_Hosein.html#embedded-serial-communication-analysis",
+    "objectID": "index.html#embedded-serial-communication-analysis",
+    "href": "index.html#embedded-serial-communication-analysis",
     "title": "Professional Master Resume",
     "section": "12. Embedded Serial Communication Analysis",
     "text": "12. Embedded Serial Communication Analysis\nTechnology: ARM Microcontrollers, Serial Communication\n\nMeasured communication latency between a host computer and an ARM microcontroller.\nInvestigated communication performance in embedded systems."
   },
   {
-    "objectID": "WWResume_Hosein.html#wireless-pulse-oximeter-signal-monitoring",
-    "href": "WWResume_Hosein.html#wireless-pulse-oximeter-signal-monitoring",
+    "objectID": "index.html#wireless-pulse-oximeter-signal-monitoring",
+    "href": "index.html#wireless-pulse-oximeter-signal-monitoring",
     "title": "Professional Master Resume",
     "section": "13. Wireless Pulse Oximeter Signal Monitoring",
     "text": "13. Wireless Pulse Oximeter Signal Monitoring\nTechnology: ATmega128, RF Modules, MATLAB\n\nDeveloped an undergraduate project involving wireless transmission of pulse-oximeter signals.\nUsed an ATmega128 microcontroller and RF modules.\nImplemented MATLAB-based signal monitoring.\nThe project was associated with a registered national patent."
   },
   {
-    "objectID": "WWResume_Hosein.html#master-of-science-in-electrical-engineering-control-systems",
-    "href": "WWResume_Hosein.html#master-of-science-in-electrical-engineering-control-systems",
+    "objectID": "index.html#master-of-science-in-electrical-engineering-control-systems",
+    "href": "index.html#master-of-science-in-electrical-engineering-control-systems",
     "title": "Professional Master Resume",
     "section": "Master of Science in Electrical Engineering – Control Systems",
     "text": "Master of Science in Electrical Engineering – Control Systems\nAmirkabir University of Technology | Tehran, Iran\nAugust 2010 – October 2012\nThesis: Observability of Nonlinear Elastic Dynamics\nResearch focused on nonlinear system modelling and observability analysis."
   },
   {
-    "objectID": "WWResume_Hosein.html#bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering",
-    "href": "WWResume_Hosein.html#bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering",
+    "objectID": "index.html#bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering",
+    "href": "index.html#bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering",
     "title": "Professional Master Resume",
     "section": "Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering",
     "text": "Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering\nShahed University | Tehran, Iran\nAugust 2004 – October 2009\nUndergraduate Project: Wireless Transmission and MATLAB Monitoring of Pulse Oximeter Signals Using ATmega128 and RF Modules.\nRegistered national patent associated with the project."
   },
   {
-    "objectID": "WWResume_Hosein.html#graduate-level-computer-science-studies",
-    "href": "WWResume_Hosein.html#graduate-level-computer-science-studies",
+    "objectID": "index.html#graduate-level-computer-science-studies",
+    "href": "index.html#graduate-level-computer-science-studies",
     "title": "Professional Master Resume",
     "section": "Graduate-Level Computer Science Studies",
     "text": "Graduate-Level Computer Science Studies\nUniversity of Nevada, Reno | Reno, Nevada, USA\nCompleted 30 graduate-level credits in Computer Science and related technical subjects.\nSelected coursework:\n\nMachine Intelligence Systems\nDeep Learning\nGame Theory\nDeterministic Operations Research\nPrinciples of Computer Operating Systems\nAnalysis of Algorithms\nTopics in Computer Science\nCryptography and Blockchain\nDatabase Management Systems\nEvolutionary Computing\n\nAn official academic transcript is available. This entry represents graduate coursework and does not claim an awarded Computer Science degree."
   },
   {
-    "objectID": "WWResume_Hosein.html#teaching-assistant-physics-for-engineers-and-scientists",
-    "href": "WWResume_Hosein.html#teaching-assistant-physics-for-engineers-and-scientists",
+    "objectID": "index.html#teaching-assistant-physics-for-engineers-and-scientists",
+    "href": "index.html#teaching-assistant-physics-for-engineers-and-scientists",
     "title": "Professional Master Resume",
     "section": "Teaching Assistant – Physics for Engineers and Scientists",
     "text": "Teaching Assistant – Physics for Engineers and Scientists\nUniversity of Nevada, Reno | August 2022 – August 2023\n\nSupported and instructed undergraduate physics courses.\nAssisted students across Fall, Spring, and Summer semesters."
   },
   {
-    "objectID": "WWResume_Hosein.html#teaching-assistant-control-systems-laboratory",
-    "href": "WWResume_Hosein.html#teaching-assistant-control-systems-laboratory",
+    "objectID": "index.html#teaching-assistant-control-systems-laboratory",
+    "href": "index.html#teaching-assistant-control-systems-laboratory",
     "title": "Professional Master Resume",
     "section": "Teaching Assistant – Control Systems Laboratory",
     "text": "Teaching Assistant – Control Systems Laboratory\nUniversity of Nevada, Reno | August 2021 – May 2022\n\nConducted laboratory sessions for undergraduate control-systems courses.\nSupported practical learning activities during Fall and Spring semesters."
   },
   {
-    "objectID": "WWResume_Hosein.html#programming-software-development",
-    "href": "WWResume_Hosein.html#programming-software-development",
+    "objectID": "index.html#programming-software-development",
+    "href": "index.html#programming-software-development",
     "title": "Professional Master Resume",
     "section": "Programming & Software Development",
     "text": "Programming & Software Development\n\nPython\nC\nC++\nSQL\nPostgreSQL\nHTML\nCSS\nObject-Oriented Programming\nAlgorithms and Data Structures"
   },
   {
-    "objectID": "WWResume_Hosein.html#python-scientific-computing",
-    "href": "WWResume_Hosein.html#python-scientific-computing",
+    "objectID": "index.html#python-scientific-computing",
+    "href": "index.html#python-scientific-computing",
     "title": "Professional Master Resume",
     "section": "Python & Scientific Computing",
     "text": "Python & Scientific Computing\n\nNumPy\nPandas\nSciPy\nMatplotlib\nscikit-learn\nKeras\nPyTorch\nTensorFlow\nScrapy\nBeautifulSoup"
   },
   {
-    "objectID": "WWResume_Hosein.html#control-modelling",
-    "href": "WWResume_Hosein.html#control-modelling",
+    "objectID": "index.html#control-modelling",
+    "href": "index.html#control-modelling",
     "title": "Professional Master Resume",
     "section": "Control & Modelling",
     "text": "Control & Modelling\n\nMATLAB\nSimulink\nSpeedgoat\nNonlinear Systems\nControl Theory\nSystem Observability\nMathematical Optimization\nReal-Time Systems"
   },
   {
-    "objectID": "WWResume_Hosein.html#embedded-systems-microcontrollers",
-    "href": "WWResume_Hosein.html#embedded-systems-microcontrollers",
+    "objectID": "index.html#embedded-systems-microcontrollers",
+    "href": "index.html#embedded-systems-microcontrollers",
     "title": "Professional Master Resume",
     "section": "Embedded Systems & Microcontrollers",
     "text": "Embedded Systems & Microcontrollers\n\nARM Microcontrollers\nAVR / Atmel Microcontrollers\nSTM32\nEmbedded C\nMicrocontroller Peripherals\nHardware Interfacing\nData Acquisition\nReal-Time Computing"
   },
   {
-    "objectID": "WWResume_Hosein.html#fpga-digital-design",
-    "href": "WWResume_Hosein.html#fpga-digital-design",
+    "objectID": "index.html#fpga-digital-design",
+    "href": "index.html#fpga-digital-design",
     "title": "Professional Master Resume",
     "section": "FPGA & Digital Design",
     "text": "FPGA & Digital Design\n\nVerilog HDL\nRTL Design\nYosys\nABC\nnextpnr\nIcarus Verilog\nGTKWave\nProject X-Ray"
   },
   {
-    "objectID": "WWResume_Hosein.html#electronics-pcb-design",
-    "href": "WWResume_Hosein.html#electronics-pcb-design",
+    "objectID": "index.html#electronics-pcb-design",
+    "href": "index.html#electronics-pcb-design",
     "title": "Professional Master Resume",
     "section": "Electronics & PCB Design",
     "text": "Electronics & PCB Design\n\nAltium Designer\nKiCad\nEPLAN\nAutoCAD Electrical\nElectronic Circuit Design\nMultilayer PCB Design\nHardware Integration"
   },
   {
-    "objectID": "WWResume_Hosein.html#development-environment-tools",
-    "href": "WWResume_Hosein.html#development-environment-tools",
+    "objectID": "index.html#development-environment-tools",
+    "href": "index.html#development-environment-tools",
     "title": "Professional Master Resume",
     "section": "Development Environment & Tools",
     "text": "Development Environment & Tools\n\nLinux\nVisual Studio Code\nGit\nDevOps Tools\nIAR Systems\nKeil\nAVR CodeVision"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "\nسید حسین هاشمی رودمعجنی\n",
-    "section": "",
-    "text": "سید حسین هاشمی رودمعجنی\n\n\n ☎ ۰۹۱۲ ۷۲۱ ۹۲۱۰ \n ✉ h.hashemirud@gmail.com \n GitHub \n Online Resume \n\n\n\nدر زمینه مهندسی برق، با گرایش الکترونیک و کنترل، در زمینه ی طراحی سخت افزار و نرم افزار فعالیت می‌کنم و در پروژه‌های مرتبط با سیستم‌های کنترلی، الکترونیک، میکروکنترلرها و رباتیک تجربه دارم. همچنین در سال‌های اخیر از هوش مصنوعی در توسعه و طراحی سیستم‌های رباتیکی استفاده کرده‌ام. فردی منظم، صبور و مسئولیت‌پذیر هستم و در انجام کارها پشتکار و دقت زیادی دارم. روحیه کار تیمی بالایی دارم و در محیط‌های کاری و پروژه‌ای، همکاری و تعامل با دیگران را ارزشمند می‌دانم. علاقه‌مند به یادگیری، حل مسئله و مشارکت در پروژه‌های مهندسی و فناورانه هستم.\n\nپروژه ها\n\nطراحی بی سیم دستگاه پزشکی پالس اکسی متر، سال ۸۸\nطراحی کنترل کننده ی فازی برای ربات ژیمناست با سه بازو و دو عملگر، سال ۹۰\nترسیم خروجی توابع با منطق فازی، سال ۹۰\nبررسی رویت پذیری سیستم دینامیک الاستیک غیرخطی، سالهای ۹۰ و ۹۱\nطراحی کنترلر برای سخت افزار در حلقه ی جسم پرنده، سال ۹۲\nبرنامه نویسی میکروکنترلرهای Atmel و ARM برای تسترها و تجهیزات ذخیره ی داده، سالهای ۹۴ و ۹۵\nطراحی گرافیکی مدار چهارلایه ی PCB ذخیره ساز داده، سال ۹۵\nطراحی گرافیکی مدار چهارلایه ی PCB ذخیره ساز تصویر، سال ۹۶\nمونتاژ قطعات الکترونیک روی برد PCB ، و هماهنگی با واحد مکانیک برای طراحی جعبه ی آن، سال ۹۵\nترجمه ی دوره ی امنیت صنعتی SANS، ، برای امنیت شبکه های صنعتی و ارائه ی آن، سال ۹۷\nنصب ماشین Speed Goat متلب بعنوان هسته ی پردازشی بروی ماشین غارکن، سال ۱۴۰۰\nانکریپت داده به روش CKKS برای شبکه های Federated Learningِ، سال ۱۴۰۱\nطراحی نرم افزار الگوریتم Minimum Cost Spanning Tree، سال ۱۴۰۱\nموقعیت یاب سه بعدی معدنچی با bluetooth beacons و طراحی برنامه ی iOS آن، سال ۱۴۰۲\nطراحی دیتابیس برای پروژه ی موقعیت یاب سه بعدی، سال ۱۴۰۲\nحل مسئله ی بهینه سازی فرار معدنچیان از معدن به هنگام رخداد سانحه، سال ۱۴۰۳\nارائه ی راه حل برای مسائل leetcode، سال های ۱۴۰۱ و ۱۴۰۲\nبرنامه نویسی شئ گرای اداره ی یک فروشگاه کتاب، سال ۱۴۰۱\nبرنامه نویسی شئ گرای اداره ی یک بیمارستان، سال ۱۴۰۱\nاندازه گیری تاخیر زمان حقیقی در ارتباط سریال بین Host و میکروکنترلر ARM، سال ۱۴۰۴\nطراحی عامل هوش مصنوعی (AI Agent) ، مدرن برای سیستمهای رباتیک، سال های ۱۴۰۴ تا ۱۴۰۵\nطراحی برد تولید ولتاژ ترنزینت القایی با فرکانس ۱۰ هرتز برای انجام تست استاندارد DO160 سکشن ۱۹، سال ۱۴۰۵.\nطراحی گرافیکی برد PCB دو لایه ی کنترل ربات obstacle avoidance بوسیله ی میکروکنترلر ARM، سال ۱۴۰۵.\nطراحی برد USB برای اف پی جی ای XC7A35T-CSG324 جهت تبادل داده ی سریال و USB، سال ۱۴۰۵.\nطراحی و پیاده‌سازی سیستم کنترل موقعیت و حرکت موتور DC با استفاده از FPGA مدل Xilinx Spartan-3E (XC3S250E-4VQG100I): توسعه یک سیستم کنترل دیجیتال برای تنظیم زاویه پشتی صندلی هواپیما با قابلیت تنظیم زاویه تا ۴۵ درجه؛ شامل طراحی و پیاده‌سازی ماژول‌های ارتباط سریال UART، کنترل سرعت موتور با PWM، دریافت بازخورد موقعیت از انکودر افزایشی (Incremental Encoder)، طراحی و پیاده‌سازی کنترل‌کننده PID و راه‌اندازی درایور موتور H-Bridge. توسعه سخت‌افزار و منطق کنترلی با زبان Verilog و ابزارهای متن‌باز سنتز و پیاده‌سازی FPGA، سال ۱۴۰۵.\n\n\n\nسوابق شغلی\n\nمهندس برق کنترل، پژوهشکده ی صنعت برق، سالهای ۹۲ تا ۹۳، تهران\nمهندس برق الکترونیک، پژوهشکده ی صنعت برق، سالهای ۹۳ تا ۹۶، تهران\nنویسنده ی گروه امنیت شبکه های صنعتی، فرازپژوهان دانش، سال ۹۷ تا ۹۸، تهران\nمهندس برق، کنترل و الکترونیک، فرازپژوهان دانش، سال های ۱۴۰۰ تا ۱۴۰۳\nمهندس برق کنترل، سامانه صنعت طاها، تابستان ۱۴۰۴، تهران\nتوسعه ی دهنده ی عامل هوش مصنوعی، دورکاری، سالهای ۱۴۰۴ و ۱۴۰۵\nمهندس برق، شرکت آمین، سال ۱۴۰۵\n\n\n\nدوره ها\n\nدوره ی برق صنعتی، تئوری و آزمایشگاه، سال ۱۴۰۵، مجتمع فنی\nدوره ی زبان برنامه نویسی پایتون، سال ۱۴۰۲، Udemy\nدوره ی الگوریتم و ساختار داده ی پایتون، سال ۱۴۰۲، Udemy\n\n\n\nنرم افزارها\n\n\nPython & its packages: NumPy, Pandas, SciPy, Scikit-Learn, Keras, PyTorch, TensorFlow, Matplotlib, Scrapy, BeautifulSoup.\nSQL(postgre), Modern C++, html and CSS, Linux OS, Microsoft Office, VSCode, AI chatbots, AI Agent API Developers.\nIAR Systems, KEIL, Altium Designer, KiCAD, AVR CodeVision, Matlab & Simulink.\nVerilog HDL, Yosys, nextpnr, Project X-Ray, GTKWave, KiCad, Ubuntu Linux .\n\n\n\n\nتحصیلات\n۱- کارشناسی ارشد مهندسی برق کنترل، دانشگاه صنعتی امیرکبیر، تهران\n۲- کارشناسی مهندسی پزشکی، دانشگاه شاهد، تهران\nاطلاعات شخصی من به شرح زیر است:\n\nمجرد\nمتولد دی سال ۶۴\nدارای معافیت کفالت\nساکن بلوار کاشانی، تهران\nبه زبان انگلیسی در حد (Proficient) C2 مسلط هستم.\n\n۱۳ مهر ۱۴۰۵"
   }
 ]
