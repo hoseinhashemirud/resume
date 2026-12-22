@@ -513,7 +513,7 @@ Selected coursework:
 | Language | Proficiency |
 |:---|:---|
 | Persian | Native |
-| English | Advanced (C1) – Evolve Level 5C Certificate, Iran Europe Institute |
+| English | Advanced (C1), Iran Europe Institute |
 ---
 
 ::: {style="text-align: center; color: #526579; font-size: 8pt;"}
