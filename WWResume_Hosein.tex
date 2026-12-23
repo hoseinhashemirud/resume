@@ -1,0 +1,965 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  9.5pt,
+  a4paper,
+]{article}
+
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else  
+    % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[top=15mm,bottom=15mm,left=18mm,right=18mm]{geometry}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{resumeBlue}{HTML}{1F5A85}
+\definecolor{resumeNavy}{HTML}{17324D}
+\definecolor{resumeTeal}{HTML}{168C8C}
+\definecolor{resumeLight}{HTML}{EAF2F7}
+\definecolor{resumeGray}{HTML}{526579}
+\definecolor{resumeRule}{HTML}{D5E0E8}
+
+\setmainfont{TeX Gyre Heros}
+\setsansfont{TeX Gyre Heros}
+\renewcommand{\familydefault}{\sfdefault}
+
+\titleformat{\section}
+  {\Large\bfseries\color{resumeNavy}}
+  {}{0em}{}
+  [\vspace{-0.35em}\color{resumeTeal}\titlerule]
+
+\titleformat{\subsection}
+  {\large\bfseries\color{resumeBlue}}
+  {}{0em}{}
+
+\titlespacing*{\section}{0pt}{1.1em}{0.55em}
+\titlespacing*{\subsection}{0pt}{0.7em}{0.25em}
+
+\setlist[itemize]{
+  leftmargin=1.35em,
+  itemsep=0.15em,
+  topsep=0.2em,
+  parsep=0pt
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.28em}
+\renewcommand{\arraystretch}{1.15}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=resumeBlue,
+  urlcolor=resumeBlue,
+  citecolor=resumeBlue,
+  pdfauthor={Seyed Hosein Hashemi Rudmajani},
+  pdftitle={Professional Master Resume}
+}
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figure}
+\else
+  \newcommand\figurename{Figure}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+
+\ifLuaTeX
+\usepackage[bidi=basic]{babel}
+\else
+\usepackage[bidi=default]{babel}
+\fi
+\babelprovide[main,import]{english}
+% get rid of language-specific shorthands (see #6817):
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  pdftitle={Professional Master Resume},
+  pdfauthor={Seyed Hosein Hashemi Rudmajani},
+  pdflang={en},
+  colorlinks=true,
+  linkcolor={resumeBlue},
+  filecolor={Maroon},
+  citecolor={resumeBlue},
+  urlcolor={resumeBlue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Professional Master Resume}
+\author{Seyed Hosein Hashemi Rudmajani}
+\date{}
+
+\begin{document}
+\maketitle
+
+
+\section{SEYED HOSEIN HASHEMI
+RUDMAJANI}\label{seyed-hosein-hashemi-rudmajani}
+
+\textbf{INTERDISCIPLINARY ELECTRICAL \& COMPUTER ENGINEER}
+
+Control Systems \textbar{} Embedded Hardware \& Software \textbar{} FPGA
+\textbar{} Python \textbar{} AI \& Robotics
+
+Tehran, Iran
+
+\textbf{Email:}
+\href{mailto:h.hashemirud@gmail.com}{\nolinkurl{h.hashemirud@gmail.com}}\\
+\textbf{Phone:} +98 912 721 9210
+
+\textbf{Portfolio:}
+\href{https://hoseinhashemirud.github.io/resume/}{hoseinhashemirud.github.io/resume}\\
+\textbf{GitHub:}
+\href{https://github.com/hoseinhashemirud}{github.com/hoseinhashemirud}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{PROFESSIONAL PROFILE}\label{professional-profile}
+
+Interdisciplinary Electrical and Computer Engineer with an academic and
+practical background spanning control engineering, nonlinear systems,
+embedded electronics, real-time computing, FPGA development, software
+programming, and applied artificial intelligence.
+
+My engineering capabilities extend from mathematical modelling and
+control theory to electronic hardware design, microcontroller
+programming, FPGA-based digital systems, and software development. I am
+particularly interested in designing and implementing integrated systems
+in which hardware, firmware, algorithms, and intelligent software work
+together.
+
+My programming experience includes Python, C, C++, scientific computing,
+algorithm implementation, database technologies, and machine-learning
+frameworks. My graduate-level Computer Science studies at the University
+of Nevada, Reno provided academic exposure to machine intelligence, deep
+learning, operating systems, algorithms, databases, and computational
+methods.
+
+My professional objective is to contribute to research and engineering
+projects involving control systems, embedded platforms, robotics,
+intelligent automation, digital hardware, and integrated
+hardware-software solutions.
+
+\section{CORE ENGINEERING EXPERTISE}\label{core-engineering-expertise}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Areas of Expertise
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Control Engineering & Control theory, nonlinear dynamics, system
+observability, feedback control, modelling and simulation \\
+Embedded Systems & ARM and AVR microcontrollers, embedded programming,
+real-time systems, hardware interfacing \\
+FPGA \& Digital Hardware & Verilog HDL, RTL development, digital design,
+FPGA interfacing, synthesis and simulation \\
+Software Development & Python programming, C/C++, algorithm
+implementation, object-oriented programming \\
+Artificial Intelligence & Machine learning, deep learning, intelligent
+applications, AI frameworks \\
+Robotics & Robotic control, embedded robotics, sensor integration,
+intelligent robotic systems \\
+Electronics \& PCB Design & Electronic circuit design, multilayer PCB
+design, hardware integration \\
+Data \& Optimization & Mathematical optimization, database technologies,
+data processing, computational methods \\
+\end{longtable}
+
+\section{PROFESSIONAL EXPERIENCE}\label{professional-experience}
+
+\subsection{Servo-Mechanism Control
+Engineer}\label{servo-mechanism-control-engineer}
+
+\textbf{Samane ST} \textbar{} March 2025 -- May 2025
+
+\begin{itemize}
+\tightlist
+\item
+  Worked on servo-mechanism and control engineering activities.
+\item
+  Applied electrical engineering and control-system knowledge to
+  engineering tasks.
+\end{itemize}
+
+\subsection{AI Agent Developer}\label{ai-agent-developer}
+
+\textbf{Independent / Project-Based Work} \textbar{} 2025 -- 2026
+
+\begin{itemize}
+\tightlist
+\item
+  Developed an AI-agent concept intended for robotic systems.
+\item
+  Explored the integration of intelligent software components with
+  robotic applications.
+\end{itemize}
+
+\subsection{Technical Writer \& Control
+Engineer}\label{technical-writer-control-engineer}
+
+\textbf{Farazpajouhan Danesh} \textbar{} March 2018 -- February 2019
+
+\begin{itemize}
+\tightlist
+\item
+  Worked on technical documentation related to industrial network
+  security and control engineering.
+\item
+  Prepared technical material involving industrial engineering concepts
+  and systems.
+\end{itemize}
+
+\subsection{Electrical Engineer -- Control \&
+Electronics}\label{electrical-engineer-control-electronics}
+
+\textbf{Control Research Center for the Industry} \textbar{} Tehran,
+Iran \textbar{} March 2013 -- November 2017
+
+\begin{itemize}
+\tightlist
+\item
+  Worked in electrical engineering, control systems, and electronics.
+\item
+  Contributed to engineering activities involving control and electronic
+  systems.
+\end{itemize}
+
+\subsection{Electrical / Control / Electronics
+Engineer}\label{electrical-control-electronics-engineer}
+
+\textbf{Ameen Co.} \textbar{} 2026
+
+\begin{itemize}
+\tightlist
+\item
+  Undertook engineering activities involving electrical systems,
+  control, and electronics.
+\end{itemize}
+
+\section{ACADEMIC \& RESEARCH
+EXPERIENCE}\label{academic-research-experience}
+
+\subsection{Research Assistant}\label{research-assistant}
+
+\textbf{Paul Laxalt Mining Research Center, University of Nevada,
+Reno}\\
+August 2023 -- July 2024
+
+\begin{itemize}
+\tightlist
+\item
+  Designed an iOS application and used Bluetooth beacons to implement an
+  indoor positioning system for miners.
+\item
+  Conducted mathematical optimization research on open-pit mine dynamics
+  to improve miner passage and evacuation planning.
+\item
+  Worked on the integration of positioning technologies, software
+  applications, and mathematical methods for mining safety.
+\end{itemize}
+
+\subsection{Research Assistant}\label{research-assistant-1}
+
+\textbf{Paul Laxalt Mining Research Center, University of Nevada,
+Reno}\\
+June 2022 -- July 2022
+
+\begin{itemize}
+\tightlist
+\item
+  Configured and integrated a Speedgoat real-time computing system on an
+  excavator.
+\item
+  Used MATLAB/Simulink Real-Time for real-time system integration.
+\end{itemize}
+
+\subsection{Research Assistant}\label{research-assistant-2}
+
+\textbf{S.K.Y. Nikravesh Laboratory, Amirkabir University of
+Technology}\\
+July 2010 -- January 2013
+
+\begin{itemize}
+\tightlist
+\item
+  Evaluated and analyzed the observability of nonlinear elastic vehicle
+  dynamics.
+\item
+  Investigated nonlinear system behaviour and observability in
+  generalized coordinates.
+\end{itemize}
+
+\section{SELECTED ENGINEERING \& SOFTWARE
+PROJECTS}\label{selected-engineering-software-projects}
+
+\subsection{1. FPGA-Based Closed-Loop Motor Control
+System}\label{fpga-based-closed-loop-motor-control-system}
+
+\textbf{Technology:} Verilog HDL, FPGA, UART, PWM, Quadrature Encoder
+
+Designed and implemented an FPGA-based motor-control system for an
+electromechanical seat-backrest adjustment application.
+
+\begin{itemize}
+\tightlist
+\item
+  Developed UART reception and command-decoding modules.
+\item
+  Implemented PWM generation for motor-speed control.
+\item
+  Developed quadrature encoder interfacing for position and direction
+  feedback.
+\item
+  Implemented motor-driver control logic.
+\item
+  Developed motor-speed calculation and position-related processing.
+\item
+  Integrated digital control components into a closed-loop motor-control
+  architecture.
+\item
+  Designed the system for accurate bidirectional motor operation and
+  controlled angular adjustment.
+\end{itemize}
+
+\subsection{2. STM32H753 Embedded Systems Development
+Platform}\label{stm32h753-embedded-systems-development-platform}
+
+\textbf{Hardware:} STM32H753I-EVAL, STM32H753XIH6, ARM Cortex-M7
+
+Developed an integrated embedded-systems platform using the STM32H753
+evaluation board.
+
+\begin{itemize}
+\tightlist
+\item
+  Worked with the ARM Cortex-M7 microcontroller architecture.
+\item
+  Organized embedded firmware into modular and reusable components.
+\item
+  Studied and implemented microcontroller peripherals and hardware
+  interfaces.
+\item
+  Developed a structured firmware environment for embedded-systems
+  experimentation.
+\item
+  Prepared the project architecture for hardware demonstrations,
+  documentation, and testing.
+\end{itemize}
+
+\subsection{3. Miner Indoor Positioning and 3D
+Localization}\label{miner-indoor-positioning-and-3d-localization}
+
+\textbf{Technology:} Bluetooth Beacons, iOS Development, Database
+Systems
+
+\begin{itemize}
+\tightlist
+\item
+  Designed an iOS application for an indoor miner-positioning system.
+\item
+  Used Bluetooth beacons to support indoor localization.
+\item
+  Worked on a 3D miner-localization concept.
+\item
+  Designed a database for the positioning application.
+\end{itemize}
+
+\subsection{4. Mathematical Optimization for Mining
+Evacuation}\label{mathematical-optimization-for-mining-evacuation}
+
+\textbf{Technology:} Mathematical Modelling, Optimization
+
+\begin{itemize}
+\tightlist
+\item
+  Investigated open-pit mine dynamics.
+\item
+  Formulated optimization problems related to miner passage and
+  evacuation planning.
+\item
+  Applied mathematical methods to improve evacuation-route planning.
+\end{itemize}
+
+\subsection{5. Nonlinear Elastic System
+Observability}\label{nonlinear-elastic-system-observability}
+
+\textbf{Technology:} Control Theory, Nonlinear Dynamics, Mathematical
+Modelling
+
+\begin{itemize}
+\tightlist
+\item
+  Investigated observability in generalized coordinates for nonlinear
+  elastic systems.
+\item
+  Studied nonlinear elastic flight-vehicle dynamics.
+\item
+  Conducted research on observability analysis.
+\end{itemize}
+
+\subsection{6. Fuzzy Control of a Three-Arm Gymnast
+Robot}\label{fuzzy-control-of-a-three-arm-gymnast-robot}
+
+\textbf{Technology:} Fuzzy Logic, Robotic Control
+
+\begin{itemize}
+\tightlist
+\item
+  Designed a fuzzy controller for a three-arm gymnast robot with two
+  actuators.
+\item
+  Applied intelligent control concepts to robotic motion.
+\end{itemize}
+
+\subsection{7. Hardware-in-the-Loop Control
+System}\label{hardware-in-the-loop-control-system}
+
+\textbf{Technology:} Control Systems, Hardware-in-the-Loop
+
+\begin{itemize}
+\tightlist
+\item
+  Developed a controller for a flying-body hardware-in-the-loop system.
+\item
+  Worked with control-system concepts for real-time hardware
+  integration.
+\end{itemize}
+
+\subsection{8. Embedded Instrumentation and Data
+Acquisition}\label{embedded-instrumentation-and-data-acquisition}
+
+\textbf{Technology:} Atmel, ARM Microcontrollers, Embedded C
+
+\begin{itemize}
+\tightlist
+\item
+  Programmed Atmel and ARM microcontrollers for test equipment.
+\item
+  Worked on embedded data-acquisition systems.
+\item
+  Implemented microcontroller-based hardware interfaces.
+\end{itemize}
+
+\subsection{9. Privacy-Preserving Machine
+Learning}\label{privacy-preserving-machine-learning}
+
+\textbf{Technology:} Python, CKKS, Federated Learning
+
+\begin{itemize}
+\tightlist
+\item
+  Implemented CKKS-based data encryption for federated-learning
+  networks.
+\item
+  Explored privacy-preserving techniques for distributed
+  machine-learning applications.
+\end{itemize}
+
+\subsection{10. PCB and Electronic Hardware
+Design}\label{pcb-and-electronic-hardware-design}
+
+\textbf{Technology:} Altium Designer, KiCad, ARM, FPGA
+
+\begin{itemize}
+\tightlist
+\item
+  Designed multilayer PCBs for data and image storage applications.
+\item
+  Designed a two-layer PCB for an ARM-microcontroller-based
+  obstacle-avoidance robot.
+\item
+  Designed a USB interface board for an FPGA development platform.
+\end{itemize}
+
+\subsection{11. Algorithm and Software
+Development}\label{algorithm-and-software-development}
+
+\textbf{Technology:} Python, C++, Algorithms, Data Structures
+
+\begin{itemize}
+\tightlist
+\item
+  Implemented a Minimum Cost Spanning Tree algorithm.
+\item
+  Worked on algorithmic programming problems.
+\item
+  Completed object-oriented programming exercises, including a bookshop
+  management problem.
+\item
+  Studied algorithm design and computational problem-solving.
+\end{itemize}
+
+\subsection{12. Embedded Serial Communication
+Analysis}\label{embedded-serial-communication-analysis}
+
+\textbf{Technology:} ARM Microcontrollers, Serial Communication
+
+\begin{itemize}
+\tightlist
+\item
+  Measured communication latency between a host computer and an ARM
+  microcontroller.
+\item
+  Investigated communication performance in embedded systems.
+\end{itemize}
+
+\subsection{13. Wireless Pulse Oximeter Signal
+Monitoring}\label{wireless-pulse-oximeter-signal-monitoring}
+
+\textbf{Technology:} ATmega128, RF Modules, MATLAB
+
+\begin{itemize}
+\tightlist
+\item
+  Developed an undergraduate project involving wireless transmission of
+  pulse-oximeter signals.
+\item
+  Used an ATmega128 microcontroller and RF modules.
+\item
+  Implemented MATLAB-based signal monitoring.
+\item
+  The project was associated with a registered national patent.
+\end{itemize}
+
+\section{EDUCATION}\label{education}
+
+\subsection{Master of Science in Electrical Engineering -- Control
+Systems}\label{master-of-science-in-electrical-engineering-control-systems}
+
+\textbf{Amirkabir University of Technology} \textbar{} Tehran, Iran\\
+August 2010 -- October 2012
+
+\textbf{Thesis:} Observability of Nonlinear Elastic Dynamics
+
+Research focused on nonlinear system modelling and observability
+analysis.
+
+\subsection{Bachelor of Science in Electrical Engineering -- Clinical
+Biomedical
+Engineering}\label{bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering}
+
+\textbf{Shahed University} \textbar{} Tehran, Iran\\
+August 2004 -- October 2009
+
+\textbf{Undergraduate Project:} Wireless Transmission and MATLAB
+Monitoring of Pulse Oximeter Signals Using ATmega128 and RF Modules.
+
+Registered national patent associated with the project.
+
+\subsection{Graduate-Level Computer Science
+Studies}\label{graduate-level-computer-science-studies}
+
+\textbf{University of Nevada, Reno} \textbar{} Reno, Nevada, USA
+
+Completed 30 graduate-level credits in Computer Science and related
+technical subjects.
+
+Selected coursework:
+
+\begin{itemize}
+\tightlist
+\item
+  Machine Intelligence Systems
+\item
+  Deep Learning
+\item
+  Game Theory
+\item
+  Deterministic Operations Research
+\item
+  Principles of Computer Operating Systems
+\item
+  Analysis of Algorithms
+\item
+  Topics in Computer Science
+\item
+  Cryptography and Blockchain
+\item
+  Database Management Systems
+\item
+  Evolutionary Computing
+\end{itemize}
+
+\emph{An official academic transcript is available. This entry
+represents graduate coursework and does not claim an awarded Computer
+Science degree.}
+
+\section{TEACHING EXPERIENCE}\label{teaching-experience}
+
+\subsection{Teaching Assistant -- Physics for Engineers and
+Scientists}\label{teaching-assistant-physics-for-engineers-and-scientists}
+
+\textbf{University of Nevada, Reno} \textbar{} August 2022 -- August
+2023
+
+\begin{itemize}
+\tightlist
+\item
+  Supported and instructed undergraduate physics courses.
+\item
+  Assisted students across Fall, Spring, and Summer semesters.
+\end{itemize}
+
+\subsection{Teaching Assistant -- Control Systems
+Laboratory}\label{teaching-assistant-control-systems-laboratory}
+
+\textbf{University of Nevada, Reno} \textbar{} August 2021 -- May 2022
+
+\begin{itemize}
+\tightlist
+\item
+  Conducted laboratory sessions for undergraduate control-systems
+  courses.
+\item
+  Supported practical learning activities during Fall and Spring
+  semesters.
+\end{itemize}
+
+\section{PUBLICATION}\label{publication}
+
+\textbf{Investigating Observability in Generalized Coordinates for a
+Nonlinear Elastic Flight Vehicle}
+
+13th Iranian Aerospace Society Conference, University of Tehran, March
+2014.
+
+\section{TECHNICAL SKILLS}\label{technical-skills}
+
+\subsection{Programming \& Software
+Development}\label{programming-software-development}
+
+\begin{itemize}
+\tightlist
+\item
+  Python
+\item
+  C
+\item
+  C++
+\item
+  SQL
+\item
+  PostgreSQL
+\item
+  HTML
+\item
+  CSS
+\item
+  Object-Oriented Programming
+\item
+  Algorithms and Data Structures
+\end{itemize}
+
+\subsection{Python \& Scientific
+Computing}\label{python-scientific-computing}
+
+\begin{itemize}
+\tightlist
+\item
+  NumPy
+\item
+  Pandas
+\item
+  SciPy
+\item
+  Matplotlib
+\item
+  scikit-learn
+\item
+  Keras
+\item
+  PyTorch
+\item
+  TensorFlow
+\item
+  Scrapy
+\item
+  BeautifulSoup
+\end{itemize}
+
+\subsection{Control \& Modelling}\label{control-modelling}
+
+\begin{itemize}
+\tightlist
+\item
+  MATLAB
+\item
+  Simulink
+\item
+  Speedgoat
+\item
+  Nonlinear Systems
+\item
+  Control Theory
+\item
+  System Observability
+\item
+  Mathematical Optimization
+\item
+  Real-Time Systems
+\end{itemize}
+
+\subsection{Embedded Systems \&
+Microcontrollers}\label{embedded-systems-microcontrollers}
+
+\begin{itemize}
+\tightlist
+\item
+  ARM Microcontrollers
+\item
+  AVR / Atmel Microcontrollers
+\item
+  STM32
+\item
+  Embedded C
+\item
+  Microcontroller Peripherals
+\item
+  Hardware Interfacing
+\item
+  Data Acquisition
+\item
+  Real-Time Computing
+\end{itemize}
+
+\subsection{FPGA \& Digital Design}\label{fpga-digital-design}
+
+\begin{itemize}
+\tightlist
+\item
+  Verilog HDL
+\item
+  RTL Design
+\item
+  Yosys
+\item
+  ABC
+\item
+  nextpnr
+\item
+  Icarus Verilog
+\item
+  GTKWave
+\item
+  Project X-Ray
+\end{itemize}
+
+\subsection{Electronics \& PCB Design}\label{electronics-pcb-design}
+
+\begin{itemize}
+\tightlist
+\item
+  Altium Designer
+\item
+  KiCad
+\item
+  EPLAN
+\item
+  AutoCAD Electrical
+\item
+  Electronic Circuit Design
+\item
+  Multilayer PCB Design
+\item
+  Hardware Integration
+\end{itemize}
+
+\subsection{Development Environment \&
+Tools}\label{development-environment-tools}
+
+\begin{itemize}
+\tightlist
+\item
+  Linux
+\item
+  Visual Studio Code
+\item
+  Git
+\item
+  DevOps Tools
+\item
+  IAR Systems
+\item
+  Keil
+\item
+  AVR CodeVision
+\end{itemize}
+
+\section{COURSES \& CERTIFICATES}\label{courses-certificates}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Industrial Electricity -- Theory and Workshop} --- 60 hours,
+  2026.
+\item
+  \textbf{Evolve Level 5C English Language Certificate} --- Iran Europe
+  Institute, 2026.
+\item
+  \textbf{Python Programming} --- Udemy, 2023.
+\item
+  \textbf{Python Algorithms and Data Structures} --- Udemy, 2023.
+\end{itemize}
+
+\section{LANGUAGES}\label{languages}
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Language & Proficiency \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Persian & Native \\
+English & Evolve Level 5C certificate, Iran Europe Institute \\
+\end{longtable}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{SEYED HOSEIN HASHEMI RUDMAJANI}
+
+Electrical Engineering \textbar{} Control Systems \textbar{} Embedded
+Systems \textbar{} Software \& Intelligent Technologies
+
+
+
+
+\end{document}

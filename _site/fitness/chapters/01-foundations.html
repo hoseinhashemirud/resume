@@ -1,0 +1,1849 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.5.57">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>foundations – Seyed Hosein Hashemi</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../resume-english.css">
+</head>
+
+<body class="nav-sidebar docked nav-fixed">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Seyed Hosein Hashemi</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../../fitness/index.html" aria-current="page"> 
+<span class="menu-text">Exercise &amp; Fitness</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../fitness/chapters/01-foundations.html">Foundations</a></li><li class="breadcrumb-item"><a href="../../fitness/chapters/01-foundations.html">Chapter 01 — Building a Foundation for Physical Fitness</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Exercise &amp; Fitness</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Foundations</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/chapters/01-foundations.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Chapter 01 — Building a Foundation for Physical Fitness</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Exercise Physiology</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/chapters/02-exercise-physiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">02-exercise-physiology.html</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/chapters/03-cardiovascular-training.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">03-cardiovascular-training.html</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Training Methods</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/chapters/04-running.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">04-running.html</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/chapters/05-strength-training.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">05-strength-training.html</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/chapters/06-flexibility.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">06-flexibility.html</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Health and Recovery</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/chapters/07-nutrition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">07-nutrition.html</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/chapters/08-recovery.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">08-recovery.html</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../fitness/references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">references.html</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#chapter-01-building-a-foundation-for-physical-fitness" id="toc-chapter-01-building-a-foundation-for-physical-fitness" class="nav-link active" data-scroll-target="#chapter-01-building-a-foundation-for-physical-fitness"><span class="header-section-number">1</span> Chapter 01 — Building a Foundation for Physical Fitness</a>
+  <ul class="collapse">
+  <li><a href="#a-scientific-and-practical-guide-to-beginning-exercise" id="toc-a-scientific-and-practical-guide-to-beginning-exercise" class="nav-link" data-scroll-target="#a-scientific-and-practical-guide-to-beginning-exercise"><span class="header-section-number">1.1</span> A Scientific and Practical Guide to Beginning Exercise</a></li>
+  </ul></li>
+  <li><a href="#introduction-why-should-we-exercise" id="toc-introduction-why-should-we-exercise" class="nav-link" data-scroll-target="#introduction-why-should-we-exercise"><span class="header-section-number">2</span> 1. Introduction: Why Should We Exercise?</a></li>
+  <li><a href="#understanding-the-human-body-before-training" id="toc-understanding-the-human-body-before-training" class="nav-link" data-scroll-target="#understanding-the-human-body-before-training"><span class="header-section-number">3</span> 2. Understanding the Human Body Before Training</a>
+  <ul class="collapse">
+  <li><a href="#cardiovascular-system" id="toc-cardiovascular-system" class="nav-link" data-scroll-target="#cardiovascular-system"><span class="header-section-number">3.1</span> 2.1 Cardiovascular System</a></li>
+  <li><a href="#musculoskeletal-system" id="toc-musculoskeletal-system" class="nav-link" data-scroll-target="#musculoskeletal-system"><span class="header-section-number">3.2</span> 2.2 Musculoskeletal System</a></li>
+  <li><a href="#nervous-system-and-exercise" id="toc-nervous-system-and-exercise" class="nav-link" data-scroll-target="#nervous-system-and-exercise"><span class="header-section-number">3.3</span> 2.3 Nervous System and Exercise</a></li>
+  </ul></li>
+  <li><a href="#the-four-fundamental-components-of-physical-fitness" id="toc-the-four-fundamental-components-of-physical-fitness" class="nav-link" data-scroll-target="#the-four-fundamental-components-of-physical-fitness"><span class="header-section-number">4</span> 3. The Four Fundamental Components of Physical Fitness</a>
+  <ul class="collapse">
+  <li><a href="#cardiovascular-endurance" id="toc-cardiovascular-endurance" class="nav-link" data-scroll-target="#cardiovascular-endurance"><span class="header-section-number">4.1</span> 3.1 Cardiovascular Endurance</a></li>
+  <li><a href="#muscular-strength" id="toc-muscular-strength" class="nav-link" data-scroll-target="#muscular-strength"><span class="header-section-number">4.2</span> 3.2 Muscular Strength</a></li>
+  <li><a href="#flexibility-and-mobility" id="toc-flexibility-and-mobility" class="nav-link" data-scroll-target="#flexibility-and-mobility"><span class="header-section-number">4.3</span> 3.3 Flexibility and Mobility</a></li>
+  <li><a href="#balance-and-coordination" id="toc-balance-and-coordination" class="nav-link" data-scroll-target="#balance-and-coordination"><span class="header-section-number">4.4</span> 3.4 Balance and Coordination</a></li>
+  </ul></li>
+  <li><a href="#designing-your-first-four-week-exercise-programme" id="toc-designing-your-first-four-week-exercise-programme" class="nav-link" data-scroll-target="#designing-your-first-four-week-exercise-programme"><span class="header-section-number">5</span> 4. Designing Your First Four-Week Exercise Programme</a>
+  <ul class="collapse">
+  <li><a href="#week-one-adaptation" id="toc-week-one-adaptation" class="nav-link" data-scroll-target="#week-one-adaptation"><span class="header-section-number">5.1</span> 4.1 Week One: Adaptation</a>
+  <ul class="collapse">
+  <li><a href="#walking-technique" id="toc-walking-technique" class="nav-link" data-scroll-target="#walking-technique"><span class="header-section-number">5.1.1</span> Walking technique</a></li>
+  </ul></li>
+  <li><a href="#week-two-developing-endurance" id="toc-week-two-developing-endurance" class="nav-link" data-scroll-target="#week-two-developing-endurance"><span class="header-section-number">5.2</span> 4.2 Week Two: Developing Endurance</a></li>
+  <li><a href="#week-three-strength-development" id="toc-week-three-strength-development" class="nav-link" data-scroll-target="#week-three-strength-development"><span class="header-section-number">5.3</span> 4.3 Week Three: Strength Development</a></li>
+  <li><a href="#week-four-establishing-a-sustainable-routine" id="toc-week-four-establishing-a-sustainable-routine" class="nav-link" data-scroll-target="#week-four-establishing-a-sustainable-routine"><span class="header-section-number">5.4</span> 4.4 Week Four: Establishing a Sustainable Routine</a></li>
+  </ul></li>
+  <li><a href="#running-progressing-beyond-walking" id="toc-running-progressing-beyond-walking" class="nav-link" data-scroll-target="#running-progressing-beyond-walking"><span class="header-section-number">6</span> 5. Running: Progressing Beyond Walking</a>
+  <ul class="collapse">
+  <li><a href="#understanding-running-biomechanics" id="toc-understanding-running-biomechanics" class="nav-link" data-scroll-target="#understanding-running-biomechanics"><span class="header-section-number">6.1</span> 5.1 Understanding Running Biomechanics</a></li>
+  <li><a href="#beginner-run-walk-programme" id="toc-beginner-run-walk-programme" class="nav-link" data-scroll-target="#beginner-run-walk-programme"><span class="header-section-number">6.2</span> 5.2 Beginner Run-Walk Programme</a></li>
+  <li><a href="#running-technique" id="toc-running-technique" class="nav-link" data-scroll-target="#running-technique"><span class="header-section-number">6.3</span> 5.3 Running Technique</a></li>
+  </ul></li>
+  <li><a href="#strength-training-building-a-stronger-body" id="toc-strength-training-building-a-stronger-body" class="nav-link" data-scroll-target="#strength-training-building-a-stronger-body"><span class="header-section-number">7</span> 6. Strength Training: Building a Stronger Body</a>
+  <ul class="collapse">
+  <li><a href="#upper-body-training" id="toc-upper-body-training" class="nav-link" data-scroll-target="#upper-body-training"><span class="header-section-number">7.1</span> 6.1 Upper-Body Training</a></li>
+  <li><a href="#lower-body-training" id="toc-lower-body-training" class="nav-link" data-scroll-target="#lower-body-training"><span class="header-section-number">7.2</span> 6.2 Lower-Body Training</a></li>
+  <li><a href="#core-training" id="toc-core-training" class="nav-link" data-scroll-target="#core-training"><span class="header-section-number">7.3</span> 6.3 Core Training</a></li>
+  </ul></li>
+  <li><a href="#weekly-exercise-schedule" id="toc-weekly-exercise-schedule" class="nav-link" data-scroll-target="#weekly-exercise-schedule"><span class="header-section-number">8</span> 7. Weekly Exercise Schedule</a></li>
+  <li><a href="#nutrition-supporting-physical-adaptation" id="toc-nutrition-supporting-physical-adaptation" class="nav-link" data-scroll-target="#nutrition-supporting-physical-adaptation"><span class="header-section-number">9</span> 8. Nutrition: Supporting Physical Adaptation</a>
+  <ul class="collapse">
+  <li><a href="#macronutrients" id="toc-macronutrients" class="nav-link" data-scroll-target="#macronutrients"><span class="header-section-number">9.1</span> 8.1 Macronutrients</a></li>
+  <li><a href="#hydration" id="toc-hydration" class="nav-link" data-scroll-target="#hydration"><span class="header-section-number">9.2</span> 8.2 Hydration</a></li>
+  </ul></li>
+  <li><a href="#recovery-and-sleep" id="toc-recovery-and-sleep" class="nav-link" data-scroll-target="#recovery-and-sleep"><span class="header-section-number">10</span> 9. Recovery and Sleep</a></li>
+  <li><a href="#monitoring-your-physical-progress" id="toc-monitoring-your-physical-progress" class="nav-link" data-scroll-target="#monitoring-your-physical-progress"><span class="header-section-number">11</span> 10. Monitoring Your Physical Progress</a></li>
+  <li><a href="#safety-principles" id="toc-safety-principles" class="nav-link" data-scroll-target="#safety-principles"><span class="header-section-number">12</span> 11. Safety Principles</a></li>
+  <li><a href="#conclusion-exercise-as-a-long-term-investment" id="toc-conclusion-exercise-as-a-long-term-investment" class="nav-link" data-scroll-target="#conclusion-exercise-as-a-long-term-investment"><span class="header-section-number">13</span> 12. Conclusion: Exercise as a Long-Term Investment</a></li>
+  <li><a href="#further-development-designing-a-personal-fitness-programme" id="toc-further-development-designing-a-personal-fitness-programme" class="nav-link" data-scroll-target="#further-development-designing-a-personal-fitness-programme"><span class="header-section-number">14</span> 13. Further Development: Designing a Personal Fitness Programme</a>
+  <ul class="collapse">
+  <li><a href="#recommended-educational-resources" id="toc-recommended-educational-resources" class="nav-link" data-scroll-target="#recommended-educational-resources"><span class="header-section-number">14.1</span> Recommended Educational Resources</a></li>
+  <li><a href="#end-of-chapter-01" id="toc-end-of-chapter-01" class="nav-link" data-scroll-target="#end-of-chapter-01"><span class="header-section-number">14.2</span> End of Chapter 01</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-body" id="quarto-document-content">
+
+
+
+
+<section id="chapter-01-building-a-foundation-for-physical-fitness" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Chapter 01 — Building a Foundation for Physical Fitness</h1>
+<section id="a-scientific-and-practical-guide-to-beginning-exercise" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="a-scientific-and-practical-guide-to-beginning-exercise"><span class="header-section-number">1.1</span> A Scientific and Practical Guide to Beginning Exercise</h2>
+<hr>
+</section>
+</section>
+<section id="introduction-why-should-we-exercise" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> 1. Introduction: Why Should We Exercise?</h1>
+<p>Physical exercise is one of the most important investments in long-term health. It affects almost every physiological system, including the cardiovascular system, musculoskeletal system, nervous system, metabolic system, and immune system.</p>
+<p>Exercise is not simply a method of losing weight or developing muscles. It is a way of improving the body’s ability to perform physical and mental activities efficiently.</p>
+<p>A properly designed exercise programme can help achieve several objectives:</p>
+<ol type="1">
+<li>Improve cardiovascular health and circulation.</li>
+<li>Increase muscular strength and endurance.</li>
+<li>Improve balance, coordination, and flexibility.</li>
+<li>Support memory, attention, and cognitive performance.</li>
+<li>Improve sleep quality.</li>
+<li>Reduce the risk of several chronic diseases.</li>
+<li>Maintain physical independence as we age.</li>
+</ol>
+<p>The fundamental principle of beginning exercise is simple:</p>
+<p><strong>Start with a manageable workload, establish consistency, and progressively increase physical demands.</strong></p>
+<p>A beginner does not need an advanced gym programme, expensive equipment, or complicated training methods. What is needed is a structured approach.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/1.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Physical activity and general health.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/2.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>The relationship between exercise and physical fitness.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/3.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>An overview of the benefits of regular physical activity.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="understanding-the-human-body-before-training" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> 2. Understanding the Human Body Before Training</h1>
+<p>Before designing an exercise programme, it is useful to understand the main physiological systems involved.</p>
+<section id="cardiovascular-system" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="cardiovascular-system"><span class="header-section-number">3.1</span> 2.1 Cardiovascular System</h2>
+<p>The cardiovascular system consists primarily of:</p>
+<ul>
+<li>Heart</li>
+<li>Blood</li>
+<li>Arteries</li>
+<li>Veins</li>
+<li>Capillaries</li>
+</ul>
+<p>Its primary responsibility during exercise is to transport oxygen and nutrients to working muscles.</p>
+<p>When physical activity increases, muscles require more oxygen. Consequently:</p>
+<ul>
+<li>Heart rate increases.</li>
+<li>Cardiac output increases.</li>
+<li>Blood circulation becomes more active.</li>
+<li>Breathing becomes faster and deeper.</li>
+</ul>
+<p>Cardiac output is the volume of blood pumped by the heart per minute. It is calculated as:</p>
+<p><span class="math display">\[
+CO = HR \times SV
+\]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(CO\)</span> = Cardiac output.</li>
+<li><span class="math inline">\(HR\)</span> = Heart rate.</li>
+<li><span class="math inline">\(SV\)</span> = Stroke volume.</li>
+</ul>
+<p>Regular aerobic exercise can improve cardiovascular efficiency. Over time, the heart may become more effective at pumping blood, and the body can become better at delivering oxygen to working muscles.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/4.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Anatomical structure of the human heart.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/5.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>The cardiovascular circulation system.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/6.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Blood circulation through the human body.</figcaption>
+</figure>
+</div>
+</section>
+<section id="musculoskeletal-system" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="musculoskeletal-system"><span class="header-section-number">3.2</span> 2.2 Musculoskeletal System</h2>
+<p>The musculoskeletal system includes muscles, bones, joints, tendons, and ligaments.</p>
+<p>Resistance training stimulates muscular adaptation. Over time, muscles become stronger and better able to produce force.</p>
+<p>The primary muscle groups to develop are:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Muscle group</th>
+<th>Main function</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chest</td>
+<td>Pushing movements</td>
+</tr>
+<tr class="even">
+<td>Back</td>
+<td>Pulling movements and posture</td>
+</tr>
+<tr class="odd">
+<td>Shoulders</td>
+<td>Arm movement and stability</td>
+</tr>
+<tr class="even">
+<td>Biceps</td>
+<td>Elbow flexion</td>
+</tr>
+<tr class="odd">
+<td>Triceps</td>
+<td>Elbow extension</td>
+</tr>
+<tr class="even">
+<td>Abdominals</td>
+<td>Trunk stability</td>
+</tr>
+<tr class="odd">
+<td>Glutes</td>
+<td>Hip extension</td>
+</tr>
+<tr class="even">
+<td>Quadriceps</td>
+<td>Knee extension</td>
+</tr>
+<tr class="odd">
+<td>Hamstrings</td>
+<td>Knee flexion and hip extension</td>
+</tr>
+<tr class="even">
+<td>Calves</td>
+<td>Ankle movement</td>
+</tr>
+</tbody>
+</table>
+<p>Muscles produce movement by generating force and transmitting it through tendons to the skeleton. Bones provide structural support, while joints allow controlled movement.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/7.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Major skeletal muscles of the human body.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/8.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Anterior and posterior muscular anatomy.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/9.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>The human skeleton and major muscle groups.</figcaption>
+</figure>
+</div>
+</section>
+<section id="nervous-system-and-exercise" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="nervous-system-and-exercise"><span class="header-section-number">3.3</span> 2.3 Nervous System and Exercise</h2>
+<p>Exercise also affects the nervous system.</p>
+<p>Physical activity can influence:</p>
+<ul>
+<li>Blood flow to the brain.</li>
+<li>Neuroplasticity.</li>
+<li>Attention and executive functions.</li>
+<li>Mood regulation.</li>
+<li>Sleep quality.</li>
+</ul>
+<p>The nervous system coordinates muscular activity and helps the body respond to changing physical demands.</p>
+<p>During exercise, the brain and spinal cord communicate with muscles through motor neurons. Repeated practice improves coordination and movement efficiency.</p>
+<p>Aerobic exercise is particularly interesting because it supports brain health and may improve certain aspects of cognitive performance.</p>
+<p>This makes physical activity valuable not only for muscular development but also for maintaining cognitive function.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/10.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>The human brain and nervous system.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/11.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Central and peripheral nervous systems.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/12.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Neural communication and muscular control.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+</section>
+<section id="the-four-fundamental-components-of-physical-fitness" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> 3. The Four Fundamental Components of Physical Fitness</h1>
+<p>A balanced exercise programme should develop four major physical capabilities.</p>
+<section id="cardiovascular-endurance" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="cardiovascular-endurance"><span class="header-section-number">4.1</span> 3.1 Cardiovascular Endurance</h2>
+<p>Cardiovascular endurance is the ability of the heart and lungs to support sustained physical activity.</p>
+<p>Examples include:</p>
+<ul>
+<li>Walking</li>
+<li>Running</li>
+<li>Cycling</li>
+<li>Swimming</li>
+<li>Hiking</li>
+</ul>
+<p>For beginners, walking is usually the most accessible starting point.</p>
+<p>Cardiovascular endurance improves when the body becomes more efficient at delivering and using oxygen during physical activity.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/13.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Walking as an accessible cardiovascular exercise.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/14.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Running and aerobic endurance.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/15.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Cycling and cardiovascular conditioning.</figcaption>
+</figure>
+</div>
+</section>
+<section id="muscular-strength" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="muscular-strength"><span class="header-section-number">4.2</span> 3.2 Muscular Strength</h2>
+<p>Muscular strength refers to the maximum force a muscle or group of muscles can produce.</p>
+<p>Examples include:</p>
+<ul>
+<li>Squats</li>
+<li>Push-ups</li>
+<li>Pulling exercises</li>
+<li>Dumbbell exercises</li>
+<li>Resistance-band exercises</li>
+</ul>
+<p>Strength training helps improve the ability to perform everyday activities, maintain physical independence, and protect musculoskeletal health.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/16.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Bodyweight resistance exercises.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/17.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Muscular strength and resistance training.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/18.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Examples of strength-training movements.</figcaption>
+</figure>
+</div>
+</section>
+<section id="flexibility-and-mobility" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="flexibility-and-mobility"><span class="header-section-number">4.3</span> 3.3 Flexibility and Mobility</h2>
+<p>Flexibility describes the ability of muscles and other soft tissues to lengthen, while mobility describes the ability of joints to move through their available range of motion.</p>
+<p>Useful beginner exercises include:</p>
+<ul>
+<li>Hamstring stretching.</li>
+<li>Quadriceps stretching.</li>
+<li>Hip mobility exercises.</li>
+<li>Shoulder mobility exercises.</li>
+<li>Gentle spinal mobility exercises.</li>
+</ul>
+<p>Mobility is particularly important for maintaining comfortable movement and performing exercises with appropriate technique.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/19.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Basic stretching exercises.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/20.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Hip and lower-body mobility.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/21.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Shoulder and upper-body flexibility.</figcaption>
+</figure>
+</div>
+</section>
+<section id="balance-and-coordination" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="balance-and-coordination"><span class="header-section-number">4.4</span> 3.4 Balance and Coordination</h2>
+<p>Balance and coordination are important for everyday activities, injury prevention, and maintaining independence.</p>
+<p>Examples include:</p>
+<ul>
+<li>Standing on one leg.</li>
+<li>Heel-to-toe walking.</li>
+<li>Bird-dog exercises.</li>
+<li>Controlled bodyweight movements.</li>
+</ul>
+<p>Balance depends on information from the visual system, vestibular system, and sensory receptors in muscles and joints.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/22.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Single-leg balance exercise.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/23.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Coordination and controlled body movements.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/24.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Examples of balance and stability exercises.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+</section>
+<section id="designing-your-first-four-week-exercise-programme" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> 4. Designing Your First Four-Week Exercise Programme</h1>
+<p>The first month should focus on developing a sustainable exercise habit rather than achieving maximum physical performance.</p>
+<p>The programme has four progressive stages.</p>
+<section id="week-one-adaptation" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="week-one-adaptation"><span class="header-section-number">5.1</span> 4.1 Week One: Adaptation</h2>
+<p><strong>Objective:</strong> Introduce regular physical activity without excessive fatigue.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Activity</th>
+<th style="text-align: right;">Duration or repetitions</th>
+<th style="text-align: right;">Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Comfortable walking</td>
+<td style="text-align: right;">20 minutes</td>
+<td style="text-align: right;">5 days</td>
+</tr>
+<tr class="even">
+<td>Gentle stretching</td>
+<td style="text-align: right;">5 minutes</td>
+<td style="text-align: right;">Daily</td>
+</tr>
+<tr class="odd">
+<td>Bodyweight squats</td>
+<td style="text-align: right;">2 × 8</td>
+<td style="text-align: right;">2 days</td>
+</tr>
+<tr class="even">
+<td>Wall push-ups</td>
+<td style="text-align: right;">2 × 8</td>
+<td style="text-align: right;">2 days</td>
+</tr>
+</tbody>
+</table>
+<p>Walking should be comfortable. You should be able to speak in complete sentences.</p>
+<section id="walking-technique" class="level3" data-number="5.1.1">
+<h3 data-number="5.1.1" class="anchored" data-anchor-id="walking-technique"><span class="header-section-number">5.1.1</span> Walking technique</h3>
+<p>Pay attention to:</p>
+<ol type="1">
+<li>Maintain a natural upright posture.</li>
+<li>Look forward rather than continuously looking down.</li>
+<li>Keep your shoulders relaxed.</li>
+<li>Allow your arms to swing naturally.</li>
+<li>Wear comfortable walking shoes.</li>
+</ol>
+</section>
+</section>
+<section id="week-two-developing-endurance" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="week-two-developing-endurance"><span class="header-section-number">5.2</span> 4.2 Week Two: Developing Endurance</h2>
+<p><strong>Objective:</strong> Increase cardiovascular activity and introduce additional strength exercises.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Activity</th>
+<th style="text-align: right;">Duration or repetitions</th>
+<th style="text-align: right;">Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Brisk walking</td>
+<td style="text-align: right;">25 minutes</td>
+<td style="text-align: right;">5 days</td>
+</tr>
+<tr class="even">
+<td>Squats</td>
+<td style="text-align: right;">2 × 12</td>
+<td style="text-align: right;">2 days</td>
+</tr>
+<tr class="odd">
+<td>Wall push-ups</td>
+<td style="text-align: right;">2 × 10</td>
+<td style="text-align: right;">2 days</td>
+</tr>
+<tr class="even">
+<td>Plank</td>
+<td style="text-align: right;">2 × 15 seconds</td>
+<td style="text-align: right;">2 days</td>
+</tr>
+<tr class="odd">
+<td>Stretching</td>
+<td style="text-align: right;">5–8 minutes</td>
+<td style="text-align: right;">Daily</td>
+</tr>
+</tbody>
+</table>
+<p>Brisk walking should increase your breathing slightly without making conversation difficult.</p>
+</section>
+<section id="week-three-strength-development" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="week-three-strength-development"><span class="header-section-number">5.3</span> 4.3 Week Three: Strength Development</h2>
+<p><strong>Objective:</strong> Improve muscular endurance and introduce more comprehensive movements.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Exercise</th>
+<th style="text-align: right;">Sets</th>
+<th style="text-align: right;">Repetitions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bodyweight squats</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr class="even">
+<td>Incline push-ups</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>Glute bridges</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr class="even">
+<td>Plank</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">20 seconds</td>
+</tr>
+<tr class="odd">
+<td>Calf raises</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">15</td>
+</tr>
+</tbody>
+</table>
+<p>Perform strength training three times weekly if recovery is comfortable, leaving recovery time between sessions.</p>
+<p>Continue walking for approximately 30 minutes on five days per week.</p>
+</section>
+<section id="week-four-establishing-a-sustainable-routine" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="week-four-establishing-a-sustainable-routine"><span class="header-section-number">5.4</span> 4.4 Week Four: Establishing a Sustainable Routine</h2>
+<p><strong>Objective:</strong> Transition from introductory exercise to a regular fitness programme.</p>
+<p>Your targets should approach:</p>
+<ul>
+<li>150 minutes of moderate-intensity aerobic activity per week.</li>
+<li>Two or three strength-training sessions.</li>
+<li>Regular mobility exercises.</li>
+<li>Daily opportunities for light physical activity.</li>
+</ul>
+<p>The 150-minute target is a longer-term weekly goal, not a requirement to reach immediately.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/25.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Examples of beginner exercise movements.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/26.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>A structured physical activity programme.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/27.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Progressive development of exercise habits.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+</section>
+<section id="running-progressing-beyond-walking" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> 5. Running: Progressing Beyond Walking</h1>
+<p>Running is an effective form of aerobic exercise. It improves cardiovascular endurance, develops lower-body muscular endurance, and can become an enjoyable long-term physical activity.</p>
+<p>However, beginners should not immediately start running continuously for 30 minutes.</p>
+<p>The body needs time to adapt to the repetitive impact forces associated with running.</p>
+<section id="understanding-running-biomechanics" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="understanding-running-biomechanics"><span class="header-section-number">6.1</span> 5.1 Understanding Running Biomechanics</h2>
+<p>Running involves coordinated activity between the nervous system, muscles, joints, and cardiovascular system.</p>
+<p>The running gait cycle can be divided into two main phases:</p>
+<p><strong>1. Stance phase</strong></p>
+<p>The foot contacts the ground and supports the body’s weight.</p>
+<p><strong>2. Swing phase</strong></p>
+<p>The foot leaves the ground and moves forward in preparation for the next contact.</p>
+<p>Important muscles involved in running include:</p>
+<ul>
+<li>Gluteus maximus.</li>
+<li>Quadriceps.</li>
+<li>Hamstrings.</li>
+<li>Gastrocnemius.</li>
+<li>Soleus.</li>
+<li>Hip flexors.</li>
+<li>Core muscles.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/28.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>The human running gait cycle.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/29.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Foot contact and stance phase during running.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/30.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Muscular activity during running.</figcaption>
+</figure>
+</div>
+</section>
+<section id="beginner-run-walk-programme" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="beginner-run-walk-programme"><span class="header-section-number">6.2</span> 5.2 Beginner Run-Walk Programme</h2>
+<p>A run-walk programme allows the cardiovascular and musculoskeletal systems to adapt gradually.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Week</th>
+<th>Running</th>
+<th>Walking</th>
+<th>Sessions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>No running required</td>
+<td>20 minutes</td>
+<td>5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>1 minute</td>
+<td>3 minutes</td>
+<td>5 cycles</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>2 minutes</td>
+<td>3 minutes</td>
+<td>5 cycles</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>3 minutes</td>
+<td>2 minutes</td>
+<td>5 cycles</td>
+</tr>
+</tbody>
+</table>
+<p>Perform three run-walk sessions per week, with recovery days between sessions.</p>
+<p>Each session should begin with approximately five minutes of walking and finish with five minutes of easy walking.</p>
+<p>The progression is flexible. Repeat a week if necessary rather than increasing running time when your body is not ready.</p>
+</section>
+<section id="running-technique" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="running-technique"><span class="header-section-number">6.3</span> 5.3 Running Technique</h2>
+<p>Important technical considerations:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Head</td>
+<td>Neutral position</td>
+</tr>
+<tr class="even">
+<td>Eyes</td>
+<td>Look forward</td>
+</tr>
+<tr class="odd">
+<td>Shoulders</td>
+<td>Relaxed</td>
+</tr>
+<tr class="even">
+<td>Arms</td>
+<td>Naturally bent</td>
+</tr>
+<tr class="odd">
+<td>Torso</td>
+<td>Slight forward lean from ankles</td>
+</tr>
+<tr class="even">
+<td>Foot strike</td>
+<td>Natural and comfortable</td>
+</tr>
+<tr class="odd">
+<td>Stride</td>
+<td>Avoid excessively long strides</td>
+</tr>
+<tr class="even">
+<td>Breathing</td>
+<td>Natural and controlled</td>
+</tr>
+</tbody>
+</table>
+<p>You do not need to force a particular foot-strike pattern. Comfort and gradual adaptation are more important.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/31.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Correct running posture.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/32.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Arm and leg coordination during running.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/33.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Running technique and body alignment.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+</section>
+<section id="strength-training-building-a-stronger-body" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> 6. Strength Training: Building a Stronger Body</h1>
+<p>Walking and running develop cardiovascular endurance, but they do not adequately develop all muscular groups.</p>
+<p>Strength training should therefore become a permanent component of your fitness programme.</p>
+<section id="upper-body-training" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="upper-body-training"><span class="header-section-number">7.1</span> 6.1 Upper-Body Training</h2>
+<p>Recommended exercises:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Exercise</th>
+<th>Primary muscles</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Push-ups</td>
+<td>Chest, triceps</td>
+</tr>
+<tr class="even">
+<td>Resistance-band rows</td>
+<td>Back, biceps</td>
+</tr>
+<tr class="odd">
+<td>Biceps curls</td>
+<td>Biceps</td>
+</tr>
+<tr class="even">
+<td>Shoulder press</td>
+<td>Shoulders</td>
+</tr>
+<tr class="odd">
+<td>Triceps extensions</td>
+<td>Triceps</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lower-body-training" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="lower-body-training"><span class="header-section-number">7.2</span> 6.2 Lower-Body Training</h2>
+<p>Recommended exercises:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Exercise</th>
+<th>Primary muscles</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Squats</td>
+<td>Quadriceps, glutes</td>
+</tr>
+<tr class="even">
+<td>Lunges</td>
+<td>Quadriceps, glutes</td>
+</tr>
+<tr class="odd">
+<td>Glute bridges</td>
+<td>Glutes</td>
+</tr>
+<tr class="even">
+<td>Calf raises</td>
+<td>Calves</td>
+</tr>
+<tr class="odd">
+<td>Step-ups</td>
+<td>Legs and glutes</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="core-training" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="core-training"><span class="header-section-number">7.3</span> 6.3 Core Training</h2>
+<p>The core muscles stabilize the trunk and contribute to posture and movement control.</p>
+<p>Recommended exercises:</p>
+<ul>
+<li>Plank.</li>
+<li>Side plank.</li>
+<li>Bird dog.</li>
+<li>Dead bug.</li>
+</ul>
+<p>Start with two sets of each exercise, using repetitions and durations that allow you to maintain proper technique.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/34.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Upper-body resistance training.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/35.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Lower-body strength exercises.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/36.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Core stability and abdominal exercises.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+</section>
+<section id="weekly-exercise-schedule" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> 7. Weekly Exercise Schedule</h1>
+<p>A balanced weekly schedule combines cardiovascular training, resistance training, and recovery.</p>
+<p>Here is an example for someone who has completed the introductory stage.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>Main activity</th>
+<th style="text-align: right;">Duration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monday</td>
+<td>Walking + strength training</td>
+<td style="text-align: right;">40 min</td>
+</tr>
+<tr class="even">
+<td>Tuesday</td>
+<td>Brisk walking or run-walk</td>
+<td style="text-align: right;">30 min</td>
+</tr>
+<tr class="odd">
+<td>Wednesday</td>
+<td>Strength training + mobility</td>
+<td style="text-align: right;">35 min</td>
+</tr>
+<tr class="even">
+<td>Thursday</td>
+<td>Walking</td>
+<td style="text-align: right;">30 min</td>
+</tr>
+<tr class="odd">
+<td>Friday</td>
+<td>Strength training</td>
+<td style="text-align: right;">30 min</td>
+</tr>
+<tr class="even">
+<td>Saturday</td>
+<td>Running or cycling</td>
+<td style="text-align: right;">30 min</td>
+</tr>
+<tr class="odd">
+<td>Sunday</td>
+<td>Recovery and gentle walking</td>
+<td style="text-align: right;">15–20 min</td>
+</tr>
+</tbody>
+</table>
+<p>This is an example, not a requirement. Adjust the schedule according to your recovery and fitness level.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/37.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Weekly physical activity planning.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/38.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Combining cardiovascular and resistance training.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/39.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>A balanced weekly training routine.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="nutrition-supporting-physical-adaptation" class="level1" data-number="9">
+<h1 data-number="9"><span class="header-section-number">9</span> 8. Nutrition: Supporting Physical Adaptation</h1>
+<p>Exercise creates physiological demands. Nutrition provides the resources needed for recovery and adaptation.</p>
+<section id="macronutrients" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="macronutrients"><span class="header-section-number">9.1</span> 8.1 Macronutrients</h2>
+<p>There are three principal macronutrient categories.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Nutrient</th>
+<th>Main function</th>
+<th>Food sources</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Protein</td>
+<td>Muscle repair and maintenance</td>
+<td>Eggs, fish, chicken, beans</td>
+</tr>
+<tr class="even">
+<td>Carbohydrates</td>
+<td>Energy production</td>
+<td>Rice, oats, potatoes, fruits</td>
+</tr>
+<tr class="odd">
+<td>Fat</td>
+<td>Hormonal and cellular functions</td>
+<td>Olive oil, nuts, avocado</td>
+</tr>
+</tbody>
+</table>
+<p>Protein is particularly important when introducing resistance training.</p>
+<p>For healthy adults who exercise regularly, approximately 1.2–1.6 grams of protein per kilogram of body weight per day can be a reasonable starting range, depending on training volume and individual circumstances.</p>
+</section>
+<section id="hydration" class="level2" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="hydration"><span class="header-section-number">9.2</span> 8.2 Hydration</h2>
+<p>Water is essential for:</p>
+<ul>
+<li>Temperature regulation.</li>
+<li>Blood circulation.</li>
+<li>Nutrient transportation.</li>
+<li>Normal muscular function.</li>
+</ul>
+<p>Drink regularly throughout the day and pay attention to fluid losses during exercise.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/40.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Protein-rich foods and muscle recovery.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/41.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Carbohydrate sources for physical activity.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/42.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Hydration and fluid balance during exercise.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+</section>
+<section id="recovery-and-sleep" class="level1" data-number="10">
+<h1 data-number="10"><span class="header-section-number">10</span> 9. Recovery and Sleep</h1>
+<p>Muscular adaptation does not occur exclusively during exercise. Recovery is an essential part of the training process.</p>
+<p>Important recovery principles:</p>
+<ol type="1">
+<li>Avoid training the same muscle groups intensely on consecutive days.</li>
+<li>Maintain consistent sleep.</li>
+<li>Eat sufficient nutritious food.</li>
+<li>Drink enough water.</li>
+<li>Reduce training intensity when unusually fatigued.</li>
+<li>Distinguish normal muscular soreness from joint pain or injury.</li>
+</ol>
+<p>For most adults, seven to nine hours of sleep is a useful target.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/43.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>The importance of recovery after exercise.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/44.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Sleep and physiological recovery.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/45.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Muscular adaptation and rest.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="monitoring-your-physical-progress" class="level1" data-number="11">
+<h1 data-number="11"><span class="header-section-number">11</span> 10. Monitoring Your Physical Progress</h1>
+<p>A successful exercise programme should be measurable.</p>
+<p>You do not need expensive equipment. A notebook or spreadsheet is sufficient.</p>
+<p>Record the following:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Measurement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Body weight</td>
+<td>Weekly</td>
+</tr>
+<tr class="even">
+<td>Walking duration</td>
+<td>Minutes</td>
+</tr>
+<tr class="odd">
+<td>Running duration</td>
+<td>Minutes</td>
+</tr>
+<tr class="even">
+<td>Walking distance</td>
+<td>Kilometres</td>
+</tr>
+<tr class="odd">
+<td>Resting heart rate</td>
+<td>Beats/minute</td>
+</tr>
+<tr class="even">
+<td>Push-ups</td>
+<td>Repetitions</td>
+</tr>
+<tr class="odd">
+<td>Squats</td>
+<td>Repetitions</td>
+</tr>
+<tr class="even">
+<td>Sleep</td>
+<td>Hours</td>
+</tr>
+<tr class="odd">
+<td>Perceived fatigue</td>
+<td>1–10</td>
+</tr>
+</tbody>
+</table>
+<p>A smartwatch can provide additional information, but it is not essential.</p>
+<p>Avoid interpreting daily fluctuations as meaningful changes in fitness.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/46.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Recording physical training progress.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/47.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Monitoring heart rate during exercise.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/anatomy/48.jpeg" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Measuring improvements in physical fitness.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="safety-principles" class="level1" data-number="12">
+<h1 data-number="12"><span class="header-section-number">12</span> 11. Safety Principles</h1>
+<p>Before starting vigorous exercise, consider your current health, physical limitations, and exercise history.</p>
+<p>Start at low intensity and increase workload gradually.</p>
+<p>Stop exercising if you experience chest pain, faintness, unusual severe breathlessness, or other concerning symptoms. Seek medical assessment when appropriate. Anyone with known cardiovascular disease, significant joint problems, or relevant medical restrictions should discuss an appropriate exercise programme with a healthcare professional.</p>
+<p>Also remember:</p>
+<ul>
+<li>Warm up before demanding activity.</li>
+<li>Use appropriate footwear.</li>
+<li>Choose safe running surfaces.</li>
+<li>Avoid sudden increases in running distance.</li>
+<li>Do not exercise through significant pain.</li>
+</ul>
+<hr>
+</section>
+<section id="conclusion-exercise-as-a-long-term-investment" class="level1" data-number="13">
+<h1 data-number="13"><span class="header-section-number">13</span> 12. Conclusion: Exercise as a Long-Term Investment</h1>
+<p>The purpose of beginning exercise is not to achieve an impressive physical appearance within a few weeks.</p>
+<p>The real objective is to develop a body that is stronger, healthier, more resilient, and capable of performing physical activities throughout life.</p>
+<p>The most important principles are:</p>
+<ol type="1">
+<li>Consistency is more important than intensity.</li>
+<li>Cardiovascular exercise and resistance training complement each other.</li>
+<li>Running should be introduced progressively.</li>
+<li>Recovery is part of training.</li>
+<li>Nutrition supports physical adaptation.</li>
+<li>Progress should be measured over months rather than days.</li>
+</ol>
+<p><strong>A practical starting point is 20 minutes of walking every day, combined with two short strength-training sessions per week.</strong></p>
+<hr>
+</section>
+<section id="further-development-designing-a-personal-fitness-programme" class="level1" data-number="14">
+<h1 data-number="14"><span class="header-section-number">14</span> 13. Further Development: Designing a Personal Fitness Programme</h1>
+<p>Before developing an advanced programme, several individual parameters should be established.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Parameter</th>
+<th>Information required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Age</td>
+<td>Current age</td>
+</tr>
+<tr class="even">
+<td>Height</td>
+<td>Centimetres</td>
+</tr>
+<tr class="odd">
+<td>Weight</td>
+<td>Kilograms</td>
+</tr>
+<tr class="even">
+<td>Fitness level</td>
+<td>Beginner / Intermediate / Advanced</td>
+</tr>
+<tr class="odd">
+<td>Main objective</td>
+<td>Health / Strength / Endurance / Weight management</td>
+</tr>
+<tr class="even">
+<td>Training location</td>
+<td>Home / Gym / Outdoors</td>
+</tr>
+<tr class="odd">
+<td>Available time</td>
+<td>Minutes per day</td>
+</tr>
+<tr class="even">
+<td>Running experience</td>
+<td>None / Occasional / Regular</td>
+</tr>
+</tbody>
+</table>
+<p>These parameters will help determine appropriate exercise intensity, training volume, and progression.</p>
+<section id="recommended-educational-resources" class="level2" data-number="14.1">
+<h2 data-number="14.1" class="anchored" data-anchor-id="recommended-educational-resources"><span class="header-section-number">14.1</span> Recommended Educational Resources</h2>
+<ul>
+<li><a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity">WHO Physical Activity Guidelines</a></li>
+<li><a href="https://www.nhs.uk/live-well/exercise/">NHS Fitness and Exercise</a></li>
+<li><a href="https://acsm.org/">American College of Sports Medicine</a></li>
+</ul>
+<hr>
+</section>
+<section id="end-of-chapter-01" class="level2" data-number="14.2">
+<h2 data-number="14.2" class="anchored" data-anchor-id="end-of-chapter-01"><span class="header-section-number">14.2</span> End of Chapter 01</h2>
+<p><em>The next chapter will cover exercise physiology in greater depth: energy systems, aerobic and anaerobic metabolism, heart-rate zones, VO₂ max, muscular adaptation, and the science of progressive overload.</em></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

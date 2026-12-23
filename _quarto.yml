@@ -4,10 +4,48 @@ project:
 
 website:
   title: "Seyed Hosein Hashemi"
-  navbar: false
+
+  navbar:
+    background: primary
+    foreground: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: fitness/index.qmd
+        text: Exercise & Fitness
+
+  sidebar:
+    - title: "Exercise & Fitness"
+      style: "docked"
+      contents:
+        - fitness/index.qmd
+
+        - section: "Foundations"
+          contents:
+            - fitness/chapters/01-foundations.qmd
+
+        - section: "Exercise Physiology"
+          contents:
+            - fitness/chapters/02-exercise-physiology.qmd
+            - fitness/chapters/03-cardiovascular-training.qmd
+
+        - section: "Training Methods"
+          contents:
+            - fitness/chapters/04-running.qmd
+            - fitness/chapters/05-strength-training.qmd
+            - fitness/chapters/06-flexibility.qmd
+
+        - section: "Health and Recovery"
+          contents:
+            - fitness/chapters/07-nutrition.qmd
+            - fitness/chapters/08-recovery.qmd
+
+        - fitness/references.qmd
 
 format:
   html:
-    css: resume.css
-    toc: false
-
+    theme: cosmo
+    css: resume-english.css
+    toc: true
+    number-sections: true
+    page-layout: full
