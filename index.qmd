@@ -157,6 +157,9 @@ Tehran, Iran
 ```
 :::
 
+---
+
+
 # PROFESSIONAL PROFILE
 
 Interdisciplinary Electrical and Computer Engineer with an academic and practical background spanning control engineering, nonlinear systems, embedded electronics, real-time computing, FPGA development, software programming, and applied artificial intelligence.
@@ -181,6 +184,12 @@ My professional objective is to contribute to research and engineering projects 
 | Data & Optimization | Mathematical optimization, database technologies, data processing, computational methods |
 
 # PROFESSIONAL EXPERIENCE
+
+## Electrical / Control / Electronics Engineer
+
+**Ameen Co.** | 2026
+
+- Undertook engineering activities involving electrical systems, control, and electronics.
 
 ## Servo-Mechanism Control Engineer
 
@@ -209,12 +218,6 @@ My professional objective is to contribute to research and engineering projects 
 
 - Worked in electrical engineering, control systems, and electronics.
 - Contributed to engineering activities involving control and electronic systems.
-
-## Electrical / Control / Electronics Engineer
-
-**Ameen Co.** | 2026
-
-- Undertook engineering activities involving electrical systems, control, and electronics.
 
 # ACADEMIC & RESEARCH EXPERIENCE
 
@@ -380,7 +383,8 @@ Registered national patent associated with the project.
 
 ## Graduate-Level Computer Science Studies
 
-**University of Nevada, Reno** | Reno, Nevada, USA
+**University of Nevada, Reno** | Reno, Nevada, USA  
+August 2021 – July 2024
 
 Completed 30 graduate-level credits in Computer Science and related technical subjects.
 
@@ -514,6 +518,7 @@ Selected coursework:
 |:---|:---|
 | Persian | Native |
 | English | Advanced (C1), Iran Europe Institute |
+
 ---
 
 ::: {style="text-align: center; color: #526579; font-size: 8pt;"}
