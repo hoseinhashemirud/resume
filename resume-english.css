@@ -476,3 +476,11 @@ code {
   margin: auto;
   border-radius: 6px;
 }
+
+/* Keep the full name on one line */
+#resume-header-info h1,
+.resume-header-info h1 {
+  white-space: nowrap;
+  font-size: 2rem;
+  letter-spacing: 0;
+}
