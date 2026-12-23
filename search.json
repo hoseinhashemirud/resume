@@ -4,237 +4,760 @@
     "href": "index_backup.html",
     "title": "\nسید حسین هاشمی رودمعجنی\n",
     "section": "",
-    "text": "سید حسین هاشمی رودمعجنی\n\n\n ☎ ۰۹۱۲ ۷۲۱ ۹۲۱۰ \n ✉ h.hashemirud@gmail.com \n GitHub \n Online Resume \n\n\n\nدر زمینه مهندسی برق، با گرایش الکترونیک و کنترل، در زمینه ی طراحی سخت افزار و نرم افزار فعالیت می‌کنم و در پروژه‌های مرتبط با سیستم‌های کنترلی، الکترونیک، میکروکنترلرها و رباتیک تجربه دارم. همچنین در سال‌های اخیر از هوش مصنوعی در توسعه و طراحی سیستم‌های رباتیکی استفاده کرده‌ام. فردی منظم، صبور و مسئولیت‌پذیر هستم و در انجام کارها پشتکار و دقت زیادی دارم. روحیه کار تیمی بالایی دارم و در محیط‌های کاری و پروژه‌ای، همکاری و تعامل با دیگران را ارزشمند می‌دانم. علاقه‌مند به یادگیری، حل مسئله و مشارکت در پروژه‌های مهندسی و فناورانه هستم.\n\nپروژه ها\n\nطراحی بی سیم دستگاه پزشکی پالس اکسی متر، سال ۸۸\nطراحی کنترل کننده ی فازی برای ربات ژیمناست با سه بازو و دو عملگر، سال ۹۰\nترسیم خروجی توابع با منطق فازی، سال ۹۰\nبررسی رویت پذیری سیستم دینامیک الاستیک غیرخطی، سالهای ۹۰ و ۹۱\nطراحی کنترلر برای سخت افزار در حلقه ی جسم پرنده، سال ۹۲\nبرنامه نویسی میکروکنترلرهای Atmel و ARM برای تسترها و تجهیزات ذخیره ی داده، سالهای ۹۴ و ۹۵\nطراحی گرافیکی مدار چهارلایه ی PCB ذخیره ساز داده، سال ۹۵\nطراحی گرافیکی مدار چهارلایه ی PCB ذخیره ساز تصویر، سال ۹۶\nمونتاژ قطعات الکترونیک روی برد PCB ، و هماهنگی با واحد مکانیک برای طراحی جعبه ی آن، سال ۹۵\nترجمه ی دوره ی امنیت صنعتی SANS، ، برای امنیت شبکه های صنعتی و ارائه ی آن، سال ۹۷\nنصب ماشین Speed Goat متلب بعنوان هسته ی پردازشی بروی ماشین غارکن، سال ۱۴۰۰\nانکریپت داده به روش CKKS برای شبکه های Federated Learningِ، سال ۱۴۰۱\nطراحی نرم افزار الگوریتم Minimum Cost Spanning Tree، سال ۱۴۰۱\nموقعیت یاب سه بعدی معدنچی با bluetooth beacons و طراحی برنامه ی iOS آن، سال ۱۴۰۲\nطراحی دیتابیس برای پروژه ی موقعیت یاب سه بعدی، سال ۱۴۰۲\nحل مسئله ی بهینه سازی فرار معدنچیان از معدن به هنگام رخداد سانحه، سال ۱۴۰۳\nارائه ی راه حل برای مسائل leetcode، سال های ۱۴۰۱ و ۱۴۰۲\nبرنامه نویسی شئ گرای اداره ی یک فروشگاه کتاب، سال ۱۴۰۱\nبرنامه نویسی شئ گرای اداره ی یک بیمارستان، سال ۱۴۰۱\nاندازه گیری تاخیر زمان حقیقی در ارتباط سریال بین Host و میکروکنترلر ARM، سال ۱۴۰۴\nطراحی عامل هوش مصنوعی (AI Agent) ، مدرن برای سیستمهای رباتیک، سال های ۱۴۰۴ تا ۱۴۰۵\nطراحی برد تولید ولتاژ ترنزینت القایی با فرکانس ۱۰ هرتز برای انجام تست استاندارد DO160 سکشن ۱۹، سال ۱۴۰۵.\nطراحی گرافیکی برد PCB دو لایه ی کنترل ربات obstacle avoidance بوسیله ی میکروکنترلر ARM، سال ۱۴۰۵.\nطراحی برد USB برای اف پی جی ای XC7A35T-CSG324 جهت تبادل داده ی سریال و USB، سال ۱۴۰۵.\nطراحی و پیاده‌سازی سیستم کنترل موقعیت و حرکت موتور DC با استفاده از FPGA مدل Xilinx Spartan-3E (XC3S250E-4VQG100I): توسعه یک سیستم کنترل دیجیتال برای تنظیم زاویه پشتی صندلی هواپیما با قابلیت تنظیم زاویه تا ۴۵ درجه؛ شامل طراحی و پیاده‌سازی ماژول‌های ارتباط سریال UART، کنترل سرعت موتور با PWM، دریافت بازخورد موقعیت از انکودر افزایشی (Incremental Encoder)، طراحی و پیاده‌سازی کنترل‌کننده PID و راه‌اندازی درایور موتور H-Bridge. توسعه سخت‌افزار و منطق کنترلی با زبان Verilog و ابزارهای متن‌باز سنتز و پیاده‌سازی FPGA، سال ۱۴۰۵.\n\n\n\nسوابق شغلی\n\nمهندس برق کنترل، پژوهشکده ی صنعت برق، سالهای ۹۲ تا ۹۳، تهران\nمهندس برق الکترونیک، پژوهشکده ی صنعت برق، سالهای ۹۳ تا ۹۶، تهران\nنویسنده ی گروه امنیت شبکه های صنعتی، فرازپژوهان دانش، سال ۹۷ تا ۹۸، تهران\nمهندس برق، کنترل و الکترونیک، فرازپژوهان دانش، سال های ۱۴۰۰ تا ۱۴۰۳\nمهندس برق کنترل، سامانه صنعت طاها، تابستان ۱۴۰۴، تهران\nتوسعه ی دهنده ی عامل هوش مصنوعی، دورکاری، سالهای ۱۴۰۴ و ۱۴۰۵\nمهندس برق، شرکت آمین، سال ۱۴۰۵\n\n\n\nدوره ها\n\nدوره ی برق صنعتی، تئوری و آزمایشگاه، سال ۱۴۰۵، مجتمع فنی\nدوره ی زبان برنامه نویسی پایتون، سال ۱۴۰۲، Udemy\nدوره ی الگوریتم و ساختار داده ی پایتون، سال ۱۴۰۲، Udemy\n\n\n\nنرم افزارها\n\n\nPython & its packages: NumPy, Pandas, SciPy, Scikit-Learn, Keras, PyTorch, TensorFlow, Matplotlib, Scrapy, BeautifulSoup.\nSQL(postgre), Modern C++, html and CSS, Linux OS, Microsoft Office, VSCode, AI chatbots, AI Agent API Developers.\nIAR Systems, KEIL, Altium Designer, KiCAD, AVR CodeVision, Matlab & Simulink.\nVerilog HDL, Yosys, nextpnr, Project X-Ray, GTKWave, KiCad, Ubuntu Linux .\n\n\n\n\nتحصیلات\n۱- کارشناسی ارشد مهندسی برق کنترل، دانشگاه صنعتی امیرکبیر، تهران\n۲- کارشناسی مهندسی پزشکی، دانشگاه شاهد، تهران\nاطلاعات شخصی من به شرح زیر است:\n\nمجرد\nمتولد دی سال ۶۴\nدارای معافیت کفالت\nساکن بلوار کاشانی، تهران\nبه زبان انگلیسی در حد (Proficient) C2 مسلط هستم.\n\n۱۳ مهر ۱۴۰۵"
+    "text": "سید حسین هاشمی رودمعجنی\n\n\n ☎ ۰۹۱۲ ۷۲۱ ۹۲۱۰ \n ✉ h.hashemirud@gmail.com \n GitHub \n Online Resume \n\n\n\nدر زمینه مهندسی برق، با گرایش الکترونیک و کنترل، در زمینه ی طراحی سخت افزار و نرم افزار فعالیت می‌کنم و در پروژه‌های مرتبط با سیستم‌های کنترلی، الکترونیک، میکروکنترلرها و رباتیک تجربه دارم. همچنین در سال‌های اخیر از هوش مصنوعی در توسعه و طراحی سیستم‌های رباتیکی استفاده کرده‌ام. فردی منظم، صبور و مسئولیت‌پذیر هستم و در انجام کارها پشتکار و دقت زیادی دارم. روحیه کار تیمی بالایی دارم و در محیط‌های کاری و پروژه‌ای، همکاری و تعامل با دیگران را ارزشمند می‌دانم. علاقه‌مند به یادگیری، حل مسئله و مشارکت در پروژه‌های مهندسی و فناورانه هستم.\n\n1 پروژه ها\n\nطراحی بی سیم دستگاه پزشکی پالس اکسی متر، سال ۸۸\nطراحی کنترل کننده ی فازی برای ربات ژیمناست با سه بازو و دو عملگر، سال ۹۰\nترسیم خروجی توابع با منطق فازی، سال ۹۰\nبررسی رویت پذیری سیستم دینامیک الاستیک غیرخطی، سالهای ۹۰ و ۹۱\nطراحی کنترلر برای سخت افزار در حلقه ی جسم پرنده، سال ۹۲\nبرنامه نویسی میکروکنترلرهای Atmel و ARM برای تسترها و تجهیزات ذخیره ی داده، سالهای ۹۴ و ۹۵\nطراحی گرافیکی مدار چهارلایه ی PCB ذخیره ساز داده، سال ۹۵\nطراحی گرافیکی مدار چهارلایه ی PCB ذخیره ساز تصویر، سال ۹۶\nمونتاژ قطعات الکترونیک روی برد PCB ، و هماهنگی با واحد مکانیک برای طراحی جعبه ی آن، سال ۹۵\nترجمه ی دوره ی امنیت صنعتی SANS، ، برای امنیت شبکه های صنعتی و ارائه ی آن، سال ۹۷\nنصب ماشین Speed Goat متلب بعنوان هسته ی پردازشی بروی ماشین غارکن، سال ۱۴۰۰\nانکریپت داده به روش CKKS برای شبکه های Federated Learningِ، سال ۱۴۰۱\nطراحی نرم افزار الگوریتم Minimum Cost Spanning Tree، سال ۱۴۰۱\nموقعیت یاب سه بعدی معدنچی با bluetooth beacons و طراحی برنامه ی iOS آن، سال ۱۴۰۲\nطراحی دیتابیس برای پروژه ی موقعیت یاب سه بعدی، سال ۱۴۰۲\nحل مسئله ی بهینه سازی فرار معدنچیان از معدن به هنگام رخداد سانحه، سال ۱۴۰۳\nارائه ی راه حل برای مسائل leetcode، سال های ۱۴۰۱ و ۱۴۰۲\nبرنامه نویسی شئ گرای اداره ی یک فروشگاه کتاب، سال ۱۴۰۱\nبرنامه نویسی شئ گرای اداره ی یک بیمارستان، سال ۱۴۰۱\nاندازه گیری تاخیر زمان حقیقی در ارتباط سریال بین Host و میکروکنترلر ARM، سال ۱۴۰۴\nطراحی عامل هوش مصنوعی (AI Agent) ، مدرن برای سیستمهای رباتیک، سال های ۱۴۰۴ تا ۱۴۰۵\nطراحی برد تولید ولتاژ ترنزینت القایی با فرکانس ۱۰ هرتز برای انجام تست استاندارد DO160 سکشن ۱۹، سال ۱۴۰۵.\nطراحی گرافیکی برد PCB دو لایه ی کنترل ربات obstacle avoidance بوسیله ی میکروکنترلر ARM، سال ۱۴۰۵.\nطراحی برد USB برای اف پی جی ای XC7A35T-CSG324 جهت تبادل داده ی سریال و USB، سال ۱۴۰۵.\nطراحی و پیاده‌سازی سیستم کنترل موقعیت و حرکت موتور DC با استفاده از FPGA مدل Xilinx Spartan-3E (XC3S250E-4VQG100I): توسعه یک سیستم کنترل دیجیتال برای تنظیم زاویه پشتی صندلی هواپیما با قابلیت تنظیم زاویه تا ۴۵ درجه؛ شامل طراحی و پیاده‌سازی ماژول‌های ارتباط سریال UART، کنترل سرعت موتور با PWM، دریافت بازخورد موقعیت از انکودر افزایشی (Incremental Encoder)، طراحی و پیاده‌سازی کنترل‌کننده PID و راه‌اندازی درایور موتور H-Bridge. توسعه سخت‌افزار و منطق کنترلی با زبان Verilog و ابزارهای متن‌باز سنتز و پیاده‌سازی FPGA، سال ۱۴۰۵.\n\n\n\n2 سوابق شغلی\n\nمهندس برق کنترل، پژوهشکده ی صنعت برق، سالهای ۹۲ تا ۹۳، تهران\nمهندس برق الکترونیک، پژوهشکده ی صنعت برق، سالهای ۹۳ تا ۹۶، تهران\nنویسنده ی گروه امنیت شبکه های صنعتی، فرازپژوهان دانش، سال ۹۷ تا ۹۸، تهران\nمهندس برق، کنترل و الکترونیک، فرازپژوهان دانش، سال های ۱۴۰۰ تا ۱۴۰۳\nمهندس برق کنترل، سامانه صنعت طاها، تابستان ۱۴۰۴، تهران\nتوسعه ی دهنده ی عامل هوش مصنوعی، دورکاری، سالهای ۱۴۰۴ و ۱۴۰۵\nمهندس برق، شرکت آمین، سال ۱۴۰۵\n\n\n\n3 دوره ها\n\nدوره ی برق صنعتی، تئوری و آزمایشگاه، سال ۱۴۰۵، مجتمع فنی\nدوره ی زبان برنامه نویسی پایتون، سال ۱۴۰۲، Udemy\nدوره ی الگوریتم و ساختار داده ی پایتون، سال ۱۴۰۲، Udemy\n\n\n\n4 نرم افزارها\n\n\nPython & its packages: NumPy, Pandas, SciPy, Scikit-Learn, Keras, PyTorch, TensorFlow, Matplotlib, Scrapy, BeautifulSoup.\nSQL(postgre), Modern C++, html and CSS, Linux OS, Microsoft Office, VSCode, AI chatbots, AI Agent API Developers.\nIAR Systems, KEIL, Altium Designer, KiCAD, AVR CodeVision, Matlab & Simulink.\nVerilog HDL, Yosys, nextpnr, Project X-Ray, GTKWave, KiCad, Ubuntu Linux .\n\n\n\n\n5 تحصیلات\n۱- کارشناسی ارشد مهندسی برق کنترل، دانشگاه صنعتی امیرکبیر، تهران\n۲- کارشناسی مهندسی پزشکی، دانشگاه شاهد، تهران\nاطلاعات شخصی من به شرح زیر است:\n\nمجرد\nمتولد دی سال ۶۴\nدارای معافیت کفالت\nساکن بلوار کاشانی، تهران\nبه زبان انگلیسی در حد (Proficient) C2 مسلط هستم.\n\n۱۳ مهر ۱۴۰۵"
   },
   {
     "objectID": "index.html#servo-mechanism-control-engineer",
     "href": "index.html#servo-mechanism-control-engineer",
     "title": "Professional Master Resume",
-    "section": "Servo-Mechanism Control Engineer",
-    "text": "Servo-Mechanism Control Engineer\nSamane ST | March 2025 – May 2025\n\nWorked on servo-mechanism and control engineering activities.\nApplied electrical engineering and control-system knowledge to engineering tasks."
+    "section": "4.1 Servo-Mechanism Control Engineer",
+    "text": "4.1 Servo-Mechanism Control Engineer\nSamane ST | March 2025 – May 2025\n\nWorked on servo-mechanism and control engineering activities.\nApplied electrical engineering and control-system knowledge to engineering tasks."
   },
   {
     "objectID": "index.html#ai-agent-developer",
     "href": "index.html#ai-agent-developer",
     "title": "Professional Master Resume",
-    "section": "AI Agent Developer",
-    "text": "AI Agent Developer\nIndependent / Project-Based Work | 2025 – 2026\n\nDeveloped an AI-agent concept intended for robotic systems.\nExplored the integration of intelligent software components with robotic applications."
+    "section": "4.2 AI Agent Developer",
+    "text": "4.2 AI Agent Developer\nIndependent / Project-Based Work | 2025 – 2026\n\nDeveloped an AI-agent concept intended for robotic systems.\nExplored the integration of intelligent software components with robotic applications."
   },
   {
     "objectID": "index.html#technical-writer-control-engineer",
     "href": "index.html#technical-writer-control-engineer",
     "title": "Professional Master Resume",
-    "section": "Technical Writer & Control Engineer",
-    "text": "Technical Writer & Control Engineer\nFarazpajouhan Danesh | March 2018 – February 2019\n\nWorked on technical documentation related to industrial network security and control engineering.\nPrepared technical material involving industrial engineering concepts and systems."
+    "section": "4.3 Technical Writer & Control Engineer",
+    "text": "4.3 Technical Writer & Control Engineer\nFarazpajouhan Danesh | March 2018 – February 2019\n\nWorked on technical documentation related to industrial network security and control engineering.\nPrepared technical material involving industrial engineering concepts and systems."
   },
   {
     "objectID": "index.html#electrical-engineer-control-electronics",
     "href": "index.html#electrical-engineer-control-electronics",
     "title": "Professional Master Resume",
-    "section": "Electrical Engineer – Control & Electronics",
-    "text": "Electrical Engineer – Control & Electronics\nControl Research Center for the Industry | Tehran, Iran | March 2013 – November 2017\n\nWorked in electrical engineering, control systems, and electronics.\nContributed to engineering activities involving control and electronic systems."
+    "section": "4.4 Electrical Engineer – Control & Electronics",
+    "text": "4.4 Electrical Engineer – Control & Electronics\nControl Research Center for the Industry | Tehran, Iran | March 2013 – November 2017\n\nWorked in electrical engineering, control systems, and electronics.\nContributed to engineering activities involving control and electronic systems."
   },
   {
     "objectID": "index.html#electrical-control-electronics-engineer",
     "href": "index.html#electrical-control-electronics-engineer",
     "title": "Professional Master Resume",
-    "section": "Electrical / Control / Electronics Engineer",
-    "text": "Electrical / Control / Electronics Engineer\nAmeen Co. | 2026\n\nUndertook engineering activities involving electrical systems, control, and electronics."
+    "section": "4.5 Electrical / Control / Electronics Engineer",
+    "text": "4.5 Electrical / Control / Electronics Engineer\nAmeen Co. | 2026\n\nUndertook engineering activities involving electrical systems, control, and electronics."
   },
   {
     "objectID": "index.html#research-assistant",
     "href": "index.html#research-assistant",
     "title": "Professional Master Resume",
-    "section": "Research Assistant",
-    "text": "Research Assistant\nPaul Laxalt Mining Research Center, University of Nevada, Reno\nAugust 2023 – July 2024\n\nDesigned an iOS application and used Bluetooth beacons to implement an indoor positioning system for miners.\nConducted mathematical optimization research on open-pit mine dynamics to improve miner passage and evacuation planning.\nWorked on the integration of positioning technologies, software applications, and mathematical methods for mining safety."
+    "section": "5.1 Research Assistant",
+    "text": "5.1 Research Assistant\nPaul Laxalt Mining Research Center, University of Nevada, Reno\nAugust 2023 – July 2024\n\nDesigned an iOS application and used Bluetooth beacons to implement an indoor positioning system for miners.\nConducted mathematical optimization research on open-pit mine dynamics to improve miner passage and evacuation planning.\nWorked on the integration of positioning technologies, software applications, and mathematical methods for mining safety."
   },
   {
     "objectID": "index.html#research-assistant-1",
     "href": "index.html#research-assistant-1",
     "title": "Professional Master Resume",
-    "section": "Research Assistant",
-    "text": "Research Assistant\nPaul Laxalt Mining Research Center, University of Nevada, Reno\nJune 2022 – July 2022\n\nConfigured and integrated a Speedgoat real-time computing system on an excavator.\nUsed MATLAB/Simulink Real-Time for real-time system integration."
+    "section": "5.2 Research Assistant",
+    "text": "5.2 Research Assistant\nPaul Laxalt Mining Research Center, University of Nevada, Reno\nJune 2022 – July 2022\n\nConfigured and integrated a Speedgoat real-time computing system on an excavator.\nUsed MATLAB/Simulink Real-Time for real-time system integration."
   },
   {
     "objectID": "index.html#research-assistant-2",
     "href": "index.html#research-assistant-2",
     "title": "Professional Master Resume",
-    "section": "Research Assistant",
-    "text": "Research Assistant\nS.K.Y. Nikravesh Laboratory, Amirkabir University of Technology\nJuly 2010 – January 2013\n\nEvaluated and analyzed the observability of nonlinear elastic vehicle dynamics.\nInvestigated nonlinear system behaviour and observability in generalized coordinates."
+    "section": "5.3 Research Assistant",
+    "text": "5.3 Research Assistant\nS.K.Y. Nikravesh Laboratory, Amirkabir University of Technology\nJuly 2010 – January 2013\n\nEvaluated and analyzed the observability of nonlinear elastic vehicle dynamics.\nInvestigated nonlinear system behaviour and observability in generalized coordinates."
   },
   {
     "objectID": "index.html#fpga-based-closed-loop-motor-control-system",
     "href": "index.html#fpga-based-closed-loop-motor-control-system",
     "title": "Professional Master Resume",
-    "section": "1. FPGA-Based Closed-Loop Motor Control System",
-    "text": "1. FPGA-Based Closed-Loop Motor Control System\nTechnology: Verilog HDL, FPGA, UART, PWM, Quadrature Encoder\nDesigned and implemented an FPGA-based motor-control system for an electromechanical seat-backrest adjustment application.\n\nDeveloped UART reception and command-decoding modules.\nImplemented PWM generation for motor-speed control.\nDeveloped quadrature encoder interfacing for position and direction feedback.\nImplemented motor-driver control logic.\nDeveloped motor-speed calculation and position-related processing.\nIntegrated digital control components into a closed-loop motor-control architecture.\nDesigned the system for accurate bidirectional motor operation and controlled angular adjustment."
+    "section": "6.1 1. FPGA-Based Closed-Loop Motor Control System",
+    "text": "6.1 1. FPGA-Based Closed-Loop Motor Control System\nTechnology: Verilog HDL, FPGA, UART, PWM, Quadrature Encoder\nDesigned and implemented an FPGA-based motor-control system for an electromechanical seat-backrest adjustment application.\n\nDeveloped UART reception and command-decoding modules.\nImplemented PWM generation for motor-speed control.\nDeveloped quadrature encoder interfacing for position and direction feedback.\nImplemented motor-driver control logic.\nDeveloped motor-speed calculation and position-related processing.\nIntegrated digital control components into a closed-loop motor-control architecture.\nDesigned the system for accurate bidirectional motor operation and controlled angular adjustment."
   },
   {
     "objectID": "index.html#stm32h753-embedded-systems-development-platform",
     "href": "index.html#stm32h753-embedded-systems-development-platform",
     "title": "Professional Master Resume",
-    "section": "2. STM32H753 Embedded Systems Development Platform",
-    "text": "2. STM32H753 Embedded Systems Development Platform\nHardware: STM32H753I-EVAL, STM32H753XIH6, ARM Cortex-M7\nDeveloped an integrated embedded-systems platform using the STM32H753 evaluation board.\n\nWorked with the ARM Cortex-M7 microcontroller architecture.\nOrganized embedded firmware into modular and reusable components.\nStudied and implemented microcontroller peripherals and hardware interfaces.\nDeveloped a structured firmware environment for embedded-systems experimentation.\nPrepared the project architecture for hardware demonstrations, documentation, and testing."
+    "section": "6.2 2. STM32H753 Embedded Systems Development Platform",
+    "text": "6.2 2. STM32H753 Embedded Systems Development Platform\nHardware: STM32H753I-EVAL, STM32H753XIH6, ARM Cortex-M7\nDeveloped an integrated embedded-systems platform using the STM32H753 evaluation board.\n\nWorked with the ARM Cortex-M7 microcontroller architecture.\nOrganized embedded firmware into modular and reusable components.\nStudied and implemented microcontroller peripherals and hardware interfaces.\nDeveloped a structured firmware environment for embedded-systems experimentation.\nPrepared the project architecture for hardware demonstrations, documentation, and testing."
   },
   {
     "objectID": "index.html#miner-indoor-positioning-and-3d-localization",
     "href": "index.html#miner-indoor-positioning-and-3d-localization",
     "title": "Professional Master Resume",
-    "section": "3. Miner Indoor Positioning and 3D Localization",
-    "text": "3. Miner Indoor Positioning and 3D Localization\nTechnology: Bluetooth Beacons, iOS Development, Database Systems\n\nDesigned an iOS application for an indoor miner-positioning system.\nUsed Bluetooth beacons to support indoor localization.\nWorked on a 3D miner-localization concept.\nDesigned a database for the positioning application."
+    "section": "6.3 3. Miner Indoor Positioning and 3D Localization",
+    "text": "6.3 3. Miner Indoor Positioning and 3D Localization\nTechnology: Bluetooth Beacons, iOS Development, Database Systems\n\nDesigned an iOS application for an indoor miner-positioning system.\nUsed Bluetooth beacons to support indoor localization.\nWorked on a 3D miner-localization concept.\nDesigned a database for the positioning application."
   },
   {
     "objectID": "index.html#mathematical-optimization-for-mining-evacuation",
     "href": "index.html#mathematical-optimization-for-mining-evacuation",
     "title": "Professional Master Resume",
-    "section": "4. Mathematical Optimization for Mining Evacuation",
-    "text": "4. Mathematical Optimization for Mining Evacuation\nTechnology: Mathematical Modelling, Optimization\n\nInvestigated open-pit mine dynamics.\nFormulated optimization problems related to miner passage and evacuation planning.\nApplied mathematical methods to improve evacuation-route planning."
+    "section": "6.4 4. Mathematical Optimization for Mining Evacuation",
+    "text": "6.4 4. Mathematical Optimization for Mining Evacuation\nTechnology: Mathematical Modelling, Optimization\n\nInvestigated open-pit mine dynamics.\nFormulated optimization problems related to miner passage and evacuation planning.\nApplied mathematical methods to improve evacuation-route planning."
   },
   {
     "objectID": "index.html#nonlinear-elastic-system-observability",
     "href": "index.html#nonlinear-elastic-system-observability",
     "title": "Professional Master Resume",
-    "section": "5. Nonlinear Elastic System Observability",
-    "text": "5. Nonlinear Elastic System Observability\nTechnology: Control Theory, Nonlinear Dynamics, Mathematical Modelling\n\nInvestigated observability in generalized coordinates for nonlinear elastic systems.\nStudied nonlinear elastic flight-vehicle dynamics.\nConducted research on observability analysis."
+    "section": "6.5 5. Nonlinear Elastic System Observability",
+    "text": "6.5 5. Nonlinear Elastic System Observability\nTechnology: Control Theory, Nonlinear Dynamics, Mathematical Modelling\n\nInvestigated observability in generalized coordinates for nonlinear elastic systems.\nStudied nonlinear elastic flight-vehicle dynamics.\nConducted research on observability analysis."
   },
   {
     "objectID": "index.html#fuzzy-control-of-a-three-arm-gymnast-robot",
     "href": "index.html#fuzzy-control-of-a-three-arm-gymnast-robot",
     "title": "Professional Master Resume",
-    "section": "6. Fuzzy Control of a Three-Arm Gymnast Robot",
-    "text": "6. Fuzzy Control of a Three-Arm Gymnast Robot\nTechnology: Fuzzy Logic, Robotic Control\n\nDesigned a fuzzy controller for a three-arm gymnast robot with two actuators.\nApplied intelligent control concepts to robotic motion."
+    "section": "6.6 6. Fuzzy Control of a Three-Arm Gymnast Robot",
+    "text": "6.6 6. Fuzzy Control of a Three-Arm Gymnast Robot\nTechnology: Fuzzy Logic, Robotic Control\n\nDesigned a fuzzy controller for a three-arm gymnast robot with two actuators.\nApplied intelligent control concepts to robotic motion."
   },
   {
     "objectID": "index.html#hardware-in-the-loop-control-system",
     "href": "index.html#hardware-in-the-loop-control-system",
     "title": "Professional Master Resume",
-    "section": "7. Hardware-in-the-Loop Control System",
-    "text": "7. Hardware-in-the-Loop Control System\nTechnology: Control Systems, Hardware-in-the-Loop\n\nDeveloped a controller for a flying-body hardware-in-the-loop system.\nWorked with control-system concepts for real-time hardware integration."
+    "section": "6.7 7. Hardware-in-the-Loop Control System",
+    "text": "6.7 7. Hardware-in-the-Loop Control System\nTechnology: Control Systems, Hardware-in-the-Loop\n\nDeveloped a controller for a flying-body hardware-in-the-loop system.\nWorked with control-system concepts for real-time hardware integration."
   },
   {
     "objectID": "index.html#embedded-instrumentation-and-data-acquisition",
     "href": "index.html#embedded-instrumentation-and-data-acquisition",
     "title": "Professional Master Resume",
-    "section": "8. Embedded Instrumentation and Data Acquisition",
-    "text": "8. Embedded Instrumentation and Data Acquisition\nTechnology: Atmel, ARM Microcontrollers, Embedded C\n\nProgrammed Atmel and ARM microcontrollers for test equipment.\nWorked on embedded data-acquisition systems.\nImplemented microcontroller-based hardware interfaces."
+    "section": "6.8 8. Embedded Instrumentation and Data Acquisition",
+    "text": "6.8 8. Embedded Instrumentation and Data Acquisition\nTechnology: Atmel, ARM Microcontrollers, Embedded C\n\nProgrammed Atmel and ARM microcontrollers for test equipment.\nWorked on embedded data-acquisition systems.\nImplemented microcontroller-based hardware interfaces."
   },
   {
     "objectID": "index.html#privacy-preserving-machine-learning",
     "href": "index.html#privacy-preserving-machine-learning",
     "title": "Professional Master Resume",
-    "section": "9. Privacy-Preserving Machine Learning",
-    "text": "9. Privacy-Preserving Machine Learning\nTechnology: Python, CKKS, Federated Learning\n\nImplemented CKKS-based data encryption for federated-learning networks.\nExplored privacy-preserving techniques for distributed machine-learning applications."
+    "section": "6.9 9. Privacy-Preserving Machine Learning",
+    "text": "6.9 9. Privacy-Preserving Machine Learning\nTechnology: Python, CKKS, Federated Learning\n\nImplemented CKKS-based data encryption for federated-learning networks.\nExplored privacy-preserving techniques for distributed machine-learning applications."
   },
   {
     "objectID": "index.html#pcb-and-electronic-hardware-design",
     "href": "index.html#pcb-and-electronic-hardware-design",
     "title": "Professional Master Resume",
-    "section": "10. PCB and Electronic Hardware Design",
-    "text": "10. PCB and Electronic Hardware Design\nTechnology: Altium Designer, KiCad, ARM, FPGA\n\nDesigned multilayer PCBs for data and image storage applications.\nDesigned a two-layer PCB for an ARM-microcontroller-based obstacle-avoidance robot.\nDesigned a USB interface board for an FPGA development platform."
+    "section": "6.10 10. PCB and Electronic Hardware Design",
+    "text": "6.10 10. PCB and Electronic Hardware Design\nTechnology: Altium Designer, KiCad, ARM, FPGA\n\nDesigned multilayer PCBs for data and image storage applications.\nDesigned a two-layer PCB for an ARM-microcontroller-based obstacle-avoidance robot.\nDesigned a USB interface board for an FPGA development platform."
   },
   {
     "objectID": "index.html#algorithm-and-software-development",
     "href": "index.html#algorithm-and-software-development",
     "title": "Professional Master Resume",
-    "section": "11. Algorithm and Software Development",
-    "text": "11. Algorithm and Software Development\nTechnology: Python, C++, Algorithms, Data Structures\n\nImplemented a Minimum Cost Spanning Tree algorithm.\nWorked on algorithmic programming problems.\nCompleted object-oriented programming exercises, including a bookshop management problem.\nStudied algorithm design and computational problem-solving."
+    "section": "6.11 11. Algorithm and Software Development",
+    "text": "6.11 11. Algorithm and Software Development\nTechnology: Python, C++, Algorithms, Data Structures\n\nImplemented a Minimum Cost Spanning Tree algorithm.\nWorked on algorithmic programming problems.\nCompleted object-oriented programming exercises, including a bookshop management problem.\nStudied algorithm design and computational problem-solving."
   },
   {
     "objectID": "index.html#embedded-serial-communication-analysis",
     "href": "index.html#embedded-serial-communication-analysis",
     "title": "Professional Master Resume",
-    "section": "12. Embedded Serial Communication Analysis",
-    "text": "12. Embedded Serial Communication Analysis\nTechnology: ARM Microcontrollers, Serial Communication\n\nMeasured communication latency between a host computer and an ARM microcontroller.\nInvestigated communication performance in embedded systems."
+    "section": "6.12 12. Embedded Serial Communication Analysis",
+    "text": "6.12 12. Embedded Serial Communication Analysis\nTechnology: ARM Microcontrollers, Serial Communication\n\nMeasured communication latency between a host computer and an ARM microcontroller.\nInvestigated communication performance in embedded systems."
   },
   {
     "objectID": "index.html#wireless-pulse-oximeter-signal-monitoring",
     "href": "index.html#wireless-pulse-oximeter-signal-monitoring",
     "title": "Professional Master Resume",
-    "section": "13. Wireless Pulse Oximeter Signal Monitoring",
-    "text": "13. Wireless Pulse Oximeter Signal Monitoring\nTechnology: ATmega128, RF Modules, MATLAB\n\nDeveloped an undergraduate project involving wireless transmission of pulse-oximeter signals.\nUsed an ATmega128 microcontroller and RF modules.\nImplemented MATLAB-based signal monitoring.\nThe project was associated with a registered national patent."
+    "section": "6.13 13. Wireless Pulse Oximeter Signal Monitoring",
+    "text": "6.13 13. Wireless Pulse Oximeter Signal Monitoring\nTechnology: ATmega128, RF Modules, MATLAB\n\nDeveloped an undergraduate project involving wireless transmission of pulse-oximeter signals.\nUsed an ATmega128 microcontroller and RF modules.\nImplemented MATLAB-based signal monitoring.\nThe project was associated with a registered national patent."
   },
   {
     "objectID": "index.html#master-of-science-in-electrical-engineering-control-systems",
     "href": "index.html#master-of-science-in-electrical-engineering-control-systems",
     "title": "Professional Master Resume",
-    "section": "Master of Science in Electrical Engineering – Control Systems",
-    "text": "Master of Science in Electrical Engineering – Control Systems\nAmirkabir University of Technology | Tehran, Iran\nAugust 2010 – October 2012\nThesis: Observability of Nonlinear Elastic Dynamics\nResearch focused on nonlinear system modelling and observability analysis."
+    "section": "7.1 Master of Science in Electrical Engineering – Control Systems",
+    "text": "7.1 Master of Science in Electrical Engineering – Control Systems\nAmirkabir University of Technology | Tehran, Iran\nAugust 2010 – October 2012\nThesis: Observability of Nonlinear Elastic Dynamics\nResearch focused on nonlinear system modelling and observability analysis."
   },
   {
     "objectID": "index.html#bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering",
     "href": "index.html#bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering",
     "title": "Professional Master Resume",
-    "section": "Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering",
-    "text": "Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering\nShahed University | Tehran, Iran\nAugust 2004 – October 2009\nUndergraduate Project: Wireless Transmission and MATLAB Monitoring of Pulse Oximeter Signals Using ATmega128 and RF Modules.\nRegistered national patent associated with the project."
+    "section": "7.2 Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering",
+    "text": "7.2 Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering\nShahed University | Tehran, Iran\nAugust 2004 – October 2009\nUndergraduate Project: Wireless Transmission and MATLAB Monitoring of Pulse Oximeter Signals Using ATmega128 and RF Modules.\nRegistered national patent associated with the project."
   },
   {
     "objectID": "index.html#graduate-level-computer-science-studies",
     "href": "index.html#graduate-level-computer-science-studies",
     "title": "Professional Master Resume",
-    "section": "Graduate-Level Computer Science Studies",
-    "text": "Graduate-Level Computer Science Studies\nUniversity of Nevada, Reno | Reno, Nevada, USA\nCompleted 30 graduate-level credits in Computer Science and related technical subjects.\nSelected coursework:\n\nMachine Intelligence Systems\nDeep Learning\nGame Theory\nDeterministic Operations Research\nPrinciples of Computer Operating Systems\nAnalysis of Algorithms\nTopics in Computer Science\nCryptography and Blockchain\nDatabase Management Systems\nEvolutionary Computing\n\nAn official academic transcript is available. This entry represents graduate coursework and does not claim an awarded Computer Science degree."
+    "section": "7.3 Graduate-Level Computer Science Studies",
+    "text": "7.3 Graduate-Level Computer Science Studies\nUniversity of Nevada, Reno | Reno, Nevada, USA\nCompleted 30 graduate-level credits in Computer Science and related technical subjects.\nSelected coursework:\n\nMachine Intelligence Systems\nDeep Learning\nGame Theory\nDeterministic Operations Research\nPrinciples of Computer Operating Systems\nAnalysis of Algorithms\nTopics in Computer Science\nCryptography and Blockchain\nDatabase Management Systems\nEvolutionary Computing\n\nAn official academic transcript is available. This entry represents graduate coursework and does not claim an awarded Computer Science degree."
   },
   {
     "objectID": "index.html#teaching-assistant-physics-for-engineers-and-scientists",
     "href": "index.html#teaching-assistant-physics-for-engineers-and-scientists",
     "title": "Professional Master Resume",
-    "section": "Teaching Assistant – Physics for Engineers and Scientists",
-    "text": "Teaching Assistant – Physics for Engineers and Scientists\nUniversity of Nevada, Reno | August 2022 – August 2023\n\nSupported and instructed undergraduate physics courses.\nAssisted students across Fall, Spring, and Summer semesters."
+    "section": "8.1 Teaching Assistant – Physics for Engineers and Scientists",
+    "text": "8.1 Teaching Assistant – Physics for Engineers and Scientists\nUniversity of Nevada, Reno | August 2022 – August 2023\n\nSupported and instructed undergraduate physics courses.\nAssisted students across Fall, Spring, and Summer semesters."
   },
   {
     "objectID": "index.html#teaching-assistant-control-systems-laboratory",
     "href": "index.html#teaching-assistant-control-systems-laboratory",
     "title": "Professional Master Resume",
-    "section": "Teaching Assistant – Control Systems Laboratory",
-    "text": "Teaching Assistant – Control Systems Laboratory\nUniversity of Nevada, Reno | August 2021 – May 2022\n\nConducted laboratory sessions for undergraduate control-systems courses.\nSupported practical learning activities during Fall and Spring semesters."
+    "section": "8.2 Teaching Assistant – Control Systems Laboratory",
+    "text": "8.2 Teaching Assistant – Control Systems Laboratory\nUniversity of Nevada, Reno | August 2021 – May 2022\n\nConducted laboratory sessions for undergraduate control-systems courses.\nSupported practical learning activities during Fall and Spring semesters."
   },
   {
     "objectID": "index.html#programming-software-development",
     "href": "index.html#programming-software-development",
     "title": "Professional Master Resume",
-    "section": "Programming & Software Development",
-    "text": "Programming & Software Development\n\nPython\nC\nC++\nSQL\nPostgreSQL\nHTML\nCSS\nObject-Oriented Programming\nAlgorithms and Data Structures"
+    "section": "10.1 Programming & Software Development",
+    "text": "10.1 Programming & Software Development\n\nPython\nC\nC++\nSQL\nPostgreSQL\nHTML\nCSS\nObject-Oriented Programming\nAlgorithms and Data Structures"
   },
   {
     "objectID": "index.html#python-scientific-computing",
     "href": "index.html#python-scientific-computing",
     "title": "Professional Master Resume",
-    "section": "Python & Scientific Computing",
-    "text": "Python & Scientific Computing\n\nNumPy\nPandas\nSciPy\nMatplotlib\nscikit-learn\nKeras\nPyTorch\nTensorFlow\nScrapy\nBeautifulSoup"
+    "section": "10.2 Python & Scientific Computing",
+    "text": "10.2 Python & Scientific Computing\n\nNumPy\nPandas\nSciPy\nMatplotlib\nscikit-learn\nKeras\nPyTorch\nTensorFlow\nScrapy\nBeautifulSoup"
   },
   {
     "objectID": "index.html#control-modelling",
     "href": "index.html#control-modelling",
     "title": "Professional Master Resume",
-    "section": "Control & Modelling",
-    "text": "Control & Modelling\n\nMATLAB\nSimulink\nSpeedgoat\nNonlinear Systems\nControl Theory\nSystem Observability\nMathematical Optimization\nReal-Time Systems"
+    "section": "10.3 Control & Modelling",
+    "text": "10.3 Control & Modelling\n\nMATLAB\nSimulink\nSpeedgoat\nNonlinear Systems\nControl Theory\nSystem Observability\nMathematical Optimization\nReal-Time Systems"
   },
   {
     "objectID": "index.html#embedded-systems-microcontrollers",
     "href": "index.html#embedded-systems-microcontrollers",
     "title": "Professional Master Resume",
-    "section": "Embedded Systems & Microcontrollers",
-    "text": "Embedded Systems & Microcontrollers\n\nARM Microcontrollers\nAVR / Atmel Microcontrollers\nSTM32\nEmbedded C\nMicrocontroller Peripherals\nHardware Interfacing\nData Acquisition\nReal-Time Computing"
+    "section": "10.4 Embedded Systems & Microcontrollers",
+    "text": "10.4 Embedded Systems & Microcontrollers\n\nARM Microcontrollers\nAVR / Atmel Microcontrollers\nSTM32\nEmbedded C\nMicrocontroller Peripherals\nHardware Interfacing\nData Acquisition\nReal-Time Computing"
   },
   {
     "objectID": "index.html#fpga-digital-design",
     "href": "index.html#fpga-digital-design",
     "title": "Professional Master Resume",
-    "section": "FPGA & Digital Design",
-    "text": "FPGA & Digital Design\n\nVerilog HDL\nRTL Design\nYosys\nABC\nnextpnr\nIcarus Verilog\nGTKWave\nProject X-Ray"
+    "section": "10.5 FPGA & Digital Design",
+    "text": "10.5 FPGA & Digital Design\n\nVerilog HDL\nRTL Design\nYosys\nABC\nnextpnr\nIcarus Verilog\nGTKWave\nProject X-Ray"
   },
   {
     "objectID": "index.html#electronics-pcb-design",
     "href": "index.html#electronics-pcb-design",
     "title": "Professional Master Resume",
-    "section": "Electronics & PCB Design",
-    "text": "Electronics & PCB Design\n\nAltium Designer\nKiCad\nEPLAN\nAutoCAD Electrical\nElectronic Circuit Design\nMultilayer PCB Design\nHardware Integration"
+    "section": "10.6 Electronics & PCB Design",
+    "text": "10.6 Electronics & PCB Design\n\nAltium Designer\nKiCad\nEPLAN\nAutoCAD Electrical\nElectronic Circuit Design\nMultilayer PCB Design\nHardware Integration"
   },
   {
     "objectID": "index.html#development-environment-tools",
     "href": "index.html#development-environment-tools",
     "title": "Professional Master Resume",
-    "section": "Development Environment & Tools",
-    "text": "Development Environment & Tools\n\nLinux\nVisual Studio Code\nGit\nDevOps Tools\nIAR Systems\nKeil\nAVR CodeVision"
+    "section": "10.7 Development Environment & Tools",
+    "text": "10.7 Development Environment & Tools\n\nLinux\nVisual Studio Code\nGit\nDevOps Tools\nIAR Systems\nKeil\nAVR CodeVision"
+  },
+  {
+    "objectID": "fitness/index.html",
+    "href": "fitness/index.html",
+    "title": "Exercise & Fitness",
+    "section": "",
+    "text": "Welcome to this educational resource on exercise science, human physiology, physical conditioning, running, strength training, and healthy living.\nThe objective of this textbook is to explain how the human body responds and adapts to physical activity, combining scientific principles with practical training methods.\n\n\n\n\n\nFoundations of Physical Fitness\n\n\n\n\n\nExercise Physiology and Energy Systems\nCardiovascular Training\n\n\n\n\n\nRunning Science and Biomechanics\nStrength Training and Progressive Overload\nFlexibility, Mobility and Balance\n\n\n\n\n\nSports Nutrition and Hydration\nRecovery, Sleep and Physiological Adaptation\n\n\n\n\n\nEach chapter combines:\n\nScientific explanations of human physiology.\nAnatomical and biomechanical illustrations.\nMathematical relationships where relevant.\nPractical exercise recommendations.\nTraining examples and structured tables.\nReferences to scientific literature.\n\n\n\n\nThis textbook is an educational project intended to develop a scientific understanding of physical fitness and evidence-based exercise practice.",
+    "crumbs": [
+      "Exercise & Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/index.html#textbook-contents",
+    "href": "fitness/index.html#textbook-contents",
+    "title": "Exercise & Fitness",
+    "section": "",
+    "text": "Foundations of Physical Fitness\n\n\n\n\n\nExercise Physiology and Energy Systems\nCardiovascular Training\n\n\n\n\n\nRunning Science and Biomechanics\nStrength Training and Progressive Overload\nFlexibility, Mobility and Balance\n\n\n\n\n\nSports Nutrition and Hydration\nRecovery, Sleep and Physiological Adaptation",
+    "crumbs": [
+      "Exercise & Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/index.html#learning-approach",
+    "href": "fitness/index.html#learning-approach",
+    "title": "Exercise & Fitness",
+    "section": "",
+    "text": "Each chapter combines:\n\nScientific explanations of human physiology.\nAnatomical and biomechanical illustrations.\nMathematical relationships where relevant.\nPractical exercise recommendations.\nTraining examples and structured tables.\nReferences to scientific literature.",
+    "crumbs": [
+      "Exercise & Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/index.html#about-this-resource",
+    "href": "fitness/index.html#about-this-resource",
+    "title": "Exercise & Fitness",
+    "section": "",
+    "text": "This textbook is an educational project intended to develop a scientific understanding of physical fitness and evidence-based exercise practice.",
+    "crumbs": [
+      "Exercise & Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#cardiovascular-system",
+    "href": "fitness/chapters/01-foundations.html#cardiovascular-system",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "3.1 2.1 Cardiovascular System",
+    "text": "3.1 2.1 Cardiovascular System\nThe cardiovascular system consists primarily of:\n\nHeart\nBlood\nArteries\nVeins\nCapillaries\n\nIts primary responsibility during exercise is to transport oxygen and nutrients to working muscles.\nWhen physical activity increases, muscles require more oxygen. Consequently:\n\nHeart rate increases.\nCardiac output increases.\nBlood circulation becomes more active.\nBreathing becomes faster and deeper.\n\nCardiac output is the volume of blood pumped by the heart per minute. It is calculated as:\n\\[\nCO = HR \\times SV\n\\]\nwhere:\n\n\\(CO\\) = Cardiac output.\n\\(HR\\) = Heart rate.\n\\(SV\\) = Stroke volume.\n\nRegular aerobic exercise can improve cardiovascular efficiency. Over time, the heart may become more effective at pumping blood, and the body can become better at delivering oxygen to working muscles.\n\n\n\nAnatomical structure of the human heart.\n\n\n\n\n\nThe cardiovascular circulation system.\n\n\n\n\n\nBlood circulation through the human body.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#musculoskeletal-system",
+    "href": "fitness/chapters/01-foundations.html#musculoskeletal-system",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "3.2 2.2 Musculoskeletal System",
+    "text": "3.2 2.2 Musculoskeletal System\nThe musculoskeletal system includes muscles, bones, joints, tendons, and ligaments.\nResistance training stimulates muscular adaptation. Over time, muscles become stronger and better able to produce force.\nThe primary muscle groups to develop are:\n\n\n\nMuscle group\nMain function\n\n\n\n\nChest\nPushing movements\n\n\nBack\nPulling movements and posture\n\n\nShoulders\nArm movement and stability\n\n\nBiceps\nElbow flexion\n\n\nTriceps\nElbow extension\n\n\nAbdominals\nTrunk stability\n\n\nGlutes\nHip extension\n\n\nQuadriceps\nKnee extension\n\n\nHamstrings\nKnee flexion and hip extension\n\n\nCalves\nAnkle movement\n\n\n\nMuscles produce movement by generating force and transmitting it through tendons to the skeleton. Bones provide structural support, while joints allow controlled movement.\n\n\n\nMajor skeletal muscles of the human body.\n\n\n\n\n\nAnterior and posterior muscular anatomy.\n\n\n\n\n\nThe human skeleton and major muscle groups.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#nervous-system-and-exercise",
+    "href": "fitness/chapters/01-foundations.html#nervous-system-and-exercise",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "3.3 2.3 Nervous System and Exercise",
+    "text": "3.3 2.3 Nervous System and Exercise\nExercise also affects the nervous system.\nPhysical activity can influence:\n\nBlood flow to the brain.\nNeuroplasticity.\nAttention and executive functions.\nMood regulation.\nSleep quality.\n\nThe nervous system coordinates muscular activity and helps the body respond to changing physical demands.\nDuring exercise, the brain and spinal cord communicate with muscles through motor neurons. Repeated practice improves coordination and movement efficiency.\nAerobic exercise is particularly interesting because it supports brain health and may improve certain aspects of cognitive performance.\nThis makes physical activity valuable not only for muscular development but also for maintaining cognitive function.\n\n\n\nThe human brain and nervous system.\n\n\n\n\n\nCentral and peripheral nervous systems.\n\n\n\n\n\nNeural communication and muscular control.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#cardiovascular-endurance",
+    "href": "fitness/chapters/01-foundations.html#cardiovascular-endurance",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "4.1 3.1 Cardiovascular Endurance",
+    "text": "4.1 3.1 Cardiovascular Endurance\nCardiovascular endurance is the ability of the heart and lungs to support sustained physical activity.\nExamples include:\n\nWalking\nRunning\nCycling\nSwimming\nHiking\n\nFor beginners, walking is usually the most accessible starting point.\nCardiovascular endurance improves when the body becomes more efficient at delivering and using oxygen during physical activity.\n\n\n\nWalking as an accessible cardiovascular exercise.\n\n\n\n\n\nRunning and aerobic endurance.\n\n\n\n\n\nCycling and cardiovascular conditioning.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#muscular-strength",
+    "href": "fitness/chapters/01-foundations.html#muscular-strength",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "4.2 3.2 Muscular Strength",
+    "text": "4.2 3.2 Muscular Strength\nMuscular strength refers to the maximum force a muscle or group of muscles can produce.\nExamples include:\n\nSquats\nPush-ups\nPulling exercises\nDumbbell exercises\nResistance-band exercises\n\nStrength training helps improve the ability to perform everyday activities, maintain physical independence, and protect musculoskeletal health.\n\n\n\nBodyweight resistance exercises.\n\n\n\n\n\nMuscular strength and resistance training.\n\n\n\n\n\nExamples of strength-training movements.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#flexibility-and-mobility",
+    "href": "fitness/chapters/01-foundations.html#flexibility-and-mobility",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "4.3 3.3 Flexibility and Mobility",
+    "text": "4.3 3.3 Flexibility and Mobility\nFlexibility describes the ability of muscles and other soft tissues to lengthen, while mobility describes the ability of joints to move through their available range of motion.\nUseful beginner exercises include:\n\nHamstring stretching.\nQuadriceps stretching.\nHip mobility exercises.\nShoulder mobility exercises.\nGentle spinal mobility exercises.\n\nMobility is particularly important for maintaining comfortable movement and performing exercises with appropriate technique.\n\n\n\nBasic stretching exercises.\n\n\n\n\n\nHip and lower-body mobility.\n\n\n\n\n\nShoulder and upper-body flexibility.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#balance-and-coordination",
+    "href": "fitness/chapters/01-foundations.html#balance-and-coordination",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "4.4 3.4 Balance and Coordination",
+    "text": "4.4 3.4 Balance and Coordination\nBalance and coordination are important for everyday activities, injury prevention, and maintaining independence.\nExamples include:\n\nStanding on one leg.\nHeel-to-toe walking.\nBird-dog exercises.\nControlled bodyweight movements.\n\nBalance depends on information from the visual system, vestibular system, and sensory receptors in muscles and joints.\n\n\n\nSingle-leg balance exercise.\n\n\n\n\n\nCoordination and controlled body movements.\n\n\n\n\n\nExamples of balance and stability exercises.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#week-one-adaptation",
+    "href": "fitness/chapters/01-foundations.html#week-one-adaptation",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "5.1 4.1 Week One: Adaptation",
+    "text": "5.1 4.1 Week One: Adaptation\nObjective: Introduce regular physical activity without excessive fatigue.\n\n\n\nActivity\nDuration or repetitions\nFrequency\n\n\n\n\nComfortable walking\n20 minutes\n5 days\n\n\nGentle stretching\n5 minutes\nDaily\n\n\nBodyweight squats\n2 × 8\n2 days\n\n\nWall push-ups\n2 × 8\n2 days\n\n\n\nWalking should be comfortable. You should be able to speak in complete sentences.\n\n5.1.1 Walking technique\nPay attention to:\n\nMaintain a natural upright posture.\nLook forward rather than continuously looking down.\nKeep your shoulders relaxed.\nAllow your arms to swing naturally.\nWear comfortable walking shoes.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#week-two-developing-endurance",
+    "href": "fitness/chapters/01-foundations.html#week-two-developing-endurance",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "5.2 4.2 Week Two: Developing Endurance",
+    "text": "5.2 4.2 Week Two: Developing Endurance\nObjective: Increase cardiovascular activity and introduce additional strength exercises.\n\n\n\nActivity\nDuration or repetitions\nFrequency\n\n\n\n\nBrisk walking\n25 minutes\n5 days\n\n\nSquats\n2 × 12\n2 days\n\n\nWall push-ups\n2 × 10\n2 days\n\n\nPlank\n2 × 15 seconds\n2 days\n\n\nStretching\n5–8 minutes\nDaily\n\n\n\nBrisk walking should increase your breathing slightly without making conversation difficult.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#week-three-strength-development",
+    "href": "fitness/chapters/01-foundations.html#week-three-strength-development",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "5.3 4.3 Week Three: Strength Development",
+    "text": "5.3 4.3 Week Three: Strength Development\nObjective: Improve muscular endurance and introduce more comprehensive movements.\n\n\n\nExercise\nSets\nRepetitions\n\n\n\n\nBodyweight squats\n2\n12\n\n\nIncline push-ups\n2\n10\n\n\nGlute bridges\n2\n12\n\n\nPlank\n2\n20 seconds\n\n\nCalf raises\n2\n15\n\n\n\nPerform strength training three times weekly if recovery is comfortable, leaving recovery time between sessions.\nContinue walking for approximately 30 minutes on five days per week.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#week-four-establishing-a-sustainable-routine",
+    "href": "fitness/chapters/01-foundations.html#week-four-establishing-a-sustainable-routine",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "5.4 4.4 Week Four: Establishing a Sustainable Routine",
+    "text": "5.4 4.4 Week Four: Establishing a Sustainable Routine\nObjective: Transition from introductory exercise to a regular fitness programme.\nYour targets should approach:\n\n150 minutes of moderate-intensity aerobic activity per week.\nTwo or three strength-training sessions.\nRegular mobility exercises.\nDaily opportunities for light physical activity.\n\nThe 150-minute target is a longer-term weekly goal, not a requirement to reach immediately.\n\n\n\nExamples of beginner exercise movements.\n\n\n\n\n\nA structured physical activity programme.\n\n\n\n\n\nProgressive development of exercise habits.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#understanding-running-biomechanics",
+    "href": "fitness/chapters/01-foundations.html#understanding-running-biomechanics",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "6.1 5.1 Understanding Running Biomechanics",
+    "text": "6.1 5.1 Understanding Running Biomechanics\nRunning involves coordinated activity between the nervous system, muscles, joints, and cardiovascular system.\nThe running gait cycle can be divided into two main phases:\n1. Stance phase\nThe foot contacts the ground and supports the body’s weight.\n2. Swing phase\nThe foot leaves the ground and moves forward in preparation for the next contact.\nImportant muscles involved in running include:\n\nGluteus maximus.\nQuadriceps.\nHamstrings.\nGastrocnemius.\nSoleus.\nHip flexors.\nCore muscles.\n\n\n\n\nThe human running gait cycle.\n\n\n\n\n\nFoot contact and stance phase during running.\n\n\n\n\n\nMuscular activity during running.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#beginner-run-walk-programme",
+    "href": "fitness/chapters/01-foundations.html#beginner-run-walk-programme",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "6.2 5.2 Beginner Run-Walk Programme",
+    "text": "6.2 5.2 Beginner Run-Walk Programme\nA run-walk programme allows the cardiovascular and musculoskeletal systems to adapt gradually.\n\n\n\nWeek\nRunning\nWalking\nSessions\n\n\n\n\n1\nNo running required\n20 minutes\n5\n\n\n2\n1 minute\n3 minutes\n5 cycles\n\n\n3\n2 minutes\n3 minutes\n5 cycles\n\n\n4\n3 minutes\n2 minutes\n5 cycles\n\n\n\nPerform three run-walk sessions per week, with recovery days between sessions.\nEach session should begin with approximately five minutes of walking and finish with five minutes of easy walking.\nThe progression is flexible. Repeat a week if necessary rather than increasing running time when your body is not ready.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#running-technique",
+    "href": "fitness/chapters/01-foundations.html#running-technique",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "6.3 5.3 Running Technique",
+    "text": "6.3 5.3 Running Technique\nImportant technical considerations:\n\n\n\nParameter\nRecommendation\n\n\n\n\nHead\nNeutral position\n\n\nEyes\nLook forward\n\n\nShoulders\nRelaxed\n\n\nArms\nNaturally bent\n\n\nTorso\nSlight forward lean from ankles\n\n\nFoot strike\nNatural and comfortable\n\n\nStride\nAvoid excessively long strides\n\n\nBreathing\nNatural and controlled\n\n\n\nYou do not need to force a particular foot-strike pattern. Comfort and gradual adaptation are more important.\n\n\n\nCorrect running posture.\n\n\n\n\n\nArm and leg coordination during running.\n\n\n\n\n\nRunning technique and body alignment.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#upper-body-training",
+    "href": "fitness/chapters/01-foundations.html#upper-body-training",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "7.1 6.1 Upper-Body Training",
+    "text": "7.1 6.1 Upper-Body Training\nRecommended exercises:\n\n\n\nExercise\nPrimary muscles\n\n\n\n\nPush-ups\nChest, triceps\n\n\nResistance-band rows\nBack, biceps\n\n\nBiceps curls\nBiceps\n\n\nShoulder press\nShoulders\n\n\nTriceps extensions\nTriceps",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#lower-body-training",
+    "href": "fitness/chapters/01-foundations.html#lower-body-training",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "7.2 6.2 Lower-Body Training",
+    "text": "7.2 6.2 Lower-Body Training\nRecommended exercises:\n\n\n\nExercise\nPrimary muscles\n\n\n\n\nSquats\nQuadriceps, glutes\n\n\nLunges\nQuadriceps, glutes\n\n\nGlute bridges\nGlutes\n\n\nCalf raises\nCalves\n\n\nStep-ups\nLegs and glutes",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#core-training",
+    "href": "fitness/chapters/01-foundations.html#core-training",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "7.3 6.3 Core Training",
+    "text": "7.3 6.3 Core Training\nThe core muscles stabilize the trunk and contribute to posture and movement control.\nRecommended exercises:\n\nPlank.\nSide plank.\nBird dog.\nDead bug.\n\nStart with two sets of each exercise, using repetitions and durations that allow you to maintain proper technique.\n\n\n\nUpper-body resistance training.\n\n\n\n\n\nLower-body strength exercises.\n\n\n\n\n\nCore stability and abdominal exercises.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#macronutrients",
+    "href": "fitness/chapters/01-foundations.html#macronutrients",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "9.1 8.1 Macronutrients",
+    "text": "9.1 8.1 Macronutrients\nThere are three principal macronutrient categories.\n\n\n\nNutrient\nMain function\nFood sources\n\n\n\n\nProtein\nMuscle repair and maintenance\nEggs, fish, chicken, beans\n\n\nCarbohydrates\nEnergy production\nRice, oats, potatoes, fruits\n\n\nFat\nHormonal and cellular functions\nOlive oil, nuts, avocado\n\n\n\nProtein is particularly important when introducing resistance training.\nFor healthy adults who exercise regularly, approximately 1.2–1.6 grams of protein per kilogram of body weight per day can be a reasonable starting range, depending on training volume and individual circumstances.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#hydration",
+    "href": "fitness/chapters/01-foundations.html#hydration",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "9.2 8.2 Hydration",
+    "text": "9.2 8.2 Hydration\nWater is essential for:\n\nTemperature regulation.\nBlood circulation.\nNutrient transportation.\nNormal muscular function.\n\nDrink regularly throughout the day and pay attention to fluid losses during exercise.\n\n\n\nProtein-rich foods and muscle recovery.\n\n\n\n\n\nCarbohydrate sources for physical activity.\n\n\n\n\n\nHydration and fluid balance during exercise.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#recommended-educational-resources",
+    "href": "fitness/chapters/01-foundations.html#recommended-educational-resources",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "14.1 Recommended Educational Resources",
+    "text": "14.1 Recommended Educational Resources\n\nWHO Physical Activity Guidelines\nNHS Fitness and Exercise\nAmerican College of Sports Medicine",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "fitness/chapters/01-foundations.html#end-of-chapter-01",
+    "href": "fitness/chapters/01-foundations.html#end-of-chapter-01",
+    "title": "1 Chapter 01 — Building a Foundation for Physical Fitness",
+    "section": "14.2 End of Chapter 01",
+    "text": "14.2 End of Chapter 01\nThe next chapter will cover exercise physiology in greater depth: energy systems, aerobic and anaerobic metabolism, heart-rate zones, VO₂ max, muscular adaptation, and the science of progressive overload.",
+    "crumbs": [
+      "Exercise & Fitness",
+      "Foundations",
+      "Chapter 01 — Building a Foundation for Physical Fitness"
+    ]
+  },
+  {
+    "objectID": "WWResumeSHHR.html#servo-mechanism-control-engineer",
+    "href": "WWResumeSHHR.html#servo-mechanism-control-engineer",
+    "title": "Professional Master Resume",
+    "section": "4.1 Servo-Mechanism Control Engineer",
+    "text": "4.1 Servo-Mechanism Control Engineer\nSamane ST | March 2025 – May 2025\n\nWorked on servo-mechanism and control engineering activities.\nApplied electrical engineering and control-system knowledge to engineering tasks."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#ai-agent-developer",
+    "href": "WWResumeSHHR.html#ai-agent-developer",
+    "title": "Professional Master Resume",
+    "section": "4.2 AI Agent Developer",
+    "text": "4.2 AI Agent Developer\nIndependent / Project-Based Work | 2025 – 2026\n\nDeveloped an AI-agent concept intended for robotic systems.\nExplored the integration of intelligent software components with robotic applications."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#technical-writer-control-engineer",
+    "href": "WWResumeSHHR.html#technical-writer-control-engineer",
+    "title": "Professional Master Resume",
+    "section": "4.3 Technical Writer & Control Engineer",
+    "text": "4.3 Technical Writer & Control Engineer\nFarazpajouhan Danesh | March 2018 – February 2019\n\nWorked on technical documentation related to industrial network security and control engineering.\nPrepared technical material involving industrial engineering concepts and systems."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#electrical-engineer-control-electronics",
+    "href": "WWResumeSHHR.html#electrical-engineer-control-electronics",
+    "title": "Professional Master Resume",
+    "section": "4.4 Electrical Engineer – Control & Electronics",
+    "text": "4.4 Electrical Engineer – Control & Electronics\nControl Research Center for the Industry | Tehran, Iran | March 2013 – November 2017\n\nWorked in electrical engineering, control systems, and electronics.\nContributed to engineering activities involving control and electronic systems."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#electrical-control-electronics-engineer",
+    "href": "WWResumeSHHR.html#electrical-control-electronics-engineer",
+    "title": "Professional Master Resume",
+    "section": "4.5 Electrical / Control / Electronics Engineer",
+    "text": "4.5 Electrical / Control / Electronics Engineer\nAmeen Co. | 2026\n\nUndertook engineering activities involving electrical systems, control, and electronics."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#research-assistant",
+    "href": "WWResumeSHHR.html#research-assistant",
+    "title": "Professional Master Resume",
+    "section": "5.1 Research Assistant",
+    "text": "5.1 Research Assistant\nPaul Laxalt Mining Research Center, University of Nevada, Reno\nAugust 2023 – July 2024\n\nDesigned an iOS application and used Bluetooth beacons to implement an indoor positioning system for miners.\nConducted mathematical optimization research on open-pit mine dynamics to improve miner passage and evacuation planning.\nWorked on the integration of positioning technologies, software applications, and mathematical methods for mining safety."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#research-assistant-1",
+    "href": "WWResumeSHHR.html#research-assistant-1",
+    "title": "Professional Master Resume",
+    "section": "5.2 Research Assistant",
+    "text": "5.2 Research Assistant\nPaul Laxalt Mining Research Center, University of Nevada, Reno\nJune 2022 – July 2022\n\nConfigured and integrated a Speedgoat real-time computing system on an excavator.\nUsed MATLAB/Simulink Real-Time for real-time system integration."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#research-assistant-2",
+    "href": "WWResumeSHHR.html#research-assistant-2",
+    "title": "Professional Master Resume",
+    "section": "5.3 Research Assistant",
+    "text": "5.3 Research Assistant\nS.K.Y. Nikravesh Laboratory, Amirkabir University of Technology\nJuly 2010 – January 2013\n\nEvaluated and analyzed the observability of nonlinear elastic vehicle dynamics.\nInvestigated nonlinear system behaviour and observability in generalized coordinates."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#fpga-based-closed-loop-motor-control-system",
+    "href": "WWResumeSHHR.html#fpga-based-closed-loop-motor-control-system",
+    "title": "Professional Master Resume",
+    "section": "6.1 1. FPGA-Based Closed-Loop Motor Control System",
+    "text": "6.1 1. FPGA-Based Closed-Loop Motor Control System\nTechnology: Verilog HDL, FPGA, UART, PWM, Quadrature Encoder\nDesigned and implemented an FPGA-based motor-control system for an electromechanical seat-backrest adjustment application.\n\nDeveloped UART reception and command-decoding modules.\nImplemented PWM generation for motor-speed control.\nDeveloped quadrature encoder interfacing for position and direction feedback.\nImplemented motor-driver control logic.\nDeveloped motor-speed calculation and position-related processing.\nIntegrated digital control components into a closed-loop motor-control architecture.\nDesigned the system for accurate bidirectional motor operation and controlled angular adjustment."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#stm32h753-embedded-systems-development-platform",
+    "href": "WWResumeSHHR.html#stm32h753-embedded-systems-development-platform",
+    "title": "Professional Master Resume",
+    "section": "6.2 2. STM32H753 Embedded Systems Development Platform",
+    "text": "6.2 2. STM32H753 Embedded Systems Development Platform\nHardware: STM32H753I-EVAL, STM32H753XIH6, ARM Cortex-M7\nDeveloped an integrated embedded-systems platform using the STM32H753 evaluation board.\n\nWorked with the ARM Cortex-M7 microcontroller architecture.\nOrganized embedded firmware into modular and reusable components.\nStudied and implemented microcontroller peripherals and hardware interfaces.\nDeveloped a structured firmware environment for embedded-systems experimentation.\nPrepared the project architecture for hardware demonstrations, documentation, and testing."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#miner-indoor-positioning-and-3d-localization",
+    "href": "WWResumeSHHR.html#miner-indoor-positioning-and-3d-localization",
+    "title": "Professional Master Resume",
+    "section": "6.3 3. Miner Indoor Positioning and 3D Localization",
+    "text": "6.3 3. Miner Indoor Positioning and 3D Localization\nTechnology: Bluetooth Beacons, iOS Development, Database Systems\n\nDesigned an iOS application for an indoor miner-positioning system.\nUsed Bluetooth beacons to support indoor localization.\nWorked on a 3D miner-localization concept.\nDesigned a database for the positioning application."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#mathematical-optimization-for-mining-evacuation",
+    "href": "WWResumeSHHR.html#mathematical-optimization-for-mining-evacuation",
+    "title": "Professional Master Resume",
+    "section": "6.4 4. Mathematical Optimization for Mining Evacuation",
+    "text": "6.4 4. Mathematical Optimization for Mining Evacuation\nTechnology: Mathematical Modelling, Optimization\n\nInvestigated open-pit mine dynamics.\nFormulated optimization problems related to miner passage and evacuation planning.\nApplied mathematical methods to improve evacuation-route planning."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#nonlinear-elastic-system-observability",
+    "href": "WWResumeSHHR.html#nonlinear-elastic-system-observability",
+    "title": "Professional Master Resume",
+    "section": "6.5 5. Nonlinear Elastic System Observability",
+    "text": "6.5 5. Nonlinear Elastic System Observability\nTechnology: Control Theory, Nonlinear Dynamics, Mathematical Modelling\n\nInvestigated observability in generalized coordinates for nonlinear elastic systems.\nStudied nonlinear elastic flight-vehicle dynamics.\nConducted research on observability analysis."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#fuzzy-control-of-a-three-arm-gymnast-robot",
+    "href": "WWResumeSHHR.html#fuzzy-control-of-a-three-arm-gymnast-robot",
+    "title": "Professional Master Resume",
+    "section": "6.6 6. Fuzzy Control of a Three-Arm Gymnast Robot",
+    "text": "6.6 6. Fuzzy Control of a Three-Arm Gymnast Robot\nTechnology: Fuzzy Logic, Robotic Control\n\nDesigned a fuzzy controller for a three-arm gymnast robot with two actuators.\nApplied intelligent control concepts to robotic motion."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#hardware-in-the-loop-control-system",
+    "href": "WWResumeSHHR.html#hardware-in-the-loop-control-system",
+    "title": "Professional Master Resume",
+    "section": "6.7 7. Hardware-in-the-Loop Control System",
+    "text": "6.7 7. Hardware-in-the-Loop Control System\nTechnology: Control Systems, Hardware-in-the-Loop\n\nDeveloped a controller for a flying-body hardware-in-the-loop system.\nWorked with control-system concepts for real-time hardware integration."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#embedded-instrumentation-and-data-acquisition",
+    "href": "WWResumeSHHR.html#embedded-instrumentation-and-data-acquisition",
+    "title": "Professional Master Resume",
+    "section": "6.8 8. Embedded Instrumentation and Data Acquisition",
+    "text": "6.8 8. Embedded Instrumentation and Data Acquisition\nTechnology: Atmel, ARM Microcontrollers, Embedded C\n\nProgrammed Atmel and ARM microcontrollers for test equipment.\nWorked on embedded data-acquisition systems.\nImplemented microcontroller-based hardware interfaces."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#privacy-preserving-machine-learning",
+    "href": "WWResumeSHHR.html#privacy-preserving-machine-learning",
+    "title": "Professional Master Resume",
+    "section": "6.9 9. Privacy-Preserving Machine Learning",
+    "text": "6.9 9. Privacy-Preserving Machine Learning\nTechnology: Python, CKKS, Federated Learning\n\nImplemented CKKS-based data encryption for federated-learning networks.\nExplored privacy-preserving techniques for distributed machine-learning applications."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#pcb-and-electronic-hardware-design",
+    "href": "WWResumeSHHR.html#pcb-and-electronic-hardware-design",
+    "title": "Professional Master Resume",
+    "section": "6.10 10. PCB and Electronic Hardware Design",
+    "text": "6.10 10. PCB and Electronic Hardware Design\nTechnology: Altium Designer, KiCad, ARM, FPGA\n\nDesigned multilayer PCBs for data and image storage applications.\nDesigned a two-layer PCB for an ARM-microcontroller-based obstacle-avoidance robot.\nDesigned a USB interface board for an FPGA development platform."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#algorithm-and-software-development",
+    "href": "WWResumeSHHR.html#algorithm-and-software-development",
+    "title": "Professional Master Resume",
+    "section": "6.11 11. Algorithm and Software Development",
+    "text": "6.11 11. Algorithm and Software Development\nTechnology: Python, C++, Algorithms, Data Structures\n\nImplemented a Minimum Cost Spanning Tree algorithm.\nWorked on algorithmic programming problems.\nCompleted object-oriented programming exercises, including a bookshop management problem.\nStudied algorithm design and computational problem-solving."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#embedded-serial-communication-analysis",
+    "href": "WWResumeSHHR.html#embedded-serial-communication-analysis",
+    "title": "Professional Master Resume",
+    "section": "6.12 12. Embedded Serial Communication Analysis",
+    "text": "6.12 12. Embedded Serial Communication Analysis\nTechnology: ARM Microcontrollers, Serial Communication\n\nMeasured communication latency between a host computer and an ARM microcontroller.\nInvestigated communication performance in embedded systems."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#wireless-pulse-oximeter-signal-monitoring",
+    "href": "WWResumeSHHR.html#wireless-pulse-oximeter-signal-monitoring",
+    "title": "Professional Master Resume",
+    "section": "6.13 13. Wireless Pulse Oximeter Signal Monitoring",
+    "text": "6.13 13. Wireless Pulse Oximeter Signal Monitoring\nTechnology: ATmega128, RF Modules, MATLAB\n\nDeveloped an undergraduate project involving wireless transmission of pulse-oximeter signals.\nUsed an ATmega128 microcontroller and RF modules.\nImplemented MATLAB-based signal monitoring.\nThe project was associated with a registered national patent."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#master-of-science-in-electrical-engineering-control-systems",
+    "href": "WWResumeSHHR.html#master-of-science-in-electrical-engineering-control-systems",
+    "title": "Professional Master Resume",
+    "section": "7.1 Master of Science in Electrical Engineering – Control Systems",
+    "text": "7.1 Master of Science in Electrical Engineering – Control Systems\nAmirkabir University of Technology | Tehran, Iran\nAugust 2010 – October 2012\nThesis: Observability of Nonlinear Elastic Dynamics\nResearch focused on nonlinear system modelling and observability analysis."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering",
+    "href": "WWResumeSHHR.html#bachelor-of-science-in-electrical-engineering-clinical-biomedical-engineering",
+    "title": "Professional Master Resume",
+    "section": "7.2 Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering",
+    "text": "7.2 Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering\nShahed University | Tehran, Iran\nAugust 2004 – October 2009\nUndergraduate Project: Wireless Transmission and MATLAB Monitoring of Pulse Oximeter Signals Using ATmega128 and RF Modules.\nRegistered national patent associated with the project."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#graduate-level-computer-science-studies",
+    "href": "WWResumeSHHR.html#graduate-level-computer-science-studies",
+    "title": "Professional Master Resume",
+    "section": "7.3 Graduate-Level Computer Science Studies",
+    "text": "7.3 Graduate-Level Computer Science Studies\nUniversity of Nevada, Reno | Reno, Nevada, USA\nCompleted 30 graduate-level credits in Computer Science and related technical subjects.\nSelected coursework:\n\nMachine Intelligence Systems\nDeep Learning\nGame Theory\nDeterministic Operations Research\nPrinciples of Computer Operating Systems\nAnalysis of Algorithms\nTopics in Computer Science\nCryptography and Blockchain\nDatabase Management Systems\nEvolutionary Computing\n\nAn official academic transcript is available. This entry represents graduate coursework and does not claim an awarded Computer Science degree."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#teaching-assistant-physics-for-engineers-and-scientists",
+    "href": "WWResumeSHHR.html#teaching-assistant-physics-for-engineers-and-scientists",
+    "title": "Professional Master Resume",
+    "section": "8.1 Teaching Assistant – Physics for Engineers and Scientists",
+    "text": "8.1 Teaching Assistant – Physics for Engineers and Scientists\nUniversity of Nevada, Reno | August 2022 – August 2023\n\nSupported and instructed undergraduate physics courses.\nAssisted students across Fall, Spring, and Summer semesters."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#teaching-assistant-control-systems-laboratory",
+    "href": "WWResumeSHHR.html#teaching-assistant-control-systems-laboratory",
+    "title": "Professional Master Resume",
+    "section": "8.2 Teaching Assistant – Control Systems Laboratory",
+    "text": "8.2 Teaching Assistant – Control Systems Laboratory\nUniversity of Nevada, Reno | August 2021 – May 2022\n\nConducted laboratory sessions for undergraduate control-systems courses.\nSupported practical learning activities during Fall and Spring semesters."
+  },
+  {
+    "objectID": "WWResumeSHHR.html#programming-software-development",
+    "href": "WWResumeSHHR.html#programming-software-development",
+    "title": "Professional Master Resume",
+    "section": "10.1 Programming & Software Development",
+    "text": "10.1 Programming & Software Development\n\nPython\nC\nC++\nSQL\nPostgreSQL\nHTML\nCSS\nObject-Oriented Programming\nAlgorithms and Data Structures"
+  },
+  {
+    "objectID": "WWResumeSHHR.html#python-scientific-computing",
+    "href": "WWResumeSHHR.html#python-scientific-computing",
+    "title": "Professional Master Resume",
+    "section": "10.2 Python & Scientific Computing",
+    "text": "10.2 Python & Scientific Computing\n\nNumPy\nPandas\nSciPy\nMatplotlib\nscikit-learn\nKeras\nPyTorch\nTensorFlow\nScrapy\nBeautifulSoup"
+  },
+  {
+    "objectID": "WWResumeSHHR.html#control-modelling",
+    "href": "WWResumeSHHR.html#control-modelling",
+    "title": "Professional Master Resume",
+    "section": "10.3 Control & Modelling",
+    "text": "10.3 Control & Modelling\n\nMATLAB\nSimulink\nSpeedgoat\nNonlinear Systems\nControl Theory\nSystem Observability\nMathematical Optimization\nReal-Time Systems"
+  },
+  {
+    "objectID": "WWResumeSHHR.html#embedded-systems-microcontrollers",
+    "href": "WWResumeSHHR.html#embedded-systems-microcontrollers",
+    "title": "Professional Master Resume",
+    "section": "10.4 Embedded Systems & Microcontrollers",
+    "text": "10.4 Embedded Systems & Microcontrollers\n\nARM Microcontrollers\nAVR / Atmel Microcontrollers\nSTM32\nEmbedded C\nMicrocontroller Peripherals\nHardware Interfacing\nData Acquisition\nReal-Time Computing"
+  },
+  {
+    "objectID": "WWResumeSHHR.html#fpga-digital-design",
+    "href": "WWResumeSHHR.html#fpga-digital-design",
+    "title": "Professional Master Resume",
+    "section": "10.5 FPGA & Digital Design",
+    "text": "10.5 FPGA & Digital Design\n\nVerilog HDL\nRTL Design\nYosys\nABC\nnextpnr\nIcarus Verilog\nGTKWave\nProject X-Ray"
+  },
+  {
+    "objectID": "WWResumeSHHR.html#electronics-pcb-design",
+    "href": "WWResumeSHHR.html#electronics-pcb-design",
+    "title": "Professional Master Resume",
+    "section": "10.6 Electronics & PCB Design",
+    "text": "10.6 Electronics & PCB Design\n\nAltium Designer\nKiCad\nEPLAN\nAutoCAD Electrical\nElectronic Circuit Design\nMultilayer PCB Design\nHardware Integration"
+  },
+  {
+    "objectID": "WWResumeSHHR.html#development-environment-tools",
+    "href": "WWResumeSHHR.html#development-environment-tools",
+    "title": "Professional Master Resume",
+    "section": "10.7 Development Environment & Tools",
+    "text": "10.7 Development Environment & Tools\n\nLinux\nVisual Studio Code\nGit\nDevOps Tools\nIAR Systems\nKeil\nAVR CodeVision"
   }
 ]

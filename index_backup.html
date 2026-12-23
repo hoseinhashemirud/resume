@@ -24,6 +24,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -39,11 +40,11 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "sidebar",
+  "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
-  "panel-placement": "start",
-  "type": "textbox",
+  "panel-placement": "end",
+  "type": "overlay",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -70,14 +71,45 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="resume-english.css">
 </head>
 
-<body>
+<body class="nav-fixed">
 
 <div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Seyed Hosein Hashemi</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./fitness/index.html"> 
+<span class="menu-text">Exercise &amp; Fitness</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content column-page" id="quarto-document-content">
 
@@ -102,8 +134,8 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <p>در زمینه مهندسی برق، با گرایش الکترونیک و کنترل، در زمینه ی طراحی سخت افزار و نرم افزار فعالیت می‌کنم و در پروژه‌های مرتبط با سیستم‌های کنترلی، الکترونیک، میکروکنترلرها و رباتیک تجربه دارم. همچنین در سال‌های اخیر از هوش مصنوعی در توسعه و طراحی سیستم‌های رباتیکی استفاده کرده‌ام. فردی منظم، صبور و مسئولیت‌پذیر هستم و در انجام کارها پشتکار و دقت زیادی دارم. روحیه کار تیمی بالایی دارم و در محیط‌های کاری و پروژه‌ای، همکاری و تعامل با دیگران را ارزشمند می‌دانم. علاقه‌مند به یادگیری، حل مسئله و مشارکت در پروژه‌های مهندسی و فناورانه هستم.</p>
-<section id="پروژه-ها" class="level1">
-<h1>پروژه ها</h1>
+<section id="پروژه-ها" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> پروژه ها</h1>
 <ul>
 <li><p>طراحی بی سیم دستگاه پزشکی پالس اکسی متر، سال ۸۸</p></li>
 <li><p>طراحی کنترل کننده ی فازی برای ربات ژیمناست با سه بازو و دو عملگر، سال ۹۰</p></li>
@@ -132,8 +164,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong>طراحی و پیاده‌سازی سیستم کنترل موقعیت و حرکت موتور DC با استفاده از FPGA مدل Xilinx Spartan-3E (XC3S250E-4VQG100I):</strong> توسعه یک سیستم کنترل دیجیتال برای تنظیم زاویه پشتی صندلی هواپیما با قابلیت تنظیم زاویه تا ۴۵ درجه؛ شامل طراحی و پیاده‌سازی ماژول‌های ارتباط سریال UART، کنترل سرعت موتور با PWM، دریافت بازخورد موقعیت از انکودر افزایشی (Incremental Encoder)، طراحی و پیاده‌سازی کنترل‌کننده PID و راه‌اندازی درایور موتور H-Bridge. توسعه سخت‌افزار و منطق کنترلی با زبان Verilog و ابزارهای متن‌باز سنتز و پیاده‌سازی FPGA، سال ۱۴۰۵.</p></li>
 </ul>
 </section>
-<section id="سوابق-شغلی" class="level1">
-<h1>سوابق شغلی</h1>
+<section id="سوابق-شغلی" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> سوابق شغلی</h1>
 <ul>
 <li><p>مهندس برق کنترل، پژوهشکده ی صنعت برق، سالهای ۹۲ تا ۹۳، تهران</p></li>
 <li><p>مهندس برق الکترونیک، پژوهشکده ی صنعت برق، سالهای ۹۳ تا ۹۶، تهران</p></li>
@@ -144,16 +176,16 @@ ul.task-list li input[type="checkbox"] {
 <li><p>مهندس برق، شرکت آمین، سال ۱۴۰۵</p></li>
 </ul>
 </section>
-<section id="دوره-ها" class="level1">
-<h1>دوره ها</h1>
+<section id="دوره-ها" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> دوره ها</h1>
 <ul>
 <li><p>دوره ی برق صنعتی، تئوری و آزمایشگاه، سال ۱۴۰۵، مجتمع فنی</p></li>
 <li><p>دوره ی زبان برنامه نویسی پایتون، سال ۱۴۰۲، Udemy</p></li>
 <li><p>دوره ی الگوریتم و ساختار داده ی پایتون، سال ۱۴۰۲، Udemy</p></li>
 </ul>
 </section>
-<section id="نرم-افزارها" class="level1">
-<h1>نرم افزارها</h1>
+<section id="نرم-افزارها" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> نرم افزارها</h1>
 <div class="english">
 <ul>
 <li><p>Python &amp; its packages: NumPy, Pandas, SciPy, Scikit-Learn, Keras, PyTorch, TensorFlow, Matplotlib, Scrapy, BeautifulSoup.</p></li>
@@ -163,8 +195,8 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </div>
 </section>
-<section id="تحصیلات" class="level1">
-<h1>تحصیلات</h1>
+<section id="تحصیلات" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> تحصیلات</h1>
 <p>۱- کارشناسی ارشد مهندسی برق کنترل، دانشگاه صنعتی امیرکبیر، تهران</p>
 <p>۲- کارشناسی مهندسی پزشکی، دانشگاه شاهد، تهران</p>
 <p>اطلاعات شخصی من به شرح زیر است:</p>
