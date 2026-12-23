@@ -1,10 +1,7 @@
 # Chapter 01 — Building a Foundation for Physical Fitness
-
 ## A Scientific and Practical Guide to Beginning Exercise
 
----
-
-# 1. Introduction: Why Should We Exercise?
+### 1. Introduction: Why Should We Exercise?
 
 Physical exercise is one of the most important investments in long-term health. It affects almost every physiological system, including the cardiovascular system, musculoskeletal system, nervous system, metabolic system, and immune system.
 
@@ -26,11 +23,13 @@ The fundamental principle of beginning exercise is simple:
 
 A beginner does not need an advanced gym programme, expensive equipment, or complicated training methods. What is needed is a structured approach.
 
-![Physical activity and general health.](../images/anatomy/1.jpeg){fig-align="center" width="85%"}
-
-![The relationship between exercise and physical fitness.](../images/anatomy/2.jpeg){fig-align="center" width="85%"}
-
-![An overview of the benefits of regular physical activity.](../images/anatomy/3.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/1.jpeg" alt="Physical exercise" /></td>
+<td><img src="../images/anatomy/2.jpeg" alt="Physical activity" /></td>
+<td><img src="../images/anatomy/3.jpeg" alt="Health and fitness" /></td>
+</tr>
+</table>
 
 ---
 
@@ -57,25 +56,15 @@ When physical activity increases, muscles require more oxygen. Consequently:
 - Blood circulation becomes more active.
 - Breathing becomes faster and deeper.
 
-Cardiac output is the volume of blood pumped by the heart per minute. It is calculated as:
+Regular aerobic exercise improves cardiovascular efficiency.
 
-$$
-CO = HR \times SV
-$$
-
-where:
-
-- $CO$ = Cardiac output.
-- $HR$ = Heart rate.
-- $SV$ = Stroke volume.
-
-Regular aerobic exercise can improve cardiovascular efficiency. Over time, the heart may become more effective at pumping blood, and the body can become better at delivering oxygen to working muscles.
-
-![Anatomical structure of the human heart.](../images/anatomy/4.jpeg){fig-align="center" width="85%"}
-
-![The cardiovascular circulation system.](../images/anatomy/5.jpeg){fig-align="center" width="85%"}
-
-![Blood circulation through the human body.](../images/anatomy/6.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/4.jpeg" alt="Heart anatomy" /></td>
+<td><img src="../images/anatomy/5.jpeg" alt="Blood circulation" /></td>
+<td><img src="../images/anatomy/6.jpeg" alt="Cardiovascular system" /></td>
+</tr>
+</table>
 
 ## 2.2 Musculoskeletal System
 
@@ -98,13 +87,13 @@ The primary muscle groups to develop are:
 | Hamstrings | Knee flexion and hip extension |
 | Calves | Ankle movement |
 
-Muscles produce movement by generating force and transmitting it through tendons to the skeleton. Bones provide structural support, while joints allow controlled movement.
-
-![Major skeletal muscles of the human body.](../images/anatomy/7.jpeg){fig-align="center" width="85%"}
-
-![Anterior and posterior muscular anatomy.](../images/anatomy/8.jpeg){fig-align="center" width="85%"}
-
-![The human skeleton and major muscle groups.](../images/anatomy/9.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/7.jpeg" alt="Muscular anatomy" /></td>
+<td><img src="../images/anatomy/8.jpeg" alt="Muscle groups" /></td>
+<td><img src="../images/anatomy/9.jpeg" alt="Musculoskeletal system" /></td>
+</tr>
+</table>
 
 ## 2.3 Nervous System and Exercise
 
@@ -118,19 +107,17 @@ Physical activity can influence:
 - Mood regulation.
 - Sleep quality.
 
-The nervous system coordinates muscular activity and helps the body respond to changing physical demands.
-
-During exercise, the brain and spinal cord communicate with muscles through motor neurons. Repeated practice improves coordination and movement efficiency.
-
 Aerobic exercise is particularly interesting because it supports brain health and may improve certain aspects of cognitive performance.
 
 This makes physical activity valuable not only for muscular development but also for maintaining cognitive function.
 
-![The human brain and nervous system.](../images/anatomy/10.jpeg){fig-align="center" width="85%"}
-
-![Central and peripheral nervous systems.](../images/anatomy/11.jpeg){fig-align="center" width="85%"}
-
-![Neural communication and muscular control.](../images/anatomy/12.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/10.jpeg" alt="Human brain" /></td>
+<td><img src="../images/anatomy/11.jpeg" alt="Nervous system" /></td>
+<td><img src="../images/anatomy/12.jpeg" alt="Brain and physical activity" /></td>
+</tr>
+</table>
 
 ---
 
@@ -152,13 +139,13 @@ Examples include:
 
 For beginners, walking is usually the most accessible starting point.
 
-Cardiovascular endurance improves when the body becomes more efficient at delivering and using oxygen during physical activity.
-
-![Walking as an accessible cardiovascular exercise.](../images/anatomy/13.jpeg){fig-align="center" width="85%"}
-
-![Running and aerobic endurance.](../images/anatomy/14.jpeg){fig-align="center" width="85%"}
-
-![Cycling and cardiovascular conditioning.](../images/anatomy/15.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/13.jpeg" alt="Walking" /></td>
+<td><img src="../images/anatomy/14.jpeg" alt="Running" /></td>
+<td><img src="../images/anatomy/15.jpeg" alt="Cardiovascular endurance" /></td>
+</tr>
+</table>
 
 ## 3.2 Muscular Strength
 
@@ -172,17 +159,17 @@ Examples include:
 - Dumbbell exercises
 - Resistance-band exercises
 
-Strength training helps improve the ability to perform everyday activities, maintain physical independence, and protect musculoskeletal health.
-
-![Bodyweight resistance exercises.](../images/anatomy/16.jpeg){fig-align="center" width="85%"}
-
-![Muscular strength and resistance training.](../images/anatomy/17.jpeg){fig-align="center" width="85%"}
-
-![Examples of strength-training movements.](../images/anatomy/18.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/16.jpeg" alt="Strength training" /></td>
+<td><img src="../images/anatomy/17.jpeg" alt="Resistance exercise" /></td>
+<td><img src="../images/anatomy/18.jpeg" alt="Muscular strength" /></td>
+</tr>
+</table>
 
 ## 3.3 Flexibility and Mobility
 
-Flexibility describes the ability of muscles and other soft tissues to lengthen, while mobility describes the ability of joints to move through their available range of motion.
+Flexibility describes the ability of muscles to lengthen, while mobility describes the ability of joints to move through their available range of motion.
 
 Useful beginner exercises include:
 
@@ -192,13 +179,13 @@ Useful beginner exercises include:
 - Shoulder mobility exercises.
 - Gentle spinal mobility exercises.
 
-Mobility is particularly important for maintaining comfortable movement and performing exercises with appropriate technique.
-
-![Basic stretching exercises.](../images/anatomy/19.jpeg){fig-align="center" width="85%"}
-
-![Hip and lower-body mobility.](../images/anatomy/20.jpeg){fig-align="center" width="85%"}
-
-![Shoulder and upper-body flexibility.](../images/anatomy/21.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/19.jpeg" alt="Hamstring stretching" /></td>
+<td><img src="../images/anatomy/20.jpeg" alt="Hip mobility" /></td>
+<td><img src="../images/anatomy/21.jpeg" alt="Flexibility exercise" /></td>
+</tr>
+</table>
 
 ## 3.4 Balance and Coordination
 
@@ -211,13 +198,13 @@ Examples include:
 - Bird-dog exercises.
 - Controlled bodyweight movements.
 
-Balance depends on information from the visual system, vestibular system, and sensory receptors in muscles and joints.
-
-![Single-leg balance exercise.](../images/anatomy/22.jpeg){fig-align="center" width="85%"}
-
-![Coordination and controlled body movements.](../images/anatomy/23.jpeg){fig-align="center" width="85%"}
-
-![Examples of balance and stability exercises.](../images/anatomy/24.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/22.jpeg" alt="Single-leg balance" /></td>
+<td><img src="../images/anatomy/23.jpeg" alt="Coordination exercise" /></td>
+<td><img src="../images/anatomy/24.jpeg" alt="Balance training" /></td>
+</tr>
+</table>
 
 ---
 
@@ -249,6 +236,14 @@ Pay attention to:
 3. Keep your shoulders relaxed.
 4. Allow your arms to swing naturally.
 5. Wear comfortable walking shoes.
+
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/25.jpeg" alt="Walking posture" /></td>
+<td><img src="../images/anatomy/26.jpeg" alt="Walking technique" /></td>
+<td><img src="../images/anatomy/27.jpeg" alt="Walking exercise" /></td>
+</tr>
+</table>
 
 ## 4.2 Week Two: Developing Endurance
 
@@ -293,12 +288,6 @@ Your targets should approach:
 
 The 150-minute target is a longer-term weekly goal, not a requirement to reach immediately.
 
-![Examples of beginner exercise movements.](../images/anatomy/25.jpeg){fig-align="center" width="85%"}
-
-![A structured physical activity programme.](../images/anatomy/26.jpeg){fig-align="center" width="85%"}
-
-![Progressive development of exercise habits.](../images/anatomy/27.jpeg){fig-align="center" width="85%"}
-
 ---
 
 # 5. Running: Progressing Beyond Walking
@@ -333,11 +322,13 @@ Important muscles involved in running include:
 - Hip flexors.
 - Core muscles.
 
-![The human running gait cycle.](../images/anatomy/28.jpeg){fig-align="center" width="85%"}
-
-![Foot contact and stance phase during running.](../images/anatomy/29.jpeg){fig-align="center" width="85%"}
-
-![Muscular activity during running.](../images/anatomy/30.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/28.jpeg" alt="Running biomechanics" /></td>
+<td><img src="../images/anatomy/29.jpeg" alt="Running gait cycle" /></td>
+<td><img src="../images/anatomy/30.jpeg" alt="Running muscles" /></td>
+</tr>
+</table>
 
 ## 5.2 Beginner Run-Walk Programme
 
@@ -373,11 +364,13 @@ Important technical considerations:
 
 You do not need to force a particular foot-strike pattern. Comfort and gradual adaptation are more important.
 
-![Correct running posture.](../images/anatomy/31.jpeg){fig-align="center" width="85%"}
-
-![Arm and leg coordination during running.](../images/anatomy/32.jpeg){fig-align="center" width="85%"}
-
-![Running technique and body alignment.](../images/anatomy/33.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/31.jpeg" alt="Running technique" /></td>
+<td><img src="../images/anatomy/32.jpeg" alt="Run-walk training" /></td>
+<td><img src="../images/anatomy/33.jpeg" alt="Running posture" /></td>
+</tr>
+</table>
 
 ---
 
@@ -399,6 +392,14 @@ Recommended exercises:
 | Shoulder press | Shoulders |
 | Triceps extensions | Triceps |
 
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/34.jpeg" alt="Push-up exercise" /></td>
+<td><img src="../images/anatomy/35.jpeg" alt="Upper-body resistance training" /></td>
+<td><img src="../images/anatomy/36.jpeg" alt="Upper-body muscles" /></td>
+</tr>
+</table>
+
 ## 6.2 Lower-Body Training
 
 Recommended exercises:
@@ -410,6 +411,14 @@ Recommended exercises:
 | Glute bridges | Glutes |
 | Calf raises | Calves |
 | Step-ups | Legs and glutes |
+
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/37.jpeg" alt="Squat exercise" /></td>
+<td><img src="../images/anatomy/38.jpeg" alt="Lower-body training" /></td>
+<td><img src="../images/anatomy/39.jpeg" alt="Leg muscles" /></td>
+</tr>
+</table>
 
 ## 6.3 Core Training
 
@@ -424,11 +433,13 @@ Recommended exercises:
 
 Start with two sets of each exercise, using repetitions and durations that allow you to maintain proper technique.
 
-![Upper-body resistance training.](../images/anatomy/34.jpeg){fig-align="center" width="85%"}
-
-![Lower-body strength exercises.](../images/anatomy/35.jpeg){fig-align="center" width="85%"}
-
-![Core stability and abdominal exercises.](../images/anatomy/36.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/40.jpeg" alt="Plank exercise" /></td>
+<td><img src="../images/anatomy/41.jpeg" alt="Core stability exercise" /></td>
+<td><img src="../images/anatomy/42.jpeg" alt="Core muscles" /></td>
+</tr>
+</table>
 
 ---
 
@@ -450,12 +461,6 @@ Here is an example for someone who has completed the introductory stage.
 
 This is an example, not a requirement. Adjust the schedule according to your recovery and fitness level.
 
-![Weekly physical activity planning.](../images/anatomy/37.jpeg){fig-align="center" width="85%"}
-
-![Combining cardiovascular and resistance training.](../images/anatomy/38.jpeg){fig-align="center" width="85%"}
-
-![A balanced weekly training routine.](../images/anatomy/39.jpeg){fig-align="center" width="85%"}
-
 ---
 
 # 8. Nutrition: Supporting Physical Adaptation
@@ -476,6 +481,14 @@ Protein is particularly important when introducing resistance training.
 
 For healthy adults who exercise regularly, approximately 1.2–1.6 grams of protein per kilogram of body weight per day can be a reasonable starting range, depending on training volume and individual circumstances.
 
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/43.jpeg" alt="Protein-rich foods" /></td>
+<td><img src="../images/anatomy/44.jpeg" alt="Balanced nutrition" /></td>
+<td><img src="../images/anatomy/45.jpeg" alt="Macronutrients" /></td>
+</tr>
+</table>
+
 ## 8.2 Hydration
 
 Water is essential for:
@@ -486,12 +499,6 @@ Water is essential for:
 - Normal muscular function.
 
 Drink regularly throughout the day and pay attention to fluid losses during exercise.
-
-![Protein-rich foods and muscle recovery.](../images/anatomy/40.jpeg){fig-align="center" width="85%"}
-
-![Carbohydrate sources for physical activity.](../images/anatomy/41.jpeg){fig-align="center" width="85%"}
-
-![Hydration and fluid balance during exercise.](../images/anatomy/42.jpeg){fig-align="center" width="85%"}
 
 ---
 
@@ -510,11 +517,13 @@ Important recovery principles:
 
 For most adults, seven to nine hours of sleep is a useful target.
 
-![The importance of recovery after exercise.](../images/anatomy/43.jpeg){fig-align="center" width="85%"}
-
-![Sleep and physiological recovery.](../images/anatomy/44.jpeg){fig-align="center" width="85%"}
-
-![Muscular adaptation and rest.](../images/anatomy/45.jpeg){fig-align="center" width="85%"}
+<table class="image-row">
+<tr>
+<td><img src="../images/anatomy/46.jpeg" alt="Sleep and recovery" /></td>
+<td><img src="../images/anatomy/47.jpeg" alt="Muscle recovery" /></td>
+<td><img src="../images/anatomy/48.jpeg" alt="Rest and recovery" /></td>
+</tr>
+</table>
 
 ---
 
@@ -541,12 +550,6 @@ Record the following:
 A smartwatch can provide additional information, but it is not essential.
 
 Avoid interpreting daily fluctuations as meaningful changes in fitness.
-
-![Recording physical training progress.](../images/anatomy/46.jpeg){fig-align="center" width="85%"}
-
-![Monitoring heart rate during exercise.](../images/anatomy/47.jpeg){fig-align="center" width="85%"}
-
-![Measuring improvements in physical fitness.](../images/anatomy/48.jpeg){fig-align="center" width="85%"}
 
 ---
 
@@ -604,14 +607,12 @@ Before developing an advanced programme, several individual parameters should be
 
 These parameters will help determine appropriate exercise intensity, training volume, and progression.
 
-## Recommended Educational Resources
+### Recommended educational resources
 
 - [WHO Physical Activity Guidelines](https://www.who.int/news-room/fact-sheets/detail/physical-activity)
 - [NHS Fitness and Exercise](https://www.nhs.uk/live-well/exercise/)
 - [American College of Sports Medicine](https://acsm.org/)
 
----
+**End of Chapter 01**
 
-## End of Chapter 01
-
-*The next chapter will cover exercise physiology in greater depth: energy systems, aerobic and anaerobic metabolism, heart-rate zones, VO₂ max, muscular adaptation, and the science of progressive overload.*
+*The next chapter should cover exercise physiology in greater depth: energy systems, aerobic and anaerobic metabolism, heart-rate zones, VO₂ max, muscular adaptation, and the science of progressive overload.*
