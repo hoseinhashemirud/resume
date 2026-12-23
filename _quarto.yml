@@ -47,5 +47,5 @@ format:
     theme: cosmo
     css: resume-english.css
     toc: true
-    number-sections: false
+    number-sections: true
     page-layout: full
