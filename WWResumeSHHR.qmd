@@ -4,6 +4,9 @@ author: "Seyed Hosein Hashemi Rudmajani"
 lang: en
 
 format:
+  html:
+    css: resume-english.css
+    toc: false
   pdf:
     documentclass: article
     papersize: a4
@@ -81,14 +84,16 @@ execute:
   warning: false
 ---
 
-::: {style="text-align: center;"}
+::: {.content-visible when-format="html"}
 
+::: {layout-ncol=2}
+
+::: {#resume-header-info}
 # SEYED HOSEIN HASHEMI RUDMAJANI
 
-**INTERDISCIPLINARY ELECTRICAL & COMPUTER ENGINEER**
+### INTERDISCIPLINARY ELECTRICAL & COMPUTER ENGINEER
 
-Control Systems | Embedded Hardware & Software | FPGA | Python |
-AI & Robotics
+Control Systems | Embedded Hardware & Software | FPGA | Python | AI & Robotics
 
 Tehran, Iran
 
@@ -97,10 +102,60 @@ Tehran, Iran
 
 **Portfolio:** [hoseinhashemirud.github.io/resume](https://hoseinhashemirud.github.io/resume/)  
 **GitHub:** [github.com/hoseinhashemirud](https://github.com/hoseinhashemirud)
+:::
+
+::: {#resume-header-photo}
+![](profile.jpeg){width=155px}
+:::
 
 :::
 
----
+:::
+
+::: {.content-visible when-format="pdf"}
+
+```{=latex}
+\noindent
+{\fontsize{21}{25}\selectfont
+\bfseries\color{resumeNavy}
+SEYED HOSEIN HASHEMI RUDMAJANI
+\par}
+
+\vspace{0.8em}
+
+\noindent
+\begin{minipage}[t]{0.74\textwidth}
+\vspace{0pt}
+
+\vspace{0.5em}
+{\large\bfseries\color{resumeBlue} INTERDISCIPLINARY ELECTRICAL \& COMPUTER ENGINEER}
+
+\vspace{0.8em}
+Control Systems | Embedded Hardware \& Software | FPGA | Python | AI \& Robotics
+
+\vspace{0.5em}
+Tehran, Iran
+
+\vspace{0.5em}
+\textbf{Email:} \href{mailto:h.hashemirud@gmail.com}{h.hashemirud@gmail.com}
+
+\textbf{Phone:} +98 912 721 9210
+
+\textbf{Portfolio:} \href{https://hoseinhashemirud.github.io/resume/}{hoseinhashemirud.github.io/resume}
+
+\textbf{GitHub:} \href{https://github.com/hoseinhashemirud}{github.com/hoseinhashemirud}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.22\textwidth}
+\vspace{0pt}
+\raggedleft
+\includegraphics[height=38mm,keepaspectratio]{profile.jpeg}
+\end{minipage}
+
+\vspace{1em}
+\noindent\rule{\textwidth}{0.8pt}
+```
+:::
 
 # PROFESSIONAL PROFILE
 
@@ -458,8 +513,7 @@ Selected coursework:
 | Language | Proficiency |
 |:---|:---|
 | Persian | Native |
-| English | Evolve Level 5C certificate, Iran Europe Institute |
-
+| English | Advanced (C1), Iran Europe Institute |
 ---
 
 ::: {style="text-align: center; color: #526579; font-size: 8pt;"}

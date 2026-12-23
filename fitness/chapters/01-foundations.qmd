@@ -1,0 +1,617 @@
+# Chapter 01 — Building a Foundation for Physical Fitness
+
+## A Scientific and Practical Guide to Beginning Exercise
+
+---
+
+# 1. Introduction: Why Should We Exercise?
+
+Physical exercise is one of the most important investments in long-term health. It affects almost every physiological system, including the cardiovascular system, musculoskeletal system, nervous system, metabolic system, and immune system.
+
+Exercise is not simply a method of losing weight or developing muscles. It is a way of improving the body's ability to perform physical and mental activities efficiently.
+
+A properly designed exercise programme can help achieve several objectives:
+
+1. Improve cardiovascular health and circulation.
+2. Increase muscular strength and endurance.
+3. Improve balance, coordination, and flexibility.
+4. Support memory, attention, and cognitive performance.
+5. Improve sleep quality.
+6. Reduce the risk of several chronic diseases.
+7. Maintain physical independence as we age.
+
+The fundamental principle of beginning exercise is simple:
+
+**Start with a manageable workload, establish consistency, and progressively increase physical demands.**
+
+A beginner does not need an advanced gym programme, expensive equipment, or complicated training methods. What is needed is a structured approach.
+
+![Physical activity and general health.](../images/anatomy/1.jpeg){fig-align="center" width="85%"}
+
+![The relationship between exercise and physical fitness.](../images/anatomy/2.jpeg){fig-align="center" width="85%"}
+
+![An overview of the benefits of regular physical activity.](../images/anatomy/3.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 2. Understanding the Human Body Before Training
+
+Before designing an exercise programme, it is useful to understand the main physiological systems involved.
+
+## 2.1 Cardiovascular System
+
+The cardiovascular system consists primarily of:
+
+- Heart
+- Blood
+- Arteries
+- Veins
+- Capillaries
+
+Its primary responsibility during exercise is to transport oxygen and nutrients to working muscles.
+
+When physical activity increases, muscles require more oxygen. Consequently:
+
+- Heart rate increases.
+- Cardiac output increases.
+- Blood circulation becomes more active.
+- Breathing becomes faster and deeper.
+
+Cardiac output is the volume of blood pumped by the heart per minute. It is calculated as:
+
+$$
+CO = HR \times SV
+$$
+
+where:
+
+- $CO$ = Cardiac output.
+- $HR$ = Heart rate.
+- $SV$ = Stroke volume.
+
+Regular aerobic exercise can improve cardiovascular efficiency. Over time, the heart may become more effective at pumping blood, and the body can become better at delivering oxygen to working muscles.
+
+![Anatomical structure of the human heart.](../images/anatomy/4.jpeg){fig-align="center" width="85%"}
+
+![The cardiovascular circulation system.](../images/anatomy/5.jpeg){fig-align="center" width="85%"}
+
+![Blood circulation through the human body.](../images/anatomy/6.jpeg){fig-align="center" width="85%"}
+
+## 2.2 Musculoskeletal System
+
+The musculoskeletal system includes muscles, bones, joints, tendons, and ligaments.
+
+Resistance training stimulates muscular adaptation. Over time, muscles become stronger and better able to produce force.
+
+The primary muscle groups to develop are:
+
+| Muscle group | Main function |
+|---|---|
+| Chest | Pushing movements |
+| Back | Pulling movements and posture |
+| Shoulders | Arm movement and stability |
+| Biceps | Elbow flexion |
+| Triceps | Elbow extension |
+| Abdominals | Trunk stability |
+| Glutes | Hip extension |
+| Quadriceps | Knee extension |
+| Hamstrings | Knee flexion and hip extension |
+| Calves | Ankle movement |
+
+Muscles produce movement by generating force and transmitting it through tendons to the skeleton. Bones provide structural support, while joints allow controlled movement.
+
+![Major skeletal muscles of the human body.](../images/anatomy/7.jpeg){fig-align="center" width="85%"}
+
+![Anterior and posterior muscular anatomy.](../images/anatomy/8.jpeg){fig-align="center" width="85%"}
+
+![The human skeleton and major muscle groups.](../images/anatomy/9.jpeg){fig-align="center" width="85%"}
+
+## 2.3 Nervous System and Exercise
+
+Exercise also affects the nervous system.
+
+Physical activity can influence:
+
+- Blood flow to the brain.
+- Neuroplasticity.
+- Attention and executive functions.
+- Mood regulation.
+- Sleep quality.
+
+The nervous system coordinates muscular activity and helps the body respond to changing physical demands.
+
+During exercise, the brain and spinal cord communicate with muscles through motor neurons. Repeated practice improves coordination and movement efficiency.
+
+Aerobic exercise is particularly interesting because it supports brain health and may improve certain aspects of cognitive performance.
+
+This makes physical activity valuable not only for muscular development but also for maintaining cognitive function.
+
+![The human brain and nervous system.](../images/anatomy/10.jpeg){fig-align="center" width="85%"}
+
+![Central and peripheral nervous systems.](../images/anatomy/11.jpeg){fig-align="center" width="85%"}
+
+![Neural communication and muscular control.](../images/anatomy/12.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 3. The Four Fundamental Components of Physical Fitness
+
+A balanced exercise programme should develop four major physical capabilities.
+
+## 3.1 Cardiovascular Endurance
+
+Cardiovascular endurance is the ability of the heart and lungs to support sustained physical activity.
+
+Examples include:
+
+- Walking
+- Running
+- Cycling
+- Swimming
+- Hiking
+
+For beginners, walking is usually the most accessible starting point.
+
+Cardiovascular endurance improves when the body becomes more efficient at delivering and using oxygen during physical activity.
+
+![Walking as an accessible cardiovascular exercise.](../images/anatomy/13.jpeg){fig-align="center" width="85%"}
+
+![Running and aerobic endurance.](../images/anatomy/14.jpeg){fig-align="center" width="85%"}
+
+![Cycling and cardiovascular conditioning.](../images/anatomy/15.jpeg){fig-align="center" width="85%"}
+
+## 3.2 Muscular Strength
+
+Muscular strength refers to the maximum force a muscle or group of muscles can produce.
+
+Examples include:
+
+- Squats
+- Push-ups
+- Pulling exercises
+- Dumbbell exercises
+- Resistance-band exercises
+
+Strength training helps improve the ability to perform everyday activities, maintain physical independence, and protect musculoskeletal health.
+
+![Bodyweight resistance exercises.](../images/anatomy/16.jpeg){fig-align="center" width="85%"}
+
+![Muscular strength and resistance training.](../images/anatomy/17.jpeg){fig-align="center" width="85%"}
+
+![Examples of strength-training movements.](../images/anatomy/18.jpeg){fig-align="center" width="85%"}
+
+## 3.3 Flexibility and Mobility
+
+Flexibility describes the ability of muscles and other soft tissues to lengthen, while mobility describes the ability of joints to move through their available range of motion.
+
+Useful beginner exercises include:
+
+- Hamstring stretching.
+- Quadriceps stretching.
+- Hip mobility exercises.
+- Shoulder mobility exercises.
+- Gentle spinal mobility exercises.
+
+Mobility is particularly important for maintaining comfortable movement and performing exercises with appropriate technique.
+
+![Basic stretching exercises.](../images/anatomy/19.jpeg){fig-align="center" width="85%"}
+
+![Hip and lower-body mobility.](../images/anatomy/20.jpeg){fig-align="center" width="85%"}
+
+![Shoulder and upper-body flexibility.](../images/anatomy/21.jpeg){fig-align="center" width="85%"}
+
+## 3.4 Balance and Coordination
+
+Balance and coordination are important for everyday activities, injury prevention, and maintaining independence.
+
+Examples include:
+
+- Standing on one leg.
+- Heel-to-toe walking.
+- Bird-dog exercises.
+- Controlled bodyweight movements.
+
+Balance depends on information from the visual system, vestibular system, and sensory receptors in muscles and joints.
+
+![Single-leg balance exercise.](../images/anatomy/22.jpeg){fig-align="center" width="85%"}
+
+![Coordination and controlled body movements.](../images/anatomy/23.jpeg){fig-align="center" width="85%"}
+
+![Examples of balance and stability exercises.](../images/anatomy/24.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 4. Designing Your First Four-Week Exercise Programme
+
+The first month should focus on developing a sustainable exercise habit rather than achieving maximum physical performance.
+
+The programme has four progressive stages.
+
+## 4.1 Week One: Adaptation
+
+**Objective:** Introduce regular physical activity without excessive fatigue.
+
+| Activity | Duration or repetitions | Frequency |
+|---|---:|---:|
+| Comfortable walking | 20 minutes | 5 days |
+| Gentle stretching | 5 minutes | Daily |
+| Bodyweight squats | 2 × 8 | 2 days |
+| Wall push-ups | 2 × 8 | 2 days |
+
+Walking should be comfortable. You should be able to speak in complete sentences.
+
+### Walking technique
+
+Pay attention to:
+
+1. Maintain a natural upright posture.
+2. Look forward rather than continuously looking down.
+3. Keep your shoulders relaxed.
+4. Allow your arms to swing naturally.
+5. Wear comfortable walking shoes.
+
+## 4.2 Week Two: Developing Endurance
+
+**Objective:** Increase cardiovascular activity and introduce additional strength exercises.
+
+| Activity | Duration or repetitions | Frequency |
+|---|---:|---:|
+| Brisk walking | 25 minutes | 5 days |
+| Squats | 2 × 12 | 2 days |
+| Wall push-ups | 2 × 10 | 2 days |
+| Plank | 2 × 15 seconds | 2 days |
+| Stretching | 5–8 minutes | Daily |
+
+Brisk walking should increase your breathing slightly without making conversation difficult.
+
+## 4.3 Week Three: Strength Development
+
+**Objective:** Improve muscular endurance and introduce more comprehensive movements.
+
+| Exercise | Sets | Repetitions |
+|---|---:|---:|
+| Bodyweight squats | 2 | 12 |
+| Incline push-ups | 2 | 10 |
+| Glute bridges | 2 | 12 |
+| Plank | 2 | 20 seconds |
+| Calf raises | 2 | 15 |
+
+Perform strength training three times weekly if recovery is comfortable, leaving recovery time between sessions.
+
+Continue walking for approximately 30 minutes on five days per week.
+
+## 4.4 Week Four: Establishing a Sustainable Routine
+
+**Objective:** Transition from introductory exercise to a regular fitness programme.
+
+Your targets should approach:
+
+- 150 minutes of moderate-intensity aerobic activity per week.
+- Two or three strength-training sessions.
+- Regular mobility exercises.
+- Daily opportunities for light physical activity.
+
+The 150-minute target is a longer-term weekly goal, not a requirement to reach immediately.
+
+![Examples of beginner exercise movements.](../images/anatomy/25.jpeg){fig-align="center" width="85%"}
+
+![A structured physical activity programme.](../images/anatomy/26.jpeg){fig-align="center" width="85%"}
+
+![Progressive development of exercise habits.](../images/anatomy/27.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 5. Running: Progressing Beyond Walking
+
+Running is an effective form of aerobic exercise. It improves cardiovascular endurance, develops lower-body muscular endurance, and can become an enjoyable long-term physical activity.
+
+However, beginners should not immediately start running continuously for 30 minutes.
+
+The body needs time to adapt to the repetitive impact forces associated with running.
+
+## 5.1 Understanding Running Biomechanics
+
+Running involves coordinated activity between the nervous system, muscles, joints, and cardiovascular system.
+
+The running gait cycle can be divided into two main phases:
+
+**1. Stance phase**
+
+The foot contacts the ground and supports the body's weight.
+
+**2. Swing phase**
+
+The foot leaves the ground and moves forward in preparation for the next contact.
+
+Important muscles involved in running include:
+
+- Gluteus maximus.
+- Quadriceps.
+- Hamstrings.
+- Gastrocnemius.
+- Soleus.
+- Hip flexors.
+- Core muscles.
+
+![The human running gait cycle.](../images/anatomy/28.jpeg){fig-align="center" width="85%"}
+
+![Foot contact and stance phase during running.](../images/anatomy/29.jpeg){fig-align="center" width="85%"}
+
+![Muscular activity during running.](../images/anatomy/30.jpeg){fig-align="center" width="85%"}
+
+## 5.2 Beginner Run-Walk Programme
+
+A run-walk programme allows the cardiovascular and musculoskeletal systems to adapt gradually.
+
+| Week | Running | Walking | Sessions |
+|---|---|---|---|
+| 1 | No running required | 20 minutes | 5 |
+| 2 | 1 minute | 3 minutes | 5 cycles |
+| 3 | 2 minutes | 3 minutes | 5 cycles |
+| 4 | 3 minutes | 2 minutes | 5 cycles |
+
+Perform three run-walk sessions per week, with recovery days between sessions.
+
+Each session should begin with approximately five minutes of walking and finish with five minutes of easy walking.
+
+The progression is flexible. Repeat a week if necessary rather than increasing running time when your body is not ready.
+
+## 5.3 Running Technique
+
+Important technical considerations:
+
+| Parameter | Recommendation |
+|---|---|
+| Head | Neutral position |
+| Eyes | Look forward |
+| Shoulders | Relaxed |
+| Arms | Naturally bent |
+| Torso | Slight forward lean from ankles |
+| Foot strike | Natural and comfortable |
+| Stride | Avoid excessively long strides |
+| Breathing | Natural and controlled |
+
+You do not need to force a particular foot-strike pattern. Comfort and gradual adaptation are more important.
+
+![Correct running posture.](../images/anatomy/31.jpeg){fig-align="center" width="85%"}
+
+![Arm and leg coordination during running.](../images/anatomy/32.jpeg){fig-align="center" width="85%"}
+
+![Running technique and body alignment.](../images/anatomy/33.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 6. Strength Training: Building a Stronger Body
+
+Walking and running develop cardiovascular endurance, but they do not adequately develop all muscular groups.
+
+Strength training should therefore become a permanent component of your fitness programme.
+
+## 6.1 Upper-Body Training
+
+Recommended exercises:
+
+| Exercise | Primary muscles |
+|---|---|
+| Push-ups | Chest, triceps |
+| Resistance-band rows | Back, biceps |
+| Biceps curls | Biceps |
+| Shoulder press | Shoulders |
+| Triceps extensions | Triceps |
+
+## 6.2 Lower-Body Training
+
+Recommended exercises:
+
+| Exercise | Primary muscles |
+|---|---|
+| Squats | Quadriceps, glutes |
+| Lunges | Quadriceps, glutes |
+| Glute bridges | Glutes |
+| Calf raises | Calves |
+| Step-ups | Legs and glutes |
+
+## 6.3 Core Training
+
+The core muscles stabilize the trunk and contribute to posture and movement control.
+
+Recommended exercises:
+
+- Plank.
+- Side plank.
+- Bird dog.
+- Dead bug.
+
+Start with two sets of each exercise, using repetitions and durations that allow you to maintain proper technique.
+
+![Upper-body resistance training.](../images/anatomy/34.jpeg){fig-align="center" width="85%"}
+
+![Lower-body strength exercises.](../images/anatomy/35.jpeg){fig-align="center" width="85%"}
+
+![Core stability and abdominal exercises.](../images/anatomy/36.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 7. Weekly Exercise Schedule
+
+A balanced weekly schedule combines cardiovascular training, resistance training, and recovery.
+
+Here is an example for someone who has completed the introductory stage.
+
+| Day | Main activity | Duration |
+|---|---|---:|
+| Monday | Walking + strength training | 40 min |
+| Tuesday | Brisk walking or run-walk | 30 min |
+| Wednesday | Strength training + mobility | 35 min |
+| Thursday | Walking | 30 min |
+| Friday | Strength training | 30 min |
+| Saturday | Running or cycling | 30 min |
+| Sunday | Recovery and gentle walking | 15–20 min |
+
+This is an example, not a requirement. Adjust the schedule according to your recovery and fitness level.
+
+![Weekly physical activity planning.](../images/anatomy/37.jpeg){fig-align="center" width="85%"}
+
+![Combining cardiovascular and resistance training.](../images/anatomy/38.jpeg){fig-align="center" width="85%"}
+
+![A balanced weekly training routine.](../images/anatomy/39.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 8. Nutrition: Supporting Physical Adaptation
+
+Exercise creates physiological demands. Nutrition provides the resources needed for recovery and adaptation.
+
+## 8.1 Macronutrients
+
+There are three principal macronutrient categories.
+
+| Nutrient | Main function | Food sources |
+|---|---|---|
+| Protein | Muscle repair and maintenance | Eggs, fish, chicken, beans |
+| Carbohydrates | Energy production | Rice, oats, potatoes, fruits |
+| Fat | Hormonal and cellular functions | Olive oil, nuts, avocado |
+
+Protein is particularly important when introducing resistance training.
+
+For healthy adults who exercise regularly, approximately 1.2–1.6 grams of protein per kilogram of body weight per day can be a reasonable starting range, depending on training volume and individual circumstances.
+
+## 8.2 Hydration
+
+Water is essential for:
+
+- Temperature regulation.
+- Blood circulation.
+- Nutrient transportation.
+- Normal muscular function.
+
+Drink regularly throughout the day and pay attention to fluid losses during exercise.
+
+![Protein-rich foods and muscle recovery.](../images/anatomy/40.jpeg){fig-align="center" width="85%"}
+
+![Carbohydrate sources for physical activity.](../images/anatomy/41.jpeg){fig-align="center" width="85%"}
+
+![Hydration and fluid balance during exercise.](../images/anatomy/42.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 9. Recovery and Sleep
+
+Muscular adaptation does not occur exclusively during exercise. Recovery is an essential part of the training process.
+
+Important recovery principles:
+
+1. Avoid training the same muscle groups intensely on consecutive days.
+2. Maintain consistent sleep.
+3. Eat sufficient nutritious food.
+4. Drink enough water.
+5. Reduce training intensity when unusually fatigued.
+6. Distinguish normal muscular soreness from joint pain or injury.
+
+For most adults, seven to nine hours of sleep is a useful target.
+
+![The importance of recovery after exercise.](../images/anatomy/43.jpeg){fig-align="center" width="85%"}
+
+![Sleep and physiological recovery.](../images/anatomy/44.jpeg){fig-align="center" width="85%"}
+
+![Muscular adaptation and rest.](../images/anatomy/45.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 10. Monitoring Your Physical Progress
+
+A successful exercise programme should be measurable.
+
+You do not need expensive equipment. A notebook or spreadsheet is sufficient.
+
+Record the following:
+
+| Parameter | Measurement |
+|---|---|
+| Body weight | Weekly |
+| Walking duration | Minutes |
+| Running duration | Minutes |
+| Walking distance | Kilometres |
+| Resting heart rate | Beats/minute |
+| Push-ups | Repetitions |
+| Squats | Repetitions |
+| Sleep | Hours |
+| Perceived fatigue | 1–10 |
+
+A smartwatch can provide additional information, but it is not essential.
+
+Avoid interpreting daily fluctuations as meaningful changes in fitness.
+
+![Recording physical training progress.](../images/anatomy/46.jpeg){fig-align="center" width="85%"}
+
+![Monitoring heart rate during exercise.](../images/anatomy/47.jpeg){fig-align="center" width="85%"}
+
+![Measuring improvements in physical fitness.](../images/anatomy/48.jpeg){fig-align="center" width="85%"}
+
+---
+
+# 11. Safety Principles
+
+Before starting vigorous exercise, consider your current health, physical limitations, and exercise history.
+
+Start at low intensity and increase workload gradually.
+
+Stop exercising if you experience chest pain, faintness, unusual severe breathlessness, or other concerning symptoms. Seek medical assessment when appropriate. Anyone with known cardiovascular disease, significant joint problems, or relevant medical restrictions should discuss an appropriate exercise programme with a healthcare professional.
+
+Also remember:
+
+- Warm up before demanding activity.
+- Use appropriate footwear.
+- Choose safe running surfaces.
+- Avoid sudden increases in running distance.
+- Do not exercise through significant pain.
+
+---
+
+# 12. Conclusion: Exercise as a Long-Term Investment
+
+The purpose of beginning exercise is not to achieve an impressive physical appearance within a few weeks.
+
+The real objective is to develop a body that is stronger, healthier, more resilient, and capable of performing physical activities throughout life.
+
+The most important principles are:
+
+1. Consistency is more important than intensity.
+2. Cardiovascular exercise and resistance training complement each other.
+3. Running should be introduced progressively.
+4. Recovery is part of training.
+5. Nutrition supports physical adaptation.
+6. Progress should be measured over months rather than days.
+
+**A practical starting point is 20 minutes of walking every day, combined with two short strength-training sessions per week.**
+
+---
+
+# 13. Further Development: Designing a Personal Fitness Programme
+
+Before developing an advanced programme, several individual parameters should be established.
+
+| Parameter | Information required |
+|---|---|
+| Age | Current age |
+| Height | Centimetres |
+| Weight | Kilograms |
+| Fitness level | Beginner / Intermediate / Advanced |
+| Main objective | Health / Strength / Endurance / Weight management |
+| Training location | Home / Gym / Outdoors |
+| Available time | Minutes per day |
+| Running experience | None / Occasional / Regular |
+
+These parameters will help determine appropriate exercise intensity, training volume, and progression.
+
+## Recommended Educational Resources
+
+- [WHO Physical Activity Guidelines](https://www.who.int/news-room/fact-sheets/detail/physical-activity)
+- [NHS Fitness and Exercise](https://www.nhs.uk/live-well/exercise/)
+- [American College of Sports Medicine](https://acsm.org/)
+
+---
+
+## End of Chapter 01
+
+*The next chapter will cover exercise physiology in greater depth: energy systems, aerobic and anaerobic metabolism, heart-rate zones, VO₂ max, muscular adaptation, and the science of progressive overload.*

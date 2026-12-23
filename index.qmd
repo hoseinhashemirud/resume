@@ -1,169 +1,526 @@
-
-
-
-
 ---
-title: ""
+title: "Professional Master Resume"
+author: "Seyed Hosein Hashemi Rudmajani"
+lang: en
+
+format:
+  html:
+    css: resume-english.css
+    toc: false
+  pdf:
+    documentclass: article
+    papersize: a4
+    fontsize: 9.5pt
+    pdf-engine: lualatex
+    geometry:
+      - top=15mm
+      - bottom=15mm
+      - left=18mm
+      - right=18mm
+    colorlinks: true
+    linkcolor: resumeBlue
+    urlcolor: resumeBlue
+    citecolor: resumeBlue
+    toc: false
+    number-sections: false
+    keep-tex: true
+    include-in-header:
+      text: |
+        \usepackage{fontspec}
+        \usepackage{microtype}
+        \usepackage{enumitem}
+        \usepackage{titlesec}
+        \usepackage{tabularx}
+        \usepackage{array}
+        \usepackage{booktabs}
+        \usepackage{xcolor}
+        \usepackage{hyperref}
+
+        \definecolor{resumeBlue}{HTML}{1F5A85}
+        \definecolor{resumeNavy}{HTML}{17324D}
+        \definecolor{resumeTeal}{HTML}{168C8C}
+        \definecolor{resumeLight}{HTML}{EAF2F7}
+        \definecolor{resumeGray}{HTML}{526579}
+        \definecolor{resumeRule}{HTML}{D5E0E8}
+
+        \setmainfont{TeX Gyre Heros}
+        \setsansfont{TeX Gyre Heros}
+        \renewcommand{\familydefault}{\sfdefault}
+
+        \titleformat{\section}
+          {\Large\bfseries\color{resumeNavy}}
+          {}{0em}{}
+          [\vspace{-0.35em}\color{resumeTeal}\titlerule]
+
+        \titleformat{\subsection}
+          {\large\bfseries\color{resumeBlue}}
+          {}{0em}{}
+
+        \titlespacing*{\section}{0pt}{1.1em}{0.55em}
+        \titlespacing*{\subsection}{0pt}{0.7em}{0.25em}
+
+        \setlist[itemize]{
+          leftmargin=1.35em,
+          itemsep=0.15em,
+          topsep=0.2em,
+          parsep=0pt
+        }
+
+        \setlength{\parindent}{0pt}
+        \setlength{\parskip}{0.28em}
+        \renewcommand{\arraystretch}{1.15}
+
+        \hypersetup{
+          colorlinks=true,
+          linkcolor=resumeBlue,
+          urlcolor=resumeBlue,
+          citecolor=resumeBlue,
+          pdfauthor={Seyed Hosein Hashemi Rudmajani},
+          pdftitle={Professional Master Resume}
+        }
+
+execute:
+  echo: false
+  warning: false
 ---
 
-<div class="resume">
+::: {.content-visible when-format="html"}
 
-<div class="resume-header">
+::: {layout-ncol=2}
 
-<div class="profile-photo">
-<img src="profile.jpeg" alt="Profile photo">
-</div>
+::: {#resume-header-info}
+# SEYED HOSEIN HASHEMI RUDMAJANI
 
-<div class="header-info">
+### INTERDISCIPLINARY ELECTRICAL & COMPUTER ENGINEER
 
-<h1 class='blue-text'>سید حسین هاشمی رودمعجنی</h1>
+Control Systems | Embedded Hardware & Software | FPGA | Python | AI & Robotics
 
-<div class="contact-line">
+Tehran, Iran
 
-<a href="tel:+989127219210"><strong>
-<big class='redblue-text'>☎  ۰۹۱۲ ۷۲۱ ۹۲۱۰</big></strong>
-</a>
+**Email:** [h.hashemirud@gmail.com](mailto:h.hashemirud@gmail.com)  
+**Phone:** +98 912 721 9210
 
-<a href="mailto:h.hashemirud@gmail.com">
-✉ h.hashemirud@gmail.com
-</a>
+**Portfolio:** [hoseinhashemirud.github.io/resume](https://hoseinhashemirud.github.io/resume/)  
+**GitHub:** [github.com/hoseinhashemirud](https://github.com/hoseinhashemirud)
+:::
 
-<a href="https://github.com/hoseinhashemirud" target="_blank">
-GitHub
-</a>
+::: {#resume-header-photo}
+![](profile.jpeg){width=155px}
+:::
 
-<a href="https://hoseinhashemirud.github.io/resume/" target="_blank">
-Online Resume
-</a>
+:::
 
-</div>
+:::
 
-</div>
+::: {.content-visible when-format="pdf"}
 
-  </div>
+```{=latex}
+\noindent
+{\fontsize{21}{25}\selectfont
+\bfseries\color{resumeNavy}
+SEYED HOSEIN HASHEMI RUDMAJANI
+\par}
 
+\vspace{0.8em}
 
+\noindent
+\begin{minipage}[t]{0.74\textwidth}
+\vspace{0pt}
 
-در زمینه مهندسی برق، با گرایش الکترونیک و کنترل، در زمینه ی طراحی سخت افزار و نرم افزار فعالیت می‌کنم و در پروژه‌های مرتبط با سیستم‌های کنترلی، الکترونیک، میکروکنترلرها و رباتیک تجربه دارم. همچنین در سال‌های اخیر از هوش مصنوعی در توسعه و طراحی سیستم‌های رباتیکی استفاده کرده‌ام. فردی منظم، صبور و مسئولیت‌پذیر هستم و در انجام کارها پشتکار و دقت زیادی دارم. روحیه کار تیمی بالایی دارم و در محیط‌های کاری و پروژه‌ای، همکاری و تعامل با دیگران را ارزشمند می‌دانم. علاقه‌مند به یادگیری، حل مسئله  و مشارکت در پروژه‌های مهندسی و فناورانه هستم.
+\vspace{0.5em}
+{\large\bfseries\color{resumeBlue} INTERDISCIPLINARY ELECTRICAL \& COMPUTER ENGINEER}
 
+\vspace{0.8em}
+Control Systems | Embedded Hardware \& Software | FPGA | Python | AI \& Robotics
 
-# پروژه ها
+\vspace{0.5em}
+Tehran, Iran
 
-- طراحی بی سیم دستگاه پزشکی پالس اکسی متر، سال ۸۸
+\vspace{0.5em}
+\textbf{Email:} \href{mailto:h.hashemirud@gmail.com}{h.hashemirud@gmail.com}
 
-- طراحی کنترل کننده ی فازی برای ربات ژیمناست با سه بازو و دو عملگر، سال ۹۰
+\textbf{Phone:} +98 912 721 9210
 
-- ترسیم خروجی توابع با منطق فازی، سال ۹۰
+\textbf{Portfolio:} \href{https://hoseinhashemirud.github.io/resume/}{hoseinhashemirud.github.io/resume}
 
-- بررسی رویت پذیری سیستم دینامیک الاستیک غیرخطی، سالهای ۹۰ و ۹۱
+\textbf{GitHub:} \href{https://github.com/hoseinhashemirud}{github.com/hoseinhashemirud}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.22\textwidth}
+\vspace{0pt}
+\raggedleft
+\includegraphics[height=38mm,keepaspectratio]{profile.jpeg}
+\end{minipage}
 
-- طراحی کنترلر برای سخت افزار در حلقه ی جسم پرنده، سال ۹۲
+\vspace{1em}
+\noindent\rule{\textwidth}{0.8pt}
+```
+:::
 
-- برنامه نویسی میکروکنترلرهای Atmel و ARM برای تسترها و تجهیزات ذخیره ی داده، سالهای ۹۴ و ۹۵
+# PROFESSIONAL PROFILE
 
-- طراحی گرافیکی مدار چهارلایه ی  PCB ذخیره ساز داده، سال ۹۵ 
+Interdisciplinary Electrical and Computer Engineer with an academic and practical background spanning control engineering, nonlinear systems, embedded electronics, real-time computing, FPGA development, software programming, and applied artificial intelligence.
 
-- طراحی گرافیکی مدار چهارلایه ی  PCB  ذخیره ساز تصویر، سال ۹۶
+My engineering capabilities extend from mathematical modelling and control theory to electronic hardware design, microcontroller programming, FPGA-based digital systems, and software development. I am particularly interested in designing and implementing integrated systems in which hardware, firmware, algorithms, and intelligent software work together.
 
-- مونتاژ قطعات الکترونیک روی برد PCB ، و هماهنگی با واحد مکانیک برای طراحی جعبه ی آن، سال ۹۵
+My programming experience includes Python, C, C++, scientific computing, algorithm implementation, database technologies, and machine-learning frameworks. My graduate-level Computer Science studies at the University of Nevada, Reno provided academic exposure to machine intelligence, deep learning, operating systems, algorithms, databases, and computational methods.
 
-- ترجمه ی دوره ی امنیت صنعتی SANS، ، برای امنیت شبکه های صنعتی و ارائه ی آن، سال ۹۷
+My professional objective is to contribute to research and engineering projects involving control systems, embedded platforms, robotics, intelligent automation, digital hardware, and integrated hardware-software solutions.
 
-- نصب ماشین Speed Goat متلب بعنوان هسته ی پردازشی بروی ماشین غارکن، سال ۱۴۰۰
+# CORE ENGINEERING EXPERTISE
 
-- انکریپت داده به روش CKKS برای شبکه های  Federated Learningِ، سال ۱۴۰۱
+| Domain | Areas of Expertise |
+|:---|:---|
+| Control Engineering | Control theory, nonlinear dynamics, system observability, feedback control, modelling and simulation |
+| Embedded Systems | ARM and AVR microcontrollers, embedded programming, real-time systems, hardware interfacing |
+| FPGA & Digital Hardware | Verilog HDL, RTL development, digital design, FPGA interfacing, synthesis and simulation |
+| Software Development | Python programming, C/C++, algorithm implementation, object-oriented programming |
+| Artificial Intelligence | Machine learning, deep learning, intelligent applications, AI frameworks |
+| Robotics | Robotic control, embedded robotics, sensor integration, intelligent robotic systems |
+| Electronics & PCB Design | Electronic circuit design, multilayer PCB design, hardware integration |
+| Data & Optimization | Mathematical optimization, database technologies, data processing, computational methods |
 
-- طراحی نرم افزار الگوریتم Minimum Cost Spanning Tree، سال ۱۴۰۱
+# PROFESSIONAL EXPERIENCE
 
- - موقعیت یاب سه بعدی معدنچی با bluetooth beacons و طراحی برنامه ی iOS آن، سال ۱۴۰۲
+## Servo-Mechanism Control Engineer
 
-- طراحی دیتابیس برای پروژه ی موقعیت یاب سه بعدی، سال ۱۴۰۲
+**Samane ST** | March 2025 – May 2025
 
-- حل مسئله ی بهینه سازی فرار معدنچیان از معدن به هنگام رخداد سانحه، سال ۱۴۰۳
+- Worked on servo-mechanism and control engineering activities.
+- Applied electrical engineering and control-system knowledge to engineering tasks.
 
-- ارائه ی راه حل برای مسائل leetcode، سال های ۱۴۰۱ و ۱۴۰۲
+## AI Agent Developer
 
-- برنامه نویسی شئ گرای اداره ی یک فروشگاه کتاب، سال ۱۴۰۱
+**Independent / Project-Based Work** | 2025 – 2026
 
-- برنامه نویسی شئ گرای اداره ی یک بیمارستان، سال ۱۴۰۱ 
+- Developed an AI-agent concept intended for robotic systems.
+- Explored the integration of intelligent software components with robotic applications.
 
-- اندازه گیری تاخیر زمان حقیقی در ارتباط سریال بین Host و میکروکنترلر ARM، سال ۱۴۰۴
+## Technical Writer & Control Engineer
 
-- طراحی عامل هوش مصنوعی (AI Agent) ،  مدرن برای سیستمهای رباتیک، سال های ۱۴۰۴ تا ۱۴۰۵
- 
-- طراحی برد تولید ولتاژ ترنزینت القایی  با فرکانس ۱۰ هرتز برای انجام تست استاندارد DO160  سکشن ۱۹، سال ۱۴۰۵.
+**Farazpajouhan Danesh** | March 2018 – February 2019
 
-- طراحی گرافیکی برد PCB دو لایه ی کنترل ربات obstacle avoidance بوسیله ی میکروکنترلر ARM، سال ۱۴۰۵.
+- Worked on technical documentation related to industrial network security and control engineering.
+- Prepared technical material involving industrial engineering concepts and systems.
 
-- طراحی برد USB برای اف پی جی ای XC7A35T-CSG324 جهت تبادل داده ی سریال و USB، سال ۱۴۰۵. 
-- **طراحی و پیاده‌سازی سیستم کنترل موقعیت و حرکت موتور DC با استفاده از FPGA مدل Xilinx Spartan-3E (XC3S250E-4VQG100I):** توسعه یک سیستم کنترل دیجیتال برای تنظیم زاویه پشتی صندلی هواپیما با قابلیت تنظیم زاویه تا ۴۵ درجه؛ شامل طراحی و پیاده‌سازی ماژول‌های ارتباط سریال UART، کنترل سرعت موتور با PWM، دریافت بازخورد موقعیت از انکودر افزایشی (Incremental Encoder)، طراحی و پیاده‌سازی کنترل‌کننده PID و راه‌اندازی درایور موتور H-Bridge. توسعه سخت‌افزار و منطق کنترلی با زبان Verilog و ابزارهای متن‌باز سنتز و پیاده‌سازی FPGA، سال ۱۴۰۵.
+## Electrical Engineer – Control & Electronics
 
+**Control Research Center for the Industry** | Tehran, Iran | March 2013 – November 2017
 
-# سوابق شغلی
+- Worked in electrical engineering, control systems, and electronics.
+- Contributed to engineering activities involving control and electronic systems.
 
+## Electrical / Control / Electronics Engineer
 
-- مهندس برق کنترل، پژوهشکده ی صنعت برق، سالهای ۹۲ تا ۹۳، تهران
+**Ameen Co.** | 2026
 
--  مهندس برق الکترونیک، پژوهشکده ی صنعت برق، سالهای ۹۳ تا ۹۶، تهران
+- Undertook engineering activities involving electrical systems, control, and electronics.
 
-- نویسنده ی گروه امنیت شبکه های صنعتی، فرازپژوهان دانش، سال ۹۷ تا ۹۸، تهران
+# ACADEMIC & RESEARCH EXPERIENCE
 
-- مهندس برق، کنترل و الکترونیک، فرازپژوهان دانش، سال های ۱۴۰۰ تا ۱۴۰۳
+## Research Assistant
 
-- مهندس برق کنترل، سامانه صنعت طاها، تابستان ۱۴۰۴، تهران
+**Paul Laxalt Mining Research Center, University of Nevada, Reno**  
+August 2023 – July 2024
 
-- توسعه ی دهنده ی عامل هوش مصنوعی، دورکاری، سالهای ۱۴۰۴ و ۱۴۰۵ 
+- Designed an iOS application and used Bluetooth beacons to implement an indoor positioning system for miners.
+- Conducted mathematical optimization research on open-pit mine dynamics to improve miner passage and evacuation planning.
+- Worked on the integration of positioning technologies, software applications, and mathematical methods for mining safety.
 
-- مهندس برق، شرکت آمین، سال ۱۴۰۵
+## Research Assistant
 
+**Paul Laxalt Mining Research Center, University of Nevada, Reno**  
+June 2022 – July 2022
 
+- Configured and integrated a Speedgoat real-time computing system on an excavator.
+- Used MATLAB/Simulink Real-Time for real-time system integration.
 
-# دوره ها
+## Research Assistant
 
+**S.K.Y. Nikravesh Laboratory, Amirkabir University of Technology**  
+July 2010 – January 2013
 
-- دوره ی برق صنعتی، تئوری و آزمایشگاه، سال ۱۴۰۵، مجتمع فنی
+- Evaluated and analyzed the observability of nonlinear elastic vehicle dynamics.
+- Investigated nonlinear system behaviour and observability in generalized coordinates.
 
-- دوره ی زبان برنامه نویسی پایتون، سال ۱۴۰۲، Udemy
+# SELECTED ENGINEERING & SOFTWARE PROJECTS
 
-- دوره ی الگوریتم و ساختار داده ی پایتون، سال ۱۴۰۲، Udemy
+## 1. FPGA-Based Closed-Loop Motor Control System
 
+**Technology:** Verilog HDL, FPGA, UART, PWM, Quadrature Encoder
 
-# نرم افزارها
+Designed and implemented an FPGA-based motor-control system for an electromechanical seat-backrest adjustment application.
 
+- Developed UART reception and command-decoding modules.
+- Implemented PWM generation for motor-speed control.
+- Developed quadrature encoder interfacing for position and direction feedback.
+- Implemented motor-driver control logic.
+- Developed motor-speed calculation and position-related processing.
+- Integrated digital control components into a closed-loop motor-control architecture.
+- Designed the system for accurate bidirectional motor operation and controlled angular adjustment.
 
-<div class='english'>
+## 2. STM32H753 Embedded Systems Development Platform
 
-- Python & its packages: NumPy, Pandas, SciPy, Scikit-Learn, Keras, PyTorch, TensorFlow, Matplotlib, Scrapy, BeautifulSoup.
+**Hardware:** STM32H753I-EVAL, STM32H753XIH6, ARM Cortex-M7
 
-- SQL(postgre), Modern C++, html and CSS, Linux OS, Microsoft Office, VSCode, AI chatbots, AI Agent API Developers.
+Developed an integrated embedded-systems platform using the STM32H753 evaluation board.
 
-- IAR Systems, KEIL, Altium Designer, KiCAD, AVR CodeVision, Matlab & Simulink.
+- Worked with the ARM Cortex-M7 microcontroller architecture.
+- Organized embedded firmware into modular and reusable components.
+- Studied and implemented microcontroller peripherals and hardware interfaces.
+- Developed a structured firmware environment for embedded-systems experimentation.
+- Prepared the project architecture for hardware demonstrations, documentation, and testing.
 
-- Verilog HDL, Yosys, nextpnr, Project X-Ray, GTKWave, KiCad, Ubuntu Linux .
-</div>
+## 3. Miner Indoor Positioning and 3D Localization
 
+**Technology:** Bluetooth Beacons, iOS Development, Database Systems
 
+- Designed an iOS application for an indoor miner-positioning system.
+- Used Bluetooth beacons to support indoor localization.
+- Worked on a 3D miner-localization concept.
+- Designed a database for the positioning application.
 
-# تحصیلات
+## 4. Mathematical Optimization for Mining Evacuation
 
-۱- کارشناسی ارشد مهندسی برق کنترل، دانشگاه صنعتی امیرکبیر، تهران
+**Technology:** Mathematical Modelling, Optimization
 
-۲- کارشناسی مهندسی پزشکی، دانشگاه شاهد، تهران
+- Investigated open-pit mine dynamics.
+- Formulated optimization problems related to miner passage and evacuation planning.
+- Applied mathematical methods to improve evacuation-route planning.
 
+## 5. Nonlinear Elastic System Observability
 
+**Technology:** Control Theory, Nonlinear Dynamics, Mathematical Modelling
 
-اطلاعات شخصی من به شرح زیر است:
+- Investigated observability in generalized coordinates for nonlinear elastic systems.
+- Studied nonlinear elastic flight-vehicle dynamics.
+- Conducted research on observability analysis.
 
-- مجرد
+## 6. Fuzzy Control of a Three-Arm Gymnast Robot
 
-- متولد دی سال ۶۴
+**Technology:** Fuzzy Logic, Robotic Control
 
-- دارای معافیت کفالت 
+- Designed a fuzzy controller for a three-arm gymnast robot with two actuators.
+- Applied intelligent control concepts to robotic motion.
 
-- ساکن بلوار کاشانی، تهران  
+## 7. Hardware-in-the-Loop Control System
 
-- به زبان انگلیسی در حد <span dir="ltr">(Proficient) C2</span> مسلط هستم.
+**Technology:** Control Systems, Hardware-in-the-Loop
 
-<span class="redblue-text" style="text-align: center; display: block;">۱۳ مهر ۱۴۰۵</span>
+- Developed a controller for a flying-body hardware-in-the-loop system.
+- Worked with control-system concepts for real-time hardware integration.
 
-</div>
+## 8. Embedded Instrumentation and Data Acquisition
+
+**Technology:** Atmel, ARM Microcontrollers, Embedded C
+
+- Programmed Atmel and ARM microcontrollers for test equipment.
+- Worked on embedded data-acquisition systems.
+- Implemented microcontroller-based hardware interfaces.
+
+## 9. Privacy-Preserving Machine Learning
+
+**Technology:** Python, CKKS, Federated Learning
+
+- Implemented CKKS-based data encryption for federated-learning networks.
+- Explored privacy-preserving techniques for distributed machine-learning applications.
+
+## 10. PCB and Electronic Hardware Design
+
+**Technology:** Altium Designer, KiCad, ARM, FPGA
+
+- Designed multilayer PCBs for data and image storage applications.
+- Designed a two-layer PCB for an ARM-microcontroller-based obstacle-avoidance robot.
+- Designed a USB interface board for an FPGA development platform.
+
+## 11. Algorithm and Software Development
+
+**Technology:** Python, C++, Algorithms, Data Structures
+
+- Implemented a Minimum Cost Spanning Tree algorithm.
+- Worked on algorithmic programming problems.
+- Completed object-oriented programming exercises, including a bookshop management problem.
+- Studied algorithm design and computational problem-solving.
+
+## 12. Embedded Serial Communication Analysis
+
+**Technology:** ARM Microcontrollers, Serial Communication
+
+- Measured communication latency between a host computer and an ARM microcontroller.
+- Investigated communication performance in embedded systems.
+
+## 13. Wireless Pulse Oximeter Signal Monitoring
+
+**Technology:** ATmega128, RF Modules, MATLAB
+
+- Developed an undergraduate project involving wireless transmission of pulse-oximeter signals.
+- Used an ATmega128 microcontroller and RF modules.
+- Implemented MATLAB-based signal monitoring.
+- The project was associated with a registered national patent.
+
+# EDUCATION
+
+## Master of Science in Electrical Engineering – Control Systems
+
+**Amirkabir University of Technology** | Tehran, Iran  
+August 2010 – October 2012
+
+**Thesis:** Observability of Nonlinear Elastic Dynamics
+
+Research focused on nonlinear system modelling and observability analysis.
+
+## Bachelor of Science in Electrical Engineering – Clinical Biomedical Engineering
+
+**Shahed University** | Tehran, Iran  
+August 2004 – October 2009
+
+**Undergraduate Project:** Wireless Transmission and MATLAB Monitoring of Pulse Oximeter Signals Using ATmega128 and RF Modules.
+
+Registered national patent associated with the project.
+
+## Graduate-Level Computer Science Studies
+
+**University of Nevada, Reno** | Reno, Nevada, USA
+
+Completed 30 graduate-level credits in Computer Science and related technical subjects.
+
+Selected coursework:
+
+- Machine Intelligence Systems
+- Deep Learning
+- Game Theory
+- Deterministic Operations Research
+- Principles of Computer Operating Systems
+- Analysis of Algorithms
+- Topics in Computer Science
+- Cryptography and Blockchain
+- Database Management Systems
+- Evolutionary Computing
+
+*An official academic transcript is available. This entry represents graduate coursework and does not claim an awarded Computer Science degree.*
+
+# TEACHING EXPERIENCE
+
+## Teaching Assistant – Physics for Engineers and Scientists
+
+**University of Nevada, Reno** | August 2022 – August 2023
+
+- Supported and instructed undergraduate physics courses.
+- Assisted students across Fall, Spring, and Summer semesters.
+
+## Teaching Assistant – Control Systems Laboratory
+
+**University of Nevada, Reno** | August 2021 – May 2022
+
+- Conducted laboratory sessions for undergraduate control-systems courses.
+- Supported practical learning activities during Fall and Spring semesters.
+
+# PUBLICATION
+
+**Investigating Observability in Generalized Coordinates for a Nonlinear Elastic Flight Vehicle**
+
+13th Iranian Aerospace Society Conference, University of Tehran, March 2014.
+
+# TECHNICAL SKILLS
+
+## Programming & Software Development
+
+- Python
+- C
+- C++
+- SQL
+- PostgreSQL
+- HTML
+- CSS
+- Object-Oriented Programming
+- Algorithms and Data Structures
+
+## Python & Scientific Computing
+
+- NumPy
+- Pandas
+- SciPy
+- Matplotlib
+- scikit-learn
+- Keras
+- PyTorch
+- TensorFlow
+- Scrapy
+- BeautifulSoup
+
+## Control & Modelling
+
+- MATLAB
+- Simulink
+- Speedgoat
+- Nonlinear Systems
+- Control Theory
+- System Observability
+- Mathematical Optimization
+- Real-Time Systems
+
+## Embedded Systems & Microcontrollers
+
+- ARM Microcontrollers
+- AVR / Atmel Microcontrollers
+- STM32
+- Embedded C
+- Microcontroller Peripherals
+- Hardware Interfacing
+- Data Acquisition
+- Real-Time Computing
+
+## FPGA & Digital Design
+
+- Verilog HDL
+- RTL Design
+- Yosys
+- ABC
+- nextpnr
+- Icarus Verilog
+- GTKWave
+- Project X-Ray
+
+## Electronics & PCB Design
+
+- Altium Designer
+- KiCad
+- EPLAN
+- AutoCAD Electrical
+- Electronic Circuit Design
+- Multilayer PCB Design
+- Hardware Integration
+
+## Development Environment & Tools
+
+- Linux
+- Visual Studio Code
+- Git
+- DevOps Tools
+- IAR Systems
+- Keil
+- AVR CodeVision
+
+# COURSES & CERTIFICATES
+
+- **Industrial Electricity – Theory and Workshop** — 60 hours, 2026.
+- **Evolve Level 5C English Language Certificate** — Iran Europe Institute, 2026.
+- **Python Programming** — Udemy, 2023.
+- **Python Algorithms and Data Structures** — Udemy, 2023.
+
+# LANGUAGES
+
+| Language | Proficiency |
+|:---|:---|
+| Persian | Native |
+| English | Advanced (C1), Iran Europe Institute |
+---
+
+::: {style="text-align: center; color: #526579; font-size: 8pt;"}
+
+**SEYED HOSEIN HASHEMI RUDMAJANI**
+
+Electrical Engineering | Control Systems | Embedded Systems |
+Software & Intelligent Technologies
+
+:::

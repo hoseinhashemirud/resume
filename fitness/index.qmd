@@ -1,0 +1,57 @@
+---
+title: "Exercise & Fitness"
+subtitle: "A Scientific and Practical Guide to Human Physical Performance"
+author: "Seyed Hosein Hashemi"
+lang: en
+---
+
+# Exercise & Fitness
+
+Welcome to this educational resource on exercise science, human physiology,
+physical conditioning, running, strength training, and healthy living.
+
+The objective of this textbook is to explain how the human body responds
+and adapts to physical activity, combining scientific principles with
+practical training methods.
+
+## Textbook Contents
+
+### Part I — Foundations
+
+1. [Foundations of Physical Fitness](chapters/01-foundations.qmd)
+
+### Part II — Exercise Physiology
+
+2. [Exercise Physiology and Energy Systems](chapters/02-exercise-physiology.qmd)
+
+3. [Cardiovascular Training](chapters/03-cardiovascular-training.qmd)
+
+### Part III — Training Methods
+
+4. [Running Science and Biomechanics](chapters/04-running.qmd)
+
+5. [Strength Training and Progressive Overload](chapters/05-strength-training.qmd)
+
+6. [Flexibility, Mobility and Balance](chapters/06-flexibility.qmd)
+
+### Part IV — Health and Recovery
+
+7. [Sports Nutrition and Hydration](chapters/07-nutrition.qmd)
+
+8. [Recovery, Sleep and Physiological Adaptation](chapters/08-recovery.qmd)
+
+## Learning Approach
+
+Each chapter combines:
+
+- Scientific explanations of human physiology.
+- Anatomical and biomechanical illustrations.
+- Mathematical relationships where relevant.
+- Practical exercise recommendations.
+- Training examples and structured tables.
+- References to scientific literature.
+
+## About This Resource
+
+This textbook is an educational project intended to develop a scientific
+understanding of physical fitness and evidence-based exercise practice.
